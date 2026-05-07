@@ -1,0 +1,339 @@
+% ============================================================
+%  CampusConnect — UX Storyboard Document
+%  Two Use Cases · Minimalist Academic Layout
+% ============================================================
+\documentclass[11pt]{article}
+
+% --- Geometry & Spacing ---
+\usepackage[margin=1in, top=0.9in, bottom=0.9in]{geometry}
+\usepackage{setspace}
+\usepackage{parskip}
+
+% --- Typography ---
+\usepackage{libertine}
+\usepackage[libertine]{newtxmath}
+\usepackage{microtype}
+\usepackage[T1]{fontenc}
+
+% --- Visual ---
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+
+% ============================================================
+%  COLORS — Restrained palette
+% ============================================================
+\definecolor{ink}{RGB}{30, 30, 40}
+\definecolor{mid}{RGB}{100, 105, 115}
+\definecolor{light}{RGB}{160, 165, 175}
+\definecolor{rule}{RGB}{215, 218, 225}
+\definecolor{accent}{RGB}{25, 55, 109}
+\definecolor{teal}{RGB}{13, 148, 136}
+\definecolor{softbg}{RGB}{247, 248, 252}
+
+% ============================================================
+%  SECTION STYLING
+% ============================================================
+\titleformat{\section}
+  {\Large\bfseries\color{ink}}
+  {\thesection}{1em}{}
+  [\vspace{-0.3em}]
+
+\titleformat{\subsection}
+  {\large\bfseries\color{accent}}
+  {\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\normalsize\bfseries\color{mid}}
+  {\thesubsubsection}{0.5em}{}
+
+\titlespacing*{\section}{0pt}{1.8em}{0.8em}
+\titlespacing*{\subsection}{0pt}{1.2em}{0.4em}
+\titlespacing*{\subsubsection}{0pt}{0.8em}{0.3em}
+
+% ============================================================
+%  HEADER / FOOTER
+% ============================================================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{mid}\textit{CampusConnect — UX Storyboard}}
+\fancyhead[R]{\small\color{mid}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height \headrulewidth\hfill}}
+
+% ============================================================
+%  CAPTION
+% ============================================================
+\captionsetup{
+  font={small},
+  labelfont={bf, color=accent},
+  skip=8pt,
+  justification=centering
+}
+
+% ============================================================
+%  CUSTOM ENVIRONMENTS
+% ============================================================
+% Narrative box — for use case descriptions
+\newtcolorbox{narrative}{%
+  colback=softbg,
+  colframe=rule,
+  boxrule=0.4pt,
+  arc=4pt,
+  left=12pt, right=12pt, top=10pt, bottom=10pt,
+  before skip=10pt, after skip=10pt
+}
+
+% Insight box — subtle left-border callout
+\newtcolorbox{insight}{%
+  colback=white,
+  colframe=teal,
+  boxrule=0pt,
+  leftrule=2.5pt,
+  arc=0pt, outer arc=0pt,
+  left=10pt, right=10pt, top=6pt, bottom=6pt,
+  before skip=8pt, after skip=8pt
+}
+
+% ============================================================
+%  IMAGE PATH
+% ============================================================
+\graphicspath{{storyboard_panels/}}
+
+% ============================================================
+%  SETTINGS
+% ============================================================
+\setstretch{1.15}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{itemsep=2pt, topsep=4pt, leftmargin=1.5em, label={\color{accent}\textbullet}}
+\setlist[enumerate]{itemsep=2pt, topsep=4pt, leftmargin=1.5em}
+
+% ============================================================
+\begin{document}
+\sloppy
+
+% ============================================================
+%  TITLE
+% ============================================================
+\begin{center}
+\vspace*{0.5em}
+{\fontsize{22}{26}\selectfont\bfseries CampusConnect}\\[6pt]
+{\large\color{mid} UX Storyboard — Two Use Cases}\\[14pt]
+
+\begin{tabular}{ccc}
+\textbf{Sahil} & \textbf{Varun Patil} & \textbf{Prakash Bhabad}\\
+{\small\color{mid} IIIT Hyderabad} & {\small\color{mid} IIIT Hyderabad} & {\small\color{mid} IIIT Hyderabad}
+\end{tabular}
+\end{center}
+
+\vspace{1em}
+{\color{rule}\hrule height 0.5pt}
+\vspace{1em}
+
+% ============================================================
+%  ABSTRACT
+% ============================================================
+\section*{Abstract}
+
+This document presents two high-fidelity, comic-style storyboards for \textit{CampusConnect}, an anonymous interest-based campus social platform. The storyboards visually narrate two distinct user journeys: (1)~a complete first-connection arc from social isolation to real-world friendship, and (2)~a sustained engagement scenario demonstrating system-initiated recovery from conversation inactivity and expansion into community participation. Together, they illustrate how CampusConnect addresses the core barriers to peer connection — initiation anxiety, fear of judgment, conversation drop-off, and social exclusion — through campus verification, interest-based matching, anonymous interaction, system-assisted prompts, and progressive identity disclosure.
+
+\vspace{0.5em}
+\noindent\textbf{\color{accent}Keywords:} UX Storyboard, Anonymous Platforms, Interest-Based Matching, Progressive Disclosure, Conversation Scaffolding, Community Building, Social Anxiety
+
+% ============================================================
+%  PROJECT CONTEXT
+% ============================================================
+\section{Project Context}
+
+CampusConnect is an anonymous, interest-based campus social platform designed to help college students connect with peers without social pressure.
+
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\color{accent}\small}l X@{}}
+Problem & College students struggle to form new connections due to closed friend groups, initiation anxiety, and fear of judgment.\\[4pt]
+Solution & A platform that enables anonymous, interest-driven interaction between verified campus students, with system-assisted conversation scaffolding and progressive trust-building.\\[4pt]
+Core Features & Campus email verification, interest-based matching, pseudonymous profiles, AI-suggested conversation prompts, inactivity nudges, mutual-consent identity reveal, community group chats.
+\end{tabularx}
+
+% ============================================================
+%  USE CASE 1
+% ============================================================
+\newpage
+\section{Use Case 1 — First Connection}
+
+\subsection{Narrative}
+
+\begin{narrative}
+A lonely fresher discovers CampusConnect, verifies via campus email, builds an anonymous profile with interest tags and a geometric avatar, gets matched with someone who shares their love for football, chats anonymously using system-suggested prompts, eventually reveals their identity through mutual consent, and meets their new friend in person at the campus caf\'{e}. The journey transforms them from ``I don't fit in'' to ``Glad I reached out.''
+\end{narrative}
+
+\subsection{Storyboard}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{storyboard_combined.png}
+\caption{Use Case 1 — 8-panel storyboard. Read left-to-right, top-to-bottom. Row~1: Problem space, system entry and Onboarding. Row~2: matching, conversation,Trust building and real-world outcome}
+\end{figure}
+
+\newpage
+
+\subsection{Key Insights}
+
+\begin{insight}
+\textbf{Low-pressure entry.} The anonymous, interest-only onboarding removes the social stakes that prevent students from joining traditional platforms.
+\end{insight}
+
+\begin{insight}
+\textbf{Scaffolded initiation.} System-generated conversation prompts (``Which football team do you support?'') eliminate the ``what do I even say?'' paralysis identified in user research.
+\end{insight}
+
+\begin{insight}
+\textbf{Progressive disclosure.} Identity reveal is optional, mutual-consent, and user-controlled — ensuring zero social pressure throughout the interaction.
+\end{insight}
+
+\begin{insight}
+\textbf{Digital-to-physical bridge.} The system doesn't stop at chat — it facilitates the transition from anonymous digital conversation to real-world friendship.
+\end{insight}
+
+% ============================================================
+%  USE CASE 2
+% ============================================================
+\newpage
+\section{Use Case 2 — Sustained Engagement \& Community Growth}
+
+\subsection{Narrative}
+
+\begin{narrative}
+A promising conversation between two matched students goes silent for 3 days. The system detects the inactivity and sends a contextual nudge: ``It's been a while! Try this: `Did you catch the match last night?'\thinspace'' The student taps ``Use $\rightarrow$'', the conversation restarts, and the connection is saved. As the student becomes more active, they discover the Community tab — joining interest-based group chats like Football Fans and Design Club. They transition from a single recovered conversation to an active member of multiple campus communities, going from ``I don't fit in'' to ``I found my people.''
+\end{narrative}
+
+\subsection{Storyboard}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{uc2_storyboard_combined.png}
+\caption{Use Case 2 — 6-panel storyboard. Row~1: Conversation silence, system nudge, and recovery. Row~2: Community discovery, group engagement, and real-world belonging.}
+\end{figure}
+
+
+
+\subsection{Key Insights}
+
+\begin{insight}
+\textbf{Proactive scaffolding.} The system doesn't passively wait for users to re-engage — it detects inactivity and intervenes with a contextual, interest-relevant prompt. This is not a generic notification; it's personalized conversation recovery.
+\end{insight}
+
+\begin{insight}
+\textbf{One-tap recovery.} The ``Use $\rightarrow$'' button reduces the re-initiation effort to zero. The student doesn't need to think about what to say — the system has already done that work.
+\end{insight}
+
+\begin{insight}
+\textbf{1-on-1 to community.} The platform expands beyond individual pairings into interest-based group chats, building social infrastructure — not just individual connections.
+\end{insight}
+
+\begin{insight}
+\textbf{Organic growth.} The student's journey from a single recovered chat to multiple community memberships demonstrates the platform's compounding network effect.
+\end{insight}
+
+% ============================================================
+%  SYSTEM DESIGN
+% ============================================================
+\newpage
+\section{System Intervention Map}
+
+Each system feature is mapped to the user problem it addresses, the use case that demonstrates it, and the underlying UX principle.
+
+\vspace{0.5em}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{3.2cm} >{\raggedright}p{2.8cm} c X@{}}
+\toprule
+\textbf{System Feature} & \textbf{Problem Solved} & \textbf{UC} & \textbf{UX Principle} \\
+\midrule
+Campus email verification & ``Who are these people?'' & 1 & Trust through institutional gatekeeping \\
+Interest tags + geometric avatar & Identity exposure anxiety & 1 & Identity-light onboarding \\
+Interest-based matching + \% score & ``How do I find people like me?'' & 1 & Algorithmic relevance \\
+AI-suggested prompts & ``What do I even say?'' & 1 & System-assisted initiation \\
+Pseudonymous chat & Social performance anxiety & 1 & Anonymity as safety net \\
+Inactivity nudge & Conversation goes silent & 2 & Proactive scaffolding \\
+One-tap prompt use & Re-initiation friction & 2 & Zero-effort recovery \\
+Mutual-consent identity reveal & Premature vulnerability & 1 & Progressive disclosure \\
+Community group chats & Isolation beyond 1-on-1 & 2 & Social infrastructure \\
+Offline transition support & Digital-only ceiling & 1 & Digital $\rightarrow$ physical bridge \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ============================================================
+%  PROBLEM-SOLUTION MAPPING
+% ============================================================
+\section{Problem--Solution Mapping}
+
+\vspace{0.3em}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{3.8cm} >{\raggedright}p{4cm} X@{}}
+\toprule
+\textbf{User Problem} & \textbf{Where It Appears} & \textbf{How the System Solves It} \\
+\midrule
+Difficulty initiating conversations & UC1: student stares at empty chat & System-generated, interest-contextualized prompts with one-tap send \\
+Existing closed social groups & UC1: protagonist excluded in canteen & Interest-based matching bypasses existing social gatekeeping \\
+Fear of judgment & UC1: ``They'll think I'm weird'' & Anonymous profiles, pseudonyms, no photos required \\
+Identity exposure on sign-up & UC1: onboarding flow & Interest-only profile with comfort-level slider \\
+Conversations dying silently & UC2: chat goes quiet for 3 days & Contextual inactivity nudge with suggested prompt \\
+Isolation beyond one connection & UC2: single chat $\rightarrow$ community & Interest-based group chats and community tab \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\newpage
+% ============================================================
+%  DESIGN DECISIONS
+% ============================================================
+\section{Storyboard Design Decisions}
+
+\subsubsection{Visual Narrative}
+\begin{itemize}
+\item \textbf{Bookend composition} — UC1 opens and closes in the same campus canteen; the location is identical, the emotion is opposite. Visual proof of transformation.
+\item \textbf{Color temperature arc} — Panels progress from cool desaturated blues (isolation) to warm golden amber (connection). Chromatic storytelling encodes the emotional journey.
+\item \textbf{Phone UI presence} — The phone screen grows from absent (Panels 1--2) to dominant (Panels 3--7), then recedes (Panels 8--9) as real connection replaces digital scaffolding.
+\end{itemize}
+
+\subsubsection{Character \& Identity}
+\begin{itemize}
+\item \textbf{Consistent protagonist} — Same grey hoodie, dark wavy hair across all panels. Zero cognitive load for character re-identification.
+\item \textbf{Geometric avatars} — No human likeness until explicit reveal. Reinforces the anonymity principle as a visual metaphor.
+\item \textbf{Natural dialogue} — Authentic chat messages with emojis (``Bar\c{c}a fan since forever'') ground the storyboard in real communication patterns.
+\end{itemize}
+
+\subsubsection{System Behaviour}
+\begin{itemize}
+\item \textbf{Proactive nudge design} — UC2 shows the system intervening with a \textit{contextual} prompt, not a generic ``You have a message'' notification. The nudge uses shared interest data.
+\item \textbf{Community as expansion} — The final panels of both use cases expand scope from individual connection to group belonging — demonstrating network effects.
+\end{itemize}
+
+% ============================================================
+%  CONCLUSION
+% ============================================================
+\vspace{1.5em}
+{\color{rule}\hrule height 0.5pt}
+\vspace{1em}
+
+\begin{center}
+{\large\color{ink}\textit{CampusConnect — Your people are already here.}}\\[6pt]
+{\small\color{mid} UX Storyboard $\cdot$ Professional Case Study Artifact $\cdot$ 2026}
+\end{center}
+
+\end{document}

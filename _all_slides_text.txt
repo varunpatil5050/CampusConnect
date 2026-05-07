@@ -1,0 +1,3611 @@
+
+================================================================================
+FILE: Class 1 - 6 (5 January - 27 January).pdf
+================================================================================
+
+--- Page 1 ---
+USER INTERACTION AND USABILITY OF DIGITAL PRODUCTS
+Dr. Raman Saxena PhD.
+Professor, HCD/HCI & DT
+Software Engineering Research Center, IIIT Hyderabad
+User Interface Design - NIFT - Aug 2022 RAMAN SAXENA
+
+--- Page 2 ---
+User Interaction and Usability of Digital Products
+CLASS-1
+5 Jan 2026
+
+--- Page 3 ---
+Let’s do an activity!
+You need to identify what you
+see in next slides?
+
+--- Page 4 ---
+1
+
+--- Page 5 ---
+2
+
+--- Page 6 ---
+3
+
+--- Page 7 ---
+4
+
+--- Page 8 ---
+5
+
+--- Page 9 ---
+6
+
+--- Page 10 ---
+7
+
+--- Page 11 ---
+8
+
+--- Page 12 ---
+9
+
+--- Page 13 ---
+Human Interaction with Outside World!
+
+--- Page 14 ---
+User Interaction and Usability of Digital Products
+CLASS-2
+8 Jan 2026
+
+--- Page 15 ---
+USER >>> PERSONAS
+INTERACTION >>> COGNITIVE MODEL/MENTAL MODELS
+& USABILITY >>> USE-ABILITY (YOUR’S VS. USER’S PoV)
+Of DIGITAL PRODUCTS >>> BEYOND MOBILE APPS &
+SOFTWARE APPLICATIONS
+DESIRED OUTCOME
+Deliver good USER EXPERIENCE >>> OUTCOME of the
+INTERACTION between USER and DIGITAL PRODUCTS
+
+--- Page 16 ---
+USER >>> PERSONAS
+INTERACTION >>> COGNITIVE MODEL/MENTAL MODELS
+& USABILITY >>> USE-ABILITY (YOUR’S VS. USER’S PoV)
+Of DIGITAL PRODUCTS >>> BEYOND MOBILE APPS &
+SOFTWARE APPLICATIONS
+DESIRED OUTCOME
+Deliver good USER EXPERIENCE >>> OUTCOME of the
+INTERACTION between USER and DIGITAL PRODUCTS
+
+--- Page 17 ---
+Yours Vs Their Point of View
+Your PoV
+End User
+>>>
+PoV
+<<<
+
+--- Page 18 ---
+The Central Question for
+any Human-Computer
+Interaction Initiative is,
+Who is/are the User(s)?
+
+--- Page 19 ---
+Persona
+• A persona = a behavioural model, not a stereotype
+• Built from patterns in users, not assumptions
+• Helps scope design decisions
+• Must include goals, motivations, frustrations, behaviours
+
+--- Page 20 ---
+Persona Anatomy
+• Name & profile
+• Goals
+• Academic context
+• Behaviours
+• Tools they use
+• Pain points
+• Motivations
+• Opportunities
+Example (Shortest Persona Form):
+“Arjun, 19, First-year student struggling with time management and discovering campus systems.
+
+--- Page 21 ---
+Persona
+
+--- Page 22 ---
+Persona Example!
+PERSONA
+
+--- Page 23 ---
+Persona Example!
+
+--- Page 24 ---
+Persona
+
+--- Page 25 ---
+Persona
+
+--- Page 26 ---
+USER >>> PERSONAS
+INTERACTION >>> COGNITIVE MODEL/MENTAL MODELS
+& USABILITY >>> USE-ABILITY (YOUR’S VS. USER’S PoV)
+Of DIGITAL PRODUCTS >>> BEYOND MOBILE APPS &
+SOFTWARE APPLICATIONS
+DESIRED OUTCOME
+Deliver good USER EXPERIENCE >>> OUTCOME of the
+INTERACTION between USER and DIGITAL PRODUCTS
+
+--- Page 27 ---
+Human Interaction with Outside World!
+
+--- Page 28 ---
+Mental Models
+• A mental model is a person’s understanding of how something works and
+how their actions affect it.
+• People form mental models for everything they interact with, including
+products, places, and people.
+• Mental models help set expectations for what a product can and can’t do
+and what kind of value people can expect to get from it.
+• Mental models can also serve as bridges between experiences. For example,
+if you know how to steer a bicycle, you know something about how to
+steer a motorcycle.
+
+--- Page 29 ---
+Human Interaction with Computers before 1970
+Until the late 1970s, the only humans who interacted
+with computers were information technology
+professionals and dedicated hobbyists.
+IBM 701 (1953)
+
+--- Page 30 ---
+Human Interaction with Computers after 1970
+This changed disruptively with the emergence of personal
+computing in the later 1970s.
+Apple -II (1977) Digital VT 100 (1978) Apple Macintosh (1984) Microsoft Windows (1995)
+
+--- Page 31 ---
+Human Interaction with Computers Now
+Today we have Computers and Computing Devices in
+various forms with each and every one of us irrespective of
+who we are, what we do and where we live and where we
+use them. We are all interacting with them every day, every
+hour, every minute.
+
+--- Page 32 ---
+Human Interaction with Computers Now
+Siri, the speech-based intelligent assistant for Apple’s iPhone, VR Technology like
+Oculus Rift, which involves tactile elements of walking on different surfaces and
+even included obstacles that participants would have to navigate around used by
+hiking shoe brand MERRELL (Merrell Trailscape), to allow their customers to
+experience the shoes quality and performance, and the augmented reality glasses of
+Goggle’s Project Glass are recent examples of technology visions being turned
+into everyday HCI experiences.
+
+--- Page 33 ---
+Historical Trends of HCI
+1940s-1950s 1980s-1990s 2000s-2010s
+Mobile &Touchscreen
+Early Computing Cognitive Psychology
+Revolution
+Era Influence
+Key Development: The
+Key Focus: Initial Key Contribution: Cognitive
+proliferation of mobile
+interactions were psychology theories, such as
+devices and touchscreen
+predominantly based those by Donald Norman and
+interfaces transformed
+on punch cards and Jakob Nielsen, began
+HCI. Apple's introduction
+later command-line influencing HCI. Concepts
+of the iPhone in 2007
+interfaces. The focus like user mental models,
+popularised touch-based
+was on programming affordances, and usability
+interactions, leading to a
+and data input, with became prominent, leading to
+focus on responsive and
+little emphasis on a more user-centered design
+gesture-based design.
+user experience. approach .
+1980s
+1990s-2000s 2010s-…
+Graphical User Interface Social & Emotional
+Ubiquitous Computing
+(GUI) Revolution Design
+Key Trends: The shift
+Key Development: The Key Trends: The HCI
+towards ubiquitous
+introduction of graphical landscape has evolved to
+computing emphasised
+interfaces, popularised by the consider emotional and
+seamless integration of
+Xerox Alto and later adopted social aspects. Designers
+technology into everyday
+by Apple's Macintosh and now emphasise creating
+life. Mark Weiser's vision
+Microsoft Windows, marked a products that evoke
+of "calm technology"
+significant shift. GUIs made positive emotions, foster
+highlighted the
+interactions more visual and social connections, and
+importance of
+intuitive, allowing users to provide a more holistic
+unobtrusive and context-
+interact with computers using user experience.
+aware interactions.
+icons, windows, and a mouse
+
+--- Page 34 ---
+USER >>> PERSONAS
+INTERACTION >>> COGNITIVE MODEL/MENTAL MODELS
+& USABILITY >>> USE-ABILITY (YOUR’S VS. USER’S PoV)
+Of DIGITAL PRODUCTS >>> BEYOND MOBILE APPS &
+SOFTWARE APPLICATIONS
+DESIRED OUTCOME
+Deliver good USER EXPERIENCE >>> OUTCOME of the
+INTERACTION between USER and DIGITAL PRODUCTS
+
+--- Page 35 ---
+Persona
+Usability is the degree to which a product or system can be
+used by specific users to achieve specific goals effectively,
+efficiently, and with satisfaction in a given context of use.
+This definition comes from the ISO 9241-11 standard — the
+most widely accepted definition in HCI.
+
+--- Page 36 ---
+Three Core Components of Usability
+Effectiveness
+How accurately and completely users can achieve their goals.
+• Can they complete the task?
+• Do they make many errors?
+• Does the interface support correct task completion?
+Example:
+Can a student successfully submit an assignment in the LMS?
+
+--- Page 37 ---
+Three Core Components of Usability
+Efficiency
+How quickly and with how much effort users complete tasks.
+• Time on task
+• Number of clicks / steps
+• Physical or cognitive effort required
+Example:
+Does it take 10 minutes or 2 minutes to find the course schedule?
+
+--- Page 38 ---
+Three Core Components of Usability
+Satisfaction
+User’s comfort level and positive attitude toward using the
+product.
+• “How easy was it?”
+• “Did you enjoy using it?”
+• “Would you use it again?”
+Example:
+Do students like the university app or feel frustrated?
+
+--- Page 39 ---
+Additional Usability Dimensions (Nielsen’s 5 Quality Components)
+Additional Usability Dimensions (Nielsen’s 5 Quality Components)
+Jakob Nielsen expands usability into five measurable elements:
+1.Learnability – How easy is it for new users to get started?
+2.Efficiency – How fast can experienced users perform tasks?
+3.Memorability – Can users return later and still know how it works?
+4.Errors – How many errors? How severe? How easily recoverable?
+5.Satisfaction – How pleasant is the experience?
+
+--- Page 40 ---
+USER >>> PERSONAS
+INTERACTION >>> COGNITIVE MODEL/MENTAL MODELS
+& USABILITY >>> USE-ABILITY (YOUR’S VS. USER’S PoV)
+Of DIGITAL PRODUCTS >>> BEYOND MOBILE APPS &
+SOFTWARE APPLICATIONS
+DESIRED OUTCOME
+Deliver good USER EXPERIENCE >>> OUTCOME of the
+INTERACTION between USER and DIGITAL PRODUCTS
+
+--- Page 41 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 42 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 43 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 44 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 45 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 46 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 47 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 48 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 49 ---
+Context of Digital Products beyond Software, Web & Mobile
+Applications
+
+--- Page 50 ---
+USER >>> PERSONAS
+INTERACTION >>> COGNITIVE MODEL/MENTAL MODELS
+& USABILITY >>> USE-ABILITY (YOUR’S VS. USER’S PoV)
+Of DIGITAL PRODUCTS >>> BEYOND MOBILE APPS &
+SOFTWARE APPLICATIONS
+DESIRED OUTCOME
+Deliver good USER EXPERIENCE >>> OUTCOME of the
+INTERACTION between USER and DIGITAL PRODUCTS
+
+--- Page 51 ---
+User Experience?
+
+--- Page 52 ---
+COFFEE MACHINE EXPERIENCE
+
+--- Page 53 ---
+COFFEE MACHINE EXPERIENCE
+
+--- Page 54 ---
+COFFEE MACHINE EXPERIENCE
+WOW!
+Sir I am your new Coffee/ Let me get some
+Tea machine! I dispense Tea, but where
+Tea, Coffee etc. etc. should I place the
+What you want sir?
+?
+Cup
+
+--- Page 55 ---
+COFFEE MACHINE EXPERIENCE
+This looks like the
+tea dispenser as
+the other one
+looks like for the
+!
+steam
+
+--- Page 56 ---
+COFFEE MACHINE EXPERIENCE
+You have 2 choices.
+?
+What you want sir
+Wow, I can
+!
+choose
+
+--- Page 57 ---
+COFFEE MACHINE EXPERIENCE
+Ok I will take
+normal Tea
+
+--- Page 58 ---
+COFFEE MACHINE EXPERIENCE
+Enjoy your tea sir!
+Where is the Tea? It’s all
+water.
+Why from here?
+
+--- Page 60 ---
+COFFEE MACHINE EXPERIENCE
+OK, Now I understand ,
+this is the dispenser. I
+should have placed the
+cup here!
+
+--- Page 61 ---
+COFFEE MACHINE EXPERIENCE
+Sir please try OK, One more time!
+something else. I will take milk.
+
+--- Page 62 ---
+COFFEE MACHINE EXPERIENCE
+OK, since this is the
+dispenser so I should
+place the cup
+here!
+
+--- Page 63 ---
+COFFEE MACHINE EXPERIENCE
+I can’t believe this!
+BAD!
+I better go without it.
+
+--- Page 64 ---
+So How is the Experience?
+• A frustrated customer/user
+• Negative user experience
+• Waste of time, efforts and resources
+
+--- Page 65 ---
+Historical Trends of UX Design
+1980s-1990s 2010s 2000s-Present
+Usability Era
+Emotional Design
+Inclusive Design and Accessibility
+Key Focus:The early
+Key Concept The concept of
+Key Focus: The importance of
+focus was on making
+emotional design gained traction,
+inclusive design, ensuring that
+products usable and
+recognising the impact of
+products are accessible to users of
+efficient. The emphasis
+aesthetics and emotional appeal
+diverse abilities, has gained
+was on eliminating
+on user satisfaction. Designers
+attention. This reflects a commitment
+obstacles and improving
+began considering how products
+to providing a positive experience for
+efficiency in tasks through
+make users feel beyond
+all users.
+better interfaces.
+functional aspects.
+.
+1990s-… 2000s-Present 2000s-Present
+User-Centered Design Holistic User Experience Data-driven Design
+Key Contribution: The UCD Key Trends: The modern UX Key Trends: The use of
+movement gained perspective considers the analytics and data to
+prominence, advocating for entire user journey, from inform design decisions
+involving users throughout awareness to advocacy. It has become prevalent.
+the design process. Don encompasses various touch- Continuous improvement
+Norman's book "The Design points, channels, and based on user feedback
+of Everyday Things" devices, emphasising a and quantitative data is
+emphasised the importance holistic and cohesive user integral to enhancing the
+of user-centered approaches. experience. user experience.
+
+--- Page 66 ---
+User Interaction and Usability of Digital Products
+CLASS-3
+12 Jan 2026
+
+--- Page 67 ---
+User Interaction and Usability of Digital Products
+CLASS-4
+14 Jan 2026
+
+--- Page 68 ---
+User Interaction and Usability of Digital Products
+CLASS-5
+16 Jan 2026
+
+--- Page 69 ---
+Important building blocks of a successful (Digital) products
+Clear Purpose and Value Proposition - USEFULNESS
+Purpose: Clearly define the purpose of the product—what problem it solves or what need
+it fulfils.
+Value Proposition: Articulate the unique value the product brings to users, highlighting its
+benefits and advantages.
+
+--- Page 70 ---
+Important building blocks of a successful (Digital) products
+Intuitive and Engaging User Interface - EASE OF USE or USABILITY
+Intuitiveness and Engaging : Craft an intuitive visually appealing and interface that aligns
+with the user cognitive models, user interaction models and brand.
+Consistency: Maintain consistency in design elements, navigation, and interactions to
+create a seamless user experience.
+Accessibility: Design with accessibility in mind, considering users with disabilities and
+following accessibility standards.
+Feedback Loops: Incorporate mechanisms for users to provide feedback easily, facilitating
+continuous improvement.
+
+--- Page 71 ---
+Difference between, Interaction Design, UI Design, UX Design
+Interaction Design focuses on the behaviour and flow of the product, ensuring that
+interactions are smooth and intuitive.
+User Interface Design deals specifically with the visual elements of the product, aiming to
+create an aesthetically pleasing and user-friendly interface.
+User Experience Design encompasses both Interaction and User Interface Design, taking a
+holistic approach to create a positive and meaningful overall experience for users.
+
+--- Page 72 ---
+Difference between, Interaction Design, UI Design, UX Design
+Interaction Design (IxD):
+• Interaction Design focuses on facilitating effective and meaningful interactions
+between users and a digital product or system.
+• It is concerned with the overall flow and behaviour of the product, emphasising
+how users engage with it and the responses it provides.
+• Key aspects of Interaction Design include defining user pathways, creating
+intuitive navigation, and ensuring that users can accomplish their tasks
+seamlessly.
+• IxD often involves the creation of wireframes, prototypes, and the specification of
+interactive elements to guide the development team in implementing the designed
+interactions.
+
+--- Page 73 ---
+Difference between, Interaction Design, UI Design, UX Design
+User Interface Design (UID):
+• User Interface Design is a subset of both Interaction Design and User Experience
+Design.
+• UI Design specifically deals with the visual elements and presentation of the
+product.
+• It focuses on creating an aesthetically pleasing and user-friendly interface that
+aligns with the overall design and brand identity.
+• UI designers work on elements such as buttons, icons, colour schemes,
+typography, and layout.
+• Their goal is to make the interface visually appealing and easy to navigate,
+ensuring that users can interact with the product in a clear and intuitive way.
+
+--- Page 74 ---
+Difference between, Interaction Design, UI Design, UX Design
+User Interface Design (UXD):
+• User Experience Design encompasses a broader scope that includes both
+Interaction Design and User Interface Design.
+• UX Design is concerned with the overall experience a user has with a product,
+covering every aspect of their interaction from the first encounter to ongoing
+usage.
+• It involves understanding user needs, conducting user research, creating
+personas, and designing solutions that provide value and satisfaction.
+• UX Design aims to optimise the entire journey, considering aspects such as
+usability, accessibility, emotions, and the overall impact of the product on users.
+• UX designers often collaborate with various stakeholders, including developers
+and business analysts, to ensure a holistic and user-centered approach.
+
+--- Page 75 ---
+Historical perspectives on
+HCI and UX
+
+--- Page 76 ---
+Importance of
+User Experience & Usability
+in Digital products
+
+--- Page 77 ---
+HUMAN INTERACTION
+PRODUCTS PEOPLE
+SERVICES ENVIRONMENT
+APPLICATIONS SYSTEM
+
+--- Page 78 ---
+HMI or MMI
+Human Machine Interface (HMI), and Man Machine
+Interface (MMI) are all terms used to describe Equipment
+that allows an operator or system user to manipulate or
+control a machine or process to achieve a goal.
+USER INTERFACE MACHINE/PRODUCT/SYSTEM
+HMI / MMI
+
+--- Page 79 ---
+Human-Interaction with Technology
+The simplest and most common example of Human-Technology
+Interaction is the ON/OFF Switch, which allows the Humans to Interact
+with Electric Current (Technology) to fulfil their Goals of Lighting the
+Room or Turing it into Dark without Compromising their Safety and
+avoiding any Complexity/Assumptions in using it, leading to Simple and
+Efficient Human-Technology Interaction.
+Humans Human Task/Action Electrical Technology Human Goal
+
+--- Page 80 ---
+HMI or MMI
+INTERACTION BACKEND
+OUTCOME
+INTERFACE
+USER MACHINE/PRODUCT/SYSTEM
+HMI / MMI
+
+--- Page 81 ---
+Historical perspective of UX Design
+Context of Digital Products beyond Software and web/mobile
+
+--- Page 82 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-3
+
+--- Page 83 ---
+Cognitive Model as
+Task Flow
+
+--- Page 84 ---
+Classroom Assignment 1
+You have been using digital watch/clock for setting time and setting alarm.
+Probable you must be having a mental model of the process.
+Consider that the Wall Clock also has alarm function and you can do the
+following:
+1. SET TIME
+2. SET DATE
+3. SET UPTO TWO ALARMS - Daily and Weekly
+DESIGN THE REMOTE INTERACTION (Remote control) FOR ALL THE ABOVE
+TASKS.
+
+--- Page 85 ---
+The Conflict between
+User Mental/Cognitive Model
+and the Design Model
+
+--- Page 86 ---
+Mental Model Mismatch!
+• However, users’ mental models may not always match what a product can
+actually do.
+• Mismatched mental models can lead to unmet expectations, frustration,
+misuse, and product abandonment.
+• Often, product creators unintentionally set incorrect mental models for
+users by not considering the early user experience with a product or not
+fully explaining how the product works.
+
+--- Page 87 ---
+Mismatch Between Mental Model & Design Model
+OFF
+ON
+ASIAN MENTAL MODEL OF A SWITCH AMERICAN MENTAL MODEL OF A SWITCH
+ON – DOWN ON – UP
+OFF – UP OFF – DOWN
+
+--- Page 88 ---
+User Experience?
+• The user experience (UX) is how a user interacts with and experiences
+a product, system or service.
+• It includes a person's perceptions of utility, ease of use, and efficiency.
+• Improving user experience is important to most companies as well as the
+end users .
+• User experience is subjective. However, the attributes that make up the
+user experience are objective.
+
+--- Page 89 ---
+Goals of the User Experience?
+▪ Ease of Use
+▪ Low Cognitive Load and Low Human Error
+▪ High Efficiency
+▪ Delightful User Experience
+
+--- Page 90 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-5
+
+--- Page 91 ---
+Technology Acceptance Model (TAM)
+As per Technology Acceptance Model (Davis 1993), for a successful
+acceptance and adoption of a technology (information system) the
+system should have high “perceived usefulness” (Functionality/
+Features) and “perceived ease of use” (Usability - How the features are
+delivered and if they are easy to use by the intended users).
+
+--- Page 92 ---
+Human (User)-Centered Design of SW
+
+--- Page 93 ---
+The Human Action Cycle
+(HAC)
+
+--- Page 94 ---
+Human-Machine System
+HUMAN (USER/OPERATOR) MACHINE (PRODUCT/COMPUTER)
+DISPLAY INSTRUMENT
+PERCEPTION
+PROCESS
+INTERPRATION
+PRODUCTION
+(DECISIONS)
+CONTROL INSTRUMENT
+HANDLING OF
+CONTROL
+
+--- Page 95 ---
+The Human-Action Cycle (HAC)
+The human action cycle (Norman, 1988), also known as seven stages of actions
+is a psychological model that describes the steps users take when they interact
+with any product, system, and service.
+In particular, the HAC shows the way users perform actions and tasks to
+achieve their goals.
+The human action cycle involves both cognitive and physical activities.
+The model can be used to help evaluate the efficiency of a user interface (UI).
+Understanding the cycle requires understanding the user interface design
+principles of affordance, feedback, visibility and tolerance.
+
+--- Page 96 ---
+Human-Machine System
+HUMAN (USER) MACHINE
+DISPLAY
+SENSORY
+COGNITIVE
+PROCESSOR
+INTERFACE
+MOTOR CONTROL
+
+--- Page 97 ---
+THE HUMAN ACTION CYCLE
+The human action cycle goes through the following steps:
+▪ Decide a goal/objective
+▪ Decide and executes actions that move forwards toward
+that goal
+▪ Perceives and interprets the outcome of the actions to
+see whether the goal/objective will be achieved as
+anticipated
+▪ Recognize if the goal cannot be achieved, reformulate
+and repeate the cycle.
+
+--- Page 98 ---
+THE HUMAN ACTION CYCLE
+1. GOAL FORMATION
+EXECUTION
+EVALUATION
+STAGE
+STAGE
+7. COMPARING WHAT
+2. TRANSLATING THE
+HAPPENED WITH WHAT
+GOALS INTO TASKS
+WAS EXPECTED
+6. INTERPRETING THE
+3. PLANNING THE
+OUTCOME AS PER
+ACTION SEQUENCE
+EXPECTATIONS
+4. EXECUTING THE 5. PERCEIVING WHAT
+ACTION SEQUENCE HAPPENED
+USER INTERFACE OF THE SYSTEM
+
+--- Page 99 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-6
+
+--- Page 100 ---
+Human-Action Cycle (HAC)
+EXECUTION STAGE 1. Goal Formation EVALUATION STAGE
+7. Comparing what
+2. Translating the
+happened with what
+goals into tasks
+was expected
+6. Interpreting the
+3. Planning the
+outcome as per
+action sequence
+expectations
+5. Perceiving what
+4. Executing the
+Happened
+action sequence
+USER INTERFACE
+OF THE SYSTEM
+
+--- Page 101 ---
+THE HUMAN ACTION CYCLE
+There are three main stages in the cycle:
+Goal formation: This constitutes step one, which is a cognitive activity.
+Users need to be able to form appropriate goal(s) to use the UI
+effectively.
+Execution: This constitutes steps two, three, and four. During the
+execution stage, the users perform both cognitive and physical
+activities. Cognitive activities include translating the goals into tasks
+and planning the action sequences, whereas physical activities involve
+executing the sequences of actions.
+Evaluation: This constitutes steps five, six, and seven. These are all
+cognitive activities involving checking what has happened and
+comparing it with the desired outcome (the goal(s) that were formed
+in step one).
+
+--- Page 102 ---
+Human Action Cycle : Example - for sending a Parcel at a Post Office
+Seven stages of the human action cycle for sending a parcel at a post office.
+1 YOU FORM A GOAL - Post a parcel.
+- Prepare the parcel.
+2 YOU FORMULATES THE TASK
+- Walk to the post office to send the parcel.
+- Pick up the parcel.
+- Walk to the front door of the post office.
+3 YOU SPECIFY THE ACTION
+- Open the front door.
+- Close the front door.
+- Hands over the parcel to the counter assistant.
+- The counter clerk weighs the parcel.
+4 YOU EXECUTE THE ACTIONS
+- The counter clerk affixes the required postage stamps.
+- Pays for the postage.
+- Observes that the counter clerk has safely kept the parcel in the
+5 YOUR PERCIEVES THE OUTCOME
+mail box.
+- The parcel is now in the mailbag, ready for the journey to its
+6 YOU INTERPRE THE OUTCOME
+destination.
+7 YOU EVALUATE THE OUTCOME - The goal of sending the parcel has been achieved.
+
+--- Page 103 ---
+Questions to ask during each stage of the Human–Action Cycle
+Steps in HAC Questions
+FORM A GOAL ▪ Do the users have sufficient domain and task knowledge and sufficient understanding of their
+1 Forming a goal. work to form goals?
+▪ Does the UI help the users form these goals?
+FORMULATES THE TASK ▪ Do the users have sufficient domain and task knowledge and sufficient understanding of their
+2 Translating the goal into a task or work to formulate the tasks?
+a set of tasks. ▪ Does the UI help the users formulate these tasks?
+▪ Do the users have sufficient domain and task knowledge and sufficient understanding of their
+SPECIFY THE ACTION
+3 work to formulate the action Sequence?
+Planning an action sequence.
+▪ Does the UI help the users formulate the action sequence?
+▪ Can typical users easily learn and use the UI?
+▪ Do the actions provided by the system match those required by the users?
+EXECUTE THE ACTIONS
+4 ▪ Are the affordance and visibility of the actions good?
+Executing the action sequence.
+Do the users have an accurate mental model of the system?
+▪ Does the system support the development of an accurate mental model?
+PERCIEVES THE OUTCOME ▪ Can the users perceive the system’s state?
+5
+Perceiving what happened. ▪ Does the UI provide the users with sufficient feedback about the effects of their actions?
+INTERPRE THE OUTCOME ▪ Are the users able to make sense of the feedback? This depends on both the users and the UI.
+Interpreting the outcome If the task is complex and the users have not been trained, they may be unable to interpret the
+6
+according to the users’ outcome of their actions.
+expectations. ▪ Does the UI provide enough feedback for this interpretation?
+EVALUATE THE OUTCOME ▪ Can the users compare what happened with what they were hoping to achieve? This depends
+7 Evaluating what happened ▪ on their domain and task
+against what was wanted. ▪ knowledge and their understanding of their work, as well as the feedback from the UI.
+
+--- Page 104 ---
+ASSIGNMENT 1 - 5 Marks - Submission due by July 6th 2022
+Give an example of each of the seven stages of the human action cycle
+for “Withdrawing the money from the ATM”
+1 YOU FORM A GOAL
+2 YOU FORMULATES THE TASK
+3 YOU SPECIFY THE ACTION
+4 YOU EXECUTE THE ACTIONS
+5 YOUR PERCEIVES THE OUTCOME
+6 YOU INTERPRET THE OUTCOME
+7 YOU EVALUATE THE OUTCOME
+
+--- Page 105 ---
+USABILITY/ EASE OF USE/ USER FRIENDLY
+USER MENTAL DESIGN
+MODEL MODEL
+USABILITY
+EASE OF USE
+USER FRIENDLY
+
+--- Page 107 ---
+Communicating the Designer’s Understanding of the System
+Mental models enable users to reason about a system, to apply already held experience
+and knowledge about the world to system use. So when users approach an unfamiliar
+system, they subconsciously refer to their mental model, or user’s model.
+If the domain of the system or its possible use is already contained within their model,
+then they will have an idea of how to interact with the system (Rieman et al., 1994).
+If the domain is new and unfamiliar, their model will be of less help. Roberts et al. (1997,
+p. 51) suggest that when the differences between what is encountered in an unfamiliar
+system and existing knowledge are small, then “the new situation is easy to manage or
+‘intuitive’; however, if the differences are large, the situation becomes difficult.”
+
+--- Page 108 ---
+Communicating the Designer’s Understanding of the System
+MENTAL MODELS are user’s understanding of the USER INTERFACE (UI) which are BUILT
+unconsciously by the USER based on their DAY TO DAY EXPERIENCES
+USER apply these MODELS to similar situations in order to PRIDICT OUTCOMES.
+To INTERACT effectively with a USER INTERFACE, User need an ACCURATE MODEL of its
+BEHAVIOR.
+
+--- Page 109 ---
+Communicating the Designer’s Understanding of the System
+DESIGNER’ USER’S
+S MODEL MODEL
+how the system will appear to users
+(i.e. how they will understand it)
+SYSTEM
+IMAGE
+REFERENCE : Norman and Draper, 1986
+
+--- Page 110 ---
+Designer Model, User Model and System Image
+THE DESIGNER’S MODEL
+This is the designer’s understanding of a system. It includes both the
+structural and functional aspects of the system — both how it works and
+how to operate it. The designer’s model is usually complete and correct.
+.
+
+--- Page 111 ---
+Designer Model, User Model and System Image
+THE USER’S MODEL
+This is the user’s understanding of the system. Typically it contains mainly
+functional information, possibly incomplete and incorrect.
+
+--- Page 112 ---
+Designer Model, User Model and System Image
+THE SYSTEM IMAGE
+This includes the UI, supporting documentation, training, and so on.
+The purpose of the system image is to communicate enough of the
+designer’s model to the users so that they can create an accurate
+mental model of the system. The design of the system image should
+also take into account the users’ existing knowledge of the area.
+
+--- Page 113 ---
+System Image
+EXAMPLE : TOASTER
+▪ Written instructions on the box and A small
+leaflet in the box (generally remain inside or
+thrown away)
+▪ A small rotary dial with some markings
+▪ Two extra buttons, one marked RESET and
+another with a snowflake symbol
+▪ A slot across the top long enough and wide
+enough for a slice of bread
+▪ A lever-knob on the side that lowers the bread
+into the slot
+▪ Feedback from the system — a clicking noise
+while the bread is being
+▪ toasted, the sound of the bread being popped
+up, the appearance of the freshly cooked toast,
+and the smell of toast (or, sometimes, of
+burning bread)
+
+================================================================================
+FILE: Class 10 (12 February).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-10
+
+--- Page 2 ---
+Information Architecture
+Structuring the Information for the
+easy and efficient access of the same
+by the targeted user
+
+--- Page 3 ---
+Information Architecture (IA)
+Information Architecture (IA) is the art of organising and labelling an
+information space for optimal understanding and use.
+• Structure or categories for organising your content and functionality.
+• Different ways that people can navigate through the experience of your
+solution/product.
+• Intuitive workflows or multiple processes for getting task done.
+• Labels and language for communicating about the content.
+• Searching, Browsing, Filtering tools to help them find what they are looking
+for.
+
+--- Page 4 ---
+Information Architecture (IA)
+
+--- Page 5 ---
+Information Architecture (IA)
+
+================================================================================
+FILE: Class 12 (19 February).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-12
+
+--- Page 2 ---
+IA Approach
+• What is the User Goals/tasks?
+• What Information and Tools do you need to show to the users?
+• Based on their expectations and immediate situation, when do you show them?
+• How are the information and the tools categorised and ordered?
+• What do users need to do with them?
+• How many ways can you present those things and tasks? You might need
+more than one.
+• How can you make it usable from their point of view.
+IA, also includes designing workflows and tasks, the documentation related to
+this is recorded under User Stories and Task Flow Diagram
+
+--- Page 3 ---
+IA Approach
+Designing Information Architecture starts with determining the main user goals, helping us figure out our
+top level pages. We’ll start with the homepage/Home Screen, then link out to all the other main pages. To
+figure out what those main pages are, work out what the main actions you want users to perform are.
+For Example: For a food delivery app, users typically want to:
+1.Show Deals (Offers, Discounts, Attraction etc)
+2.Browse Restaurants & Dishes (Discover food options)
+3.Search & Filter (Find specific restaurants or cuisines)
+4.View Restaurant & Menu Details (Read about food options)
+5.Add Items to Cart & Customize Orders (Select food and add instructions)
+6.Place an Order & Make Payment (Checkout securely)
+7.Track Order Status & Delivery (Real-time tracking updates)
+8.Manage Orders & Reorder (View past orders, reorder easily)
+9.View & Leave Reviews (Check ratings and feedback)
+10.Access Account & Support (Manage profile, payment methods, contact support)
+11.Raise Issue (Report Issue/problem)
+
+--- Page 4 ---
+IA Approach - Separate Information from
+Presentation
+PRESENTATION LAYER
+Design: UI Design, Editorial/ Specific Components
+FUNCTIONALITY, INPUTS & OUTPUTS
+Design: Interaction Design, UI Patterns
+DATA and CONTENT
+START HERE
+Design: Information Architecture, Navigation Pattern
+
+--- Page 5 ---
+IA Approach - All Goals Vs Main Goals
+1.Show Deals (Offers, Discounts, Attraction etc)
+2.Browse Restaurants & Dishes (Discover food options)
+3.Search & Filter (Find specific restaurants or cuisines)
+4.View Restaurant & Menu Details (Read about food options)
+5.Add Items to Cart & Customize Orders (Select food and add instructions)
+6.Place an Order & Make Payment (Checkout securely)
+7.Track Order Status & Delivery (Real-time tracking updates)
+8.Manage Orders & Reorder (View past orders, reorder easily)
+9.View & Leave Reviews (Check ratings and feedback)
+10.Access Account & Support (Manage profile, payment methods, contact support)
+11.Raise Issue (Report Issue/problem)
+Differentiate between “All Goals” and “Main Goals”
+
+--- Page 6 ---
+HOME PAGE of FOOD DELIVERY APP
+Browse Restaurants Search & Filter Manage Orders Access Account Deals &
+& Dishes Restaurants & & Reorder & Support Offers
+
+--- Page 7 ---
+IA Approach
+Group Content
+Once we have the main pages in our hierarchy we can start grouping content
+within those pages. Think about what you want users to do on each page, just
+like you organise objects in your house based on how likely you are to use those
+things for main tasks in each room.
+Sort by Usefulness and User Flow
+The next important part of Information Architecture is determining the
+usefulness of each page and piece of content. We want to make sure that the
+content that users see is relevant to the page they’re on
+
+--- Page 8 ---
+IA Approach - Group Content
+1.Show Deals (Offers, Discounts, Attraction etc)
+2.Browse Restaurants & Dishes (Discover food options)
+3.Search & Filter (Find specific restaurants or cuisines)
+4.View Restaurant & Menu Details (Read about food options)
+5.Add Items to Cart & Customize Orders (Select food and add instructions)
+6.Place an Order & Make Payment (Checkout securely)
+7.Track Order Status & Delivery (Real-time tracking updates)
+8.Manage Orders & Reorder (View past orders, reorder easily)
+9.View & Leave Reviews (Check ratings and feedback)
+10.Access Account & Support (Manage profile, payment methods, contact support)
+11.Raise Issue (Report Issue/problem)
+
+--- Page 9 ---
+HOME PAGE of FOOD DELIVERY APP
+Browse Restaurants Search & Filter Manage Orders Access Account Deals &
+& Dishes Restaurants & & Reorder & Support Offers
+View Restaurant
+Raise Issues
+& Menu Details
+
+--- Page 10 ---
+HOME PAGE of FOOD DELIVERY APP
+Browse Restaurants Search & Filter Manage Orders Access Account Deals &
+& Dishes Restaurants & & Reorder & Support Offers
+View Restaurant
+Raise Issues
+& Menu Details
+Reviews Email
+Add to Cart Talk
+
+--- Page 11 ---
+HOME PAGE of FOOD DELIVERY APP
+Browse Restaurants Search & Filter Manage Orders Access Account Deals &
+& Dishes Restaurants & & Reorder & Support Offers
+View Restaurant
+Raise Issues
+& Menu Details
+Reviews Email
+Add to Cart Talk
+Place an Order & Make Payment
+
+--- Page 12 ---
+HOME PAGE of FOOD DELIVERY APP
+Browse Restaurants Search & Filter Manage Orders Access Account Deals &
+& Dishes Restaurants & & Reorder & Support Offers
+View Restaurant
+Raise Issues
+& Menu Details
+Reviews Email
+Add to Cart Talk
+Place an Order & Make Payment
+Track Order Status & Delivery
+
+--- Page 13 ---
+HOME PAGE of FOOD DELIVERY APP
+Browse Restaurants Search & Filter Manage Orders Access Account Deals &
+& Dishes Restaurants & & Reorder & Support Offers
+View Restaurant
+Raise Issues
+& Menu Details
+Reviews Email
+Add to Cart Talk
+Place an Order & Make Payment
+Track Order Status & Delivery
+
+================================================================================
+FILE: Class 13 (21 February) (1).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-13
+
+--- Page 2 ---
+Visualising Your Product
+Visualising your product refers to the process of creating a clear, tangible,
+and often graphical representation of your product idea to convey its
+functionality, design, and value to users, stakeholders, and team members.
+It helps bridge the gap between an abstract concept and a concrete solution
+by enabling people to understand, interact with, and provide feedback on
+the product before it is fully developed.
+
+--- Page 3 ---
+Interaction Design Between User &
+Features
+
+--- Page 4 ---
+Interaction Design Between User & Features
+Usability is a quality attribute that assesses how easy user interfaces are to use. The word
+"usability" also refers to methods for improving ease-of-use during the design process.
+Usability is defined by 5 quality components:
+• Learnability: How easy is it for users to accomplish basic tasks the first time they
+encounter the design?
+• Efficiency: Once users have learned the design, how quickly can they perform tasks?
+• Memorability: When users return to the design after a period of not using it, how
+easily can they reestablish proficiency?
+• Errors: How many errors do users make, how severe are these errors, and how easily
+can they recover from the errors?
+• Satisfaction: How pleasant is it to use the design?
+
+--- Page 5 ---
+User Task Analysis & Task Modelling
+Listing of actions a user carries out
+in performing a task
+
+--- Page 6 ---
+Task Analysis
+One of the most important steps in the design thinking or human-centered
+design (HCD) methodology is to define the users' problems.
+Task analysis is a method that helps you understand how users accomplish
+their goals and the steps they take to get there. The most common output of a
+task analysis is a diagram that outlines the user's actions and the system's
+responses.
+This means to clearly identify and articulate problems in the User Interaction
+and User Experience so that you can later begin the ideation process (i.e.,
+generate great ideas on how to solve said problems).
+
+--- Page 7 ---
+Task Analysis
+Example: a person goes to a restaurant to eat food :
+1. Reach restaurant
+2. Browse menu
+3. Order Food
+4. Wait for food to be served
+5. Verify if the ordered food is served
+6. Eat ordered food
+7. Pay the bill
+8. Leave Restaurant
+In Human Computer Interaction, task analysis is the recording of physical and perceptual
+actions of the user whilst executing the task.
+
+--- Page 8 ---
+Task Analysis
+Designers/Engineers can use Task Analysis to identify areas where
+additional support may be needed or to eliminate unnecessary steps.
+For example, designers may automate certain actions that users
+currently perform manually.
+One can approach a task analysis activity from two main viewpoints:
+Hierarchical Task Analysis: Consists of breaking down tasks into
+smaller sub-tasks.
+Cognitive Task Analysis: Focuses on tasks that require decision-
+making, problem-solving, memory, attention and judgment.
+
+--- Page 9 ---
+Task Analysis
+To ensure an effective task analysis process, it's essential to gather focused
+data during user research.
+Cognitive scientist and UX consultant Larry Marine suggests collecting five
+types of data during this phase:
+• Trigger: What initiates the task for the user?
+• Desired Outcome: How will users know they have successfully completed
+the task?
+• Base Knowledge: What will the users be expected to know when starting
+the task?
+• Artefacts: What resources or tools will users require during the task?
+
+--- Page 10 ---
+Task Analysis
+With your current
+information (data
+collected from user
+research) , you can sketch
+out how a user goes about
+their daily life by
+mapping out the sequence
+of activities required to
+achieve a goal.
+
+--- Page 11 ---
+User Task Analysis and Modelling
+Listing of actions a user carries out
+in performing a task
+
+--- Page 12 ---
+Task Modeling
+Distribution of Tasks between
+Users and Technology (Computer)
+
+--- Page 13 ---
+Task Analysis
+Task Analysis is the listing of actions a user carries out in performing a task.
+Example: a person goes to a restaurant to eat food :
+1. Reach restaurant
+2. Browse menu
+3. Order Food
+4. Wait for food to be served
+5. Verify if the ordered food is served
+6. Eat ordered food
+7. Pay the bill
+8. Leave Restaurant
+In Human Computer Interaction, task analysis is the recording of physical and perceptual
+actions of the user whilst executing the task.
+
+--- Page 14 ---
+Distribution of Task between Human & Machine
+HUMAN MACHINE
+CAPABILITIES CAPABILITIES
+▪ ▪
+LIMITATIONS LIMITATIONS
+▪ ▪
+
+--- Page 15 ---
+Distribution of Task between Human & Machine
+ACCENT, SPEED! ! NOISE AT THE CENTRE! !
+SPEAK
+!
+HEAR MEMORIZE RECALL TO CHOOSE MENU OPTION
+Name
+Location HEAR MEMORIZE SELECT CORRECT OPTION BASED ON INPUTS !
+QUERY? HEAR MEMORIZE RECALL NAME & TYPE !
+Telephone No.
+RECALL LOCATION & TYPE !
+PROCESSING
+ANSWER
+
+--- Page 16 ---
+Distribution of Task between Human & Machine
+MEMORY RECALL
+HUMAN
+ERROR
+CALLER CALLS UP THE CALL CENTRE IF THE RECALLED INPUTS ARE
+CORRECT OR WRONG?
+OPERATOR TAKES THE CALL
+YES YES/NO?
+YES
+CALLER PROVIDES DETAILS, NO NO
+E.G. NAME, LOACTION ETC. YES/NO?
+& ASKS FOR PHONE NO.
+SYSTEM PROCESS SYSTEM PROCESS
+THE INFORMATION THE INFORMATION
+OPERATORS LISTENS THE DETAILS IS OPERATOR ABLE TO RECALL THE
+AND MEMORIZES 3 INFORMATION DETAILS ONCE AGAIN?
+SYSTEM PROVIDES SYSTEM PROVIDES
+CORRECT INFO. WRONG INFO.
+OPERATOR RECALLS THE INPUTS TO
+DECIDE WHICH OPTION TO SELECT COMPUTER SHOWS AN OPTION
+SCREEN WITH INPUT FIELD
+OPERATOR PROVIDES THE ANSWER TO THE
+CALLER
+YES/NO? OPERATOR SELECTS AN OPTION
+YES
+Operator checks
+from the caller for
+NO
+more details
+
+--- Page 17 ---
+Distribution of Task between Human & Machine
+CALLER CALLS UP THE CALL CENTER
+OPERATOR TAKES THE CALL
+Operator ask the caller to provide
+CALLER PROVIDES DETAILS, more information
+E.G. NAME, LOACTION ETC.
+& ASKS FOR PHONE NO.
+OPERATOR PASSES THE
+INFORMATION TO THE CALLER
+OPERTATOR TYPES THE INPUTS ON THE
+DIGITAL SCRATCH PAD WHILE LISTENING TO
+THE CALLER
+SYSTEM PROCESS THE AND PRESENT A FORM SYSTEM PROCESSES
+WITH PRE-FILLED INFO TYPED BY THE USER & PROVIDE INFORMATION
+YES
+OPERATOR CHECKS IF HE NEED SOME MORE NO
+INOFRMATION FROM THE CALLER YES/NO? OPERATOR SELECTS OK
+
+================================================================================
+FILE: Class 13 (21 February).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-13
+
+--- Page 2 ---
+Visualising Your Product
+Visualising your product refers to the process of creating a clear, tangible,
+and often graphical representation of your product idea to convey its
+functionality, design, and value to users, stakeholders, and team members.
+It helps bridge the gap between an abstract concept and a concrete solution
+by enabling people to understand, interact with, and provide feedback on
+the product before it is fully developed.
+
+--- Page 3 ---
+Interaction Design Between User &
+Features
+
+--- Page 4 ---
+Interaction Design Between User & Features
+Usability is a quality attribute that assesses how easy user interfaces are to use. The word
+"usability" also refers to methods for improving ease-of-use during the design process.
+Usability is defined by 5 quality components:
+• Learnability: How easy is it for users to accomplish basic tasks the first time they
+encounter the design?
+• Efficiency: Once users have learned the design, how quickly can they perform tasks?
+• Memorability: When users return to the design after a period of not using it, how
+easily can they reestablish proficiency?
+• Errors: How many errors do users make, how severe are these errors, and how easily
+can they recover from the errors?
+• Satisfaction: How pleasant is it to use the design?
+
+--- Page 5 ---
+User Task Analysis & Task Modelling
+Listing of actions a user carries out
+in performing a task
+
+--- Page 6 ---
+Task Analysis
+One of the most important steps in the design thinking or human-centered
+design (HCD) methodology is to define the users' problems.
+Task analysis is a method that helps you understand how users accomplish
+their goals and the steps they take to get there. The most common output of a
+task analysis is a diagram that outlines the user's actions and the system's
+responses.
+This means to clearly identify and articulate problems in the User Interaction
+and User Experience so that you can later begin the ideation process (i.e.,
+generate great ideas on how to solve said problems).
+
+--- Page 7 ---
+Task Analysis
+Example: a person goes to a restaurant to eat food :
+1. Reach restaurant
+2. Browse menu
+3. Order Food
+4. Wait for food to be served
+5. Verify if the ordered food is served
+6. Eat ordered food
+7. Pay the bill
+8. Leave Restaurant
+In Human Computer Interaction, task analysis is the recording of physical and perceptual
+actions of the user whilst executing the task.
+
+--- Page 8 ---
+Task Analysis
+Designers/Engineers can use Task Analysis to identify areas where
+additional support may be needed or to eliminate unnecessary steps.
+For example, designers may automate certain actions that users
+currently perform manually.
+One can approach a task analysis activity from two main viewpoints:
+Hierarchical Task Analysis: Consists of breaking down tasks into
+smaller sub-tasks.
+Cognitive Task Analysis: Focuses on tasks that require decision-
+making, problem-solving, memory, attention and judgment.
+
+--- Page 9 ---
+Task Analysis
+To ensure an effective task analysis process, it's essential to gather focused
+data during user research.
+Cognitive scientist and UX consultant Larry Marine suggests collecting five
+types of data during this phase:
+• Trigger: What initiates the task for the user?
+• Desired Outcome: How will users know they have successfully completed
+the task?
+• Base Knowledge: What will the users be expected to know when starting
+the task?
+• Artefacts: What resources or tools will users require during the task?
+
+--- Page 10 ---
+Task Analysis
+With your current
+information (data
+collected from user
+research) , you can sketch
+out how a user goes about
+their daily life by
+mapping out the sequence
+of activities required to
+achieve a goal.
+
+--- Page 11 ---
+User Task Analysis and Modelling
+Listing of actions a user carries out
+in performing a task
+
+--- Page 12 ---
+Task Modeling
+Distribution of Tasks between
+Users and Technology (Computer)
+
+--- Page 13 ---
+Task Analysis
+Task Analysis is the listing of actions a user carries out in performing a task.
+Example: a person goes to a restaurant to eat food :
+1. Reach restaurant
+2. Browse menu
+3. Order Food
+4. Wait for food to be served
+5. Verify if the ordered food is served
+6. Eat ordered food
+7. Pay the bill
+8. Leave Restaurant
+In Human Computer Interaction, task analysis is the recording of physical and perceptual
+actions of the user whilst executing the task.
+
+--- Page 14 ---
+Distribution of Task between Human & Machine
+HUMAN MACHINE
+CAPABILITIES CAPABILITIES
+▪ ▪
+LIMITATIONS LIMITATIONS
+▪ ▪
+
+--- Page 15 ---
+Distribution of Task between Human & Machine
+ACCENT, SPEED! ! NOISE AT THE CENTRE! !
+SPEAK
+!
+HEAR MEMORIZE RECALL TO CHOOSE MENU OPTION
+Name
+Location HEAR MEMORIZE SELECT CORRECT OPTION BASED ON INPUTS !
+QUERY? HEAR MEMORIZE RECALL NAME & TYPE !
+Telephone No.
+RECALL LOCATION & TYPE !
+PROCESSING
+ANSWER
+
+--- Page 16 ---
+Distribution of Task between Human & Machine
+MEMORY RECALL
+HUMAN
+ERROR
+CALLER CALLS UP THE CALL CENTRE IF THE RECALLED INPUTS ARE
+CORRECT OR WRONG?
+OPERATOR TAKES THE CALL
+YES YES/NO?
+YES
+CALLER PROVIDES DETAILS, NO NO
+E.G. NAME, LOACTION ETC. YES/NO?
+& ASKS FOR PHONE NO.
+SYSTEM PROCESS SYSTEM PROCESS
+THE INFORMATION THE INFORMATION
+OPERATORS LISTENS THE DETAILS IS OPERATOR ABLE TO RECALL THE
+AND MEMORIZES 3 INFORMATION DETAILS ONCE AGAIN?
+SYSTEM PROVIDES SYSTEM PROVIDES
+CORRECT INFO. WRONG INFO.
+OPERATOR RECALLS THE INPUTS TO
+DECIDE WHICH OPTION TO SELECT COMPUTER SHOWS AN OPTION
+SCREEN WITH INPUT FIELD
+OPERATOR PROVIDES THE ANSWER TO THE
+CALLER
+YES/NO? OPERATOR SELECTS AN OPTION
+YES
+Operator checks
+from the caller for
+NO
+more details
+
+--- Page 17 ---
+Distribution of Task between Human & Machine
+CALLER CALLS UP THE CALL CENTER
+OPERATOR TAKES THE CALL
+Operator ask the caller to provide
+CALLER PROVIDES DETAILS, more information
+E.G. NAME, LOACTION ETC.
+& ASKS FOR PHONE NO.
+OPERATOR PASSES THE
+INFORMATION TO THE CALLER
+OPERTATOR TYPES THE INPUTS ON THE
+DIGITAL SCRATCH PAD WHILE LISTENING TO
+THE CALLER
+SYSTEM PROCESS THE AND PRESENT A FORM SYSTEM PROCESSES
+WITH PRE-FILLED INFO TYPED BY THE USER & PROVIDE INFORMATION
+YES
+OPERATOR CHECKS IF HE NEED SOME MORE NO
+INOFRMATION FROM THE CALLER YES/NO? OPERATOR SELECTS OK
+
+================================================================================
+FILE: Class 14 (23 February).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-14
+
+--- Page 2 ---
+Case Study1:
+Designing UX of a Software!
+Human-Centered Approach
+
+================================================================================
+FILE: Class 15 (05 March).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-15
+
+--- Page 2 ---
+Interaction Design
+User Interaction and UI Patterns…
+
+--- Page 3 ---
+Cognition & User Behaviour Pattern
+Related to UI/UX Design…
+
+--- Page 4 ---
+Cognition & User Behaviour Pattern Related to UI/UX Design
+Following are a few of the most common behaviours that people demonstrate as
+they relate to product interaction and design. A User Interaction that supports these
+patterns will assist the users in achieving their goals effectively and quickly.
+1. Self Exploration
+2. Instant Gratification
+3. Satisficing
+4. Deferred Choices
+5. Habituation
+6. Spatial Memory
+7. Prospective Memory
+8. Streamlined Limitation
+9. Microbreaks
+10.Social Proof and Collaboration
+11.Changed in Midstream
+
+--- Page 5 ---
+Self Exploration
+Unlike in the real world, interfaces make it easy for users to mend their mistakes. If you’re at the office
+and spill coffee on your skirt, then you’re kind of screwed — you can’t CTRL + Z that. Our interface
+designs, in contrast, should encourage users to explore the different options available and then allow
+them to get back where they started or undo any actions easily.
+Examples:
+• Back buttons making it easy to get back where I started
+• Trying photo filters but making it easy to undo if I don’t like the result
+• Saving history
+• Undo buttons for documents
+
+--- Page 6 ---
+Instant Gratification
+In our fast-moving digital world, everything is getting that much quicker and easier. Hungry? Need a
+ride? Uber is minutes away. Want a date? You could be matched with a potential date in a matter of
+seconds on dating apps.
+If our product isn’t providing an instant hit of dopamine, then it’s at risk of being disrupted by a
+competitor’s product that is. Consider in your design how you can give your users a feeling of
+satisfaction or achievement in the experience.
+Examples:
+• Getting a match on a dating app
+• A blast of Confetti when you complete a habit
+• Calling an Uber and immediately having one on the way
+• Hitting the snooze button
+
+--- Page 7 ---
+Satisfacing
+Word Satisfacing is the sum of satisfying and sufficing. This means that people
+will accept the "good enough" instead of "best", if it does not takes time and effort.
+For instance, an user opens a yoga app for the first time and he needs to find a button for videos. He'll
+likely scan the interface and go for the one that he thinks it "might be the video one". The user won't
+work hard to find the right button and there's a good chance that he'll leave your application if he
+doesn’t find it (or he will try wrong buttons until he finds the right one).
+Make the most important information simple for your user to grasp at a glance. If you’re relying on
+your users to read large blocks of text to understand how your product can benefit them, then you’re
+allowing the majority of potential users to fall through the cracks.
+Key points:
+• Make obvious options that are safe for the user to select
+• An interface should be easily scannable
+• Users will look for the first option that might work
+
+--- Page 8 ---
+Deferred Choices
+As UX designers, we should be considering where we can slim the fat wherever necessary. Don’t ask for
+unnecessary information, but more importantly, allow information to be entered later or make it
+optional.
+Anything that isn’t 100% necessary should be skippable.
+Key points:
+• Don’t have too many steps
+• Allow users to ‘skip’
+• Separate important questions from the ones that are less important
+• Allow users to add, change, or edit things later
+
+--- Page 9 ---
+Habituation
+“When you use an interface repeatedly, some frequent physical actions become reflexive: pressing
+Ctrl-S to save a document, clicking the Back button to leave a web page, pressing Return to close a
+modal dialog box, using gestures to show and hide windows — even pressing a car’s brake pedal.
+The user no longer needs to think consciously about these actions. They’ve become habitual.”
+If there is an industry-standard for interaction or UI, then it’s best to follow these conventions to be
+safe — redesigning existing patterns is generally more confusing than useful. Save your creativity for
+other aspects of the product.
+Examples:
+• CTRL + S, CTRL + Z
+• Swiping left or right to go to the next or previous screen
+• Pressing X to exit a dialog
+• Swiping down to refresh on mobile
+
+--- Page 10 ---
+Spatial Memory
+“When people manipulate objects and documents, they often find them again later by
+remembering where they are, not what they’re named.”
+“Spacial memory explains why it’s good to provide user-arranged areas for sorting documents and
+objects, such as the aforementioned desktop. When people arrange things themselves, they’re
+likely to remember where they put them.”
+Think about your application as though it’s a physical space. People will be arranging things in a way
+that they see fit, not how your algorithm thinks they should be. Make it easy for your users to re-
+arrange things and bookmark or save items for later.
+Examples:
+Grouping apps into folders
+Snapchat placing different screens with a swipe left, right, up, or down
+Arranging programs on a desktop
+Sorting cards in Apple wallet
+
+--- Page 11 ---
+Prospective Memory
+“I’m putting this here to remind myself to deal with it later.”
+“We arrange in prospective memory when we plan to do something in the future, and we
+arrange some way of reminding ourselves to do it. For example, if you need to bring a
+book to work the next day, the night before, you might put it on a table beside the front
+door. If you need to respond to someone’s email later, you might leave that email on your
+screen as a physical reminder.”
+Prospective memory doesn’t appear too frequently in interfaces, but it’s an important pattern to
+recognise and design for. The infrastructure for prospective memory is what’s most important.
+Allowing users to save drafts, be reminded of something later, or placing un-finished tasks in an easy to
+find spot will assist the user when they return to the task.
+Examples:
+• Leaving windows open as a reminder that something needs to be completed
+• Starring or marking an email as unread
+• Bookmarking websites to view later
+• Highlighting text in a document as a reminder to revise it later
+
+--- Page 12 ---
+Streamlined Limitation
+“I have to repeat this how many times?”
+“In many kinds of applications, users sometimes find themselves needing to perform the same
+operation over and over again. The easier it is for them, the better. If you can help reduce the
+operation down to one keystroke or click per repetition — or better, just a few keystrokes or
+clicks for all repetitions — you will spare users much tedium.”
+If your users are continuously repeating the same command or action — make a shortcut or workflow
+for it to make their life easier.
+Examples:
+• Autofill when you start typing something
+• Google Chrome auto-completing the query “yo” with “www.youtube.com”
+• Automating routine processes in Slack with workflow builder
+• “Delete All” or “Select All”
+
+--- Page 13 ---
+Microbreaks
+“I’m waiting for the train. Let me do something useful for two minutes.”
+“People often find themselves with a few minutes of downtime. They might need a mental break
+while working; they might be in line at a store or sitting in a traffic jam. They might be bored or
+impatient. They want to do something constructive or entertaining to pass the time, knowing they
+won’t have enough time to get deep into an online activity.”
+Interface should encourage users to use it in the spare 2 minutes they have on the elevator. Making it
+easy to learn something quickly, be entertained, or find the information they need. This goes back to
+instant gratification — if a user is confident that your application will give them a quick moment of
+delight, then they’ll come back again and again.
+Examples:
+• Scrolling through Instagram
+• Reading news
+• Playing a game
+• Responding to messages
+• Checking email
+
+--- Page 14 ---
+Social Proofs and Collaboration
+“What did everyone else say about this?”
+“People are social. As strong as our opinions might sometimes be, we tend to be influenced by
+what our peers say or do. And we are powerfully attuned to seeking approval from others and
+belonging to a group. We maintain social media identities. We contribute to groups and people we
+care about.”
+Social proof can make your product more compelling. It doesn’t necessarily need to include the user’s friends,
+though it can. Displaying items based on popularity will make your users feel less alone in their decision making. If
+others have chosen to do something and were pleased with their choice, then there’s a good chance that it’s a
+sensible option.
+Examples:
+• Reviews on Amazon, Airbnb, Yelp, etc.
+• Likes, reactions, shares, retweets, followers, number of friends, a blue checkmark, views etc.
+• Advice or recommended products from friends
+• “48 of your friends like this page”
+
+--- Page 15 ---
+Changed in Midstream
+Basically, you need to give opportunity for the user to change his mind during a
+task. It's important to make it easy for someone to start a task, stop in the middle
+and come back to it later to continue from where he left off.
+Example: an online store that keep your items on its cart even after a long time of
+inactivity or when you close the website.
+
+================================================================================
+FILE: Class 16 (9 March).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-16
+
+--- Page 2 ---
+Navigation Models…
+
+--- Page 3 ---
+Navigation Models…What is the navigational model for your site or app?
+How do the different screens (or pages, or spaces) link to each other, and
+how do users move between them?
+Global navigation is what’s found on every main screen. It usually takes the
+form of menus, tabs, and/or sidebars, and this is how users move around the
+formal navigational structure of the site.
+Utility navigation, also found on every main screen, contains links and tools
+related to non-content aspects of the site or application: sign-in, help, print,
+language tools, and so on.
+Associative and inline navigation embed links in or near the actual content.
+As the user reads or interacts with the site, these links present options that
+might be immediately relevant to the user. They tie content together thematically
+
+--- Page 4 ---
+Navigation Models… few models found in typical sites and apps
+Hub and Spoke Model
+Most often found on mobile devices, this architecture lists all
+the major parts of the site or app on the home screen, or
+“hub.”
+The user clicks or taps through to them, does what she needs
+to do, and comes back to the hub to go somewhere else.
+The “spoke” screens focus tightly on their jobs, making careful
+use of space—they may not have room to list all the other
+major screens.
+The iPhone home screen is a good example; the Menu Page
+pattern found on some websites is another.
+
+--- Page 5 ---
+Navigation Models… few models found in typical sites and apps
+Fully Connected
+Many websites follow this model.
+There’s a home page or screen, but it and every other page link
+to all the others—they each have a global navigation feature,
+such as a top menu.
+The global navigation may be a single level, or it might be deep
+and complex, with multiple levels and deeply buried content.
+As long as the user can reach any page from any other with a
+single jump, it’s fully connected.
+
+--- Page 6 ---
+Navigation Models… few models found in typical sites and apps
+Multi Levels
+This is also common among websites.
+The main pages are fully connected with each other, but the
+subpages are only connected among themselves (and usually to
+the other main pages, via global navigation).
+This is seen on sites that have subpages listed only in sidebars
+or sub tabs—users see these on menus that only show up after
+they’ve clicked the link for the main page or category. It takes
+two or more jumps to get from one arbitrary subpage to
+another.
+Using drop-down menus, the Fat Menus pattern, or the
+Sitemap Footer pattern with a multi-level site converts it to a
+fully connected one, which is preferable
+
+--- Page 7 ---
+Navigation Models… few models found in typical sites and apps
+Stepwise
+Slideshows, process flows, and Wizards lead the user step by step
+through the screens in a prescribed sequence. Back/Next links are
+prominent on the page.
+Pyramid
+A variant on the stepwise model, a pyramid uses a hub page or menu
+page to list an entire sequence of items or subpages in one place.
+The user picks out any item, jumps to it, and then has the option to use
+Back/Next links to step through other items in order.
+The User can go back to the hub page anytime. See the Pyramid
+pattern in this chapter for more.
+
+--- Page 8 ---
+Navigation Models… few models found in typical sites and apps
+Pun-and-Zoom
+Some artefacts are best represented as single large spaces, not
+many small ones. Maps, large images, large text documents,
+information graphics, and representations of time based media
+(such as sound and video) fall into this category.
+Panning and zooming are still navigation—so offer controls for
+panning (moving horizontally or vertically), zooming in and
+out, and resetting to a known position and state.
+
+--- Page 9 ---
+Navigation Models… few models found in typical sites and apps
+Flat Navigation
+Some types of applications need little or no
+navigation at all. Consider Canvas Plus Palette
+applications such as Photoshop, or other complex
+apps such as Excel—these offer tons of tools and
+functions that are easily reached via menus, toolbars,
+and palettes.
+Tools that don’t act immediately upon the work may
+be accessible via Modal Panels or step-by-step
+progressions. These types of applications seem to be
+qualitatively different from the other navigation styles
+listed here: the user always knows where he is, but he
+may not easily find the tools he needs because of the
+sheer number of features available at one time.
+
+--- Page 10 ---
+Navigation Models… few models found in typical sites and apps
+Model Panel
+This brings a user to a screen with no navigation options other than acknowledging its message,
+completing its form, or clicking the panel away.
+Modal panels often show up layered on top of a full screen or page, and are used for small,
+focused tasks that require the user’s full attention. Example:Dashboard
+
+--- Page 11 ---
+Navigation Models… few models found in typical sites and apps
+Clear Entry Points
+Clear entry points How does a user know where to start in a complex site or app? The Clear
+Entry Points pattern shows him where to go first. For first-time and infrequent users, it
+removes some of the burden of learning the site.
+A
+B
+
+--- Page 12 ---
+Navigation Models… few models found in typical sites and apps
+Bookmarks
+Bookmarks , permalinks, deep links, and Deep-linked State are all ways for a user to
+conveniently navigate to a point of his choice, anytime he wants, even if it’s deep inside a
+navigational structure. These give him a way to avoid traversing many links to get to a desired
+page or state.
+HTTP://
+
+--- Page 13 ---
+Navigation Models… few models found in typical sites and apps
+Escape Hatch
+When a user is hopelessly entangled in an app, reaches an error state, or gets deep linked into a
+page that he has no context for understanding, he needs an escape hatch, a well-labeled link to
+get back to a known place.
+
+================================================================================
+FILE: Class 17 - 22 (12 March - 02 April) .pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-17
+
+--- Page 2 ---
+Gestalt Principles
+UI/UX Design
+
+--- Page 3 ---
+PERCEPTION – GESTALT THEORY
+GESTALT refers to a structure, configuration, or layout that is unified and has specific
+properties that are greater than the simple sum of its individual parts. This work is
+inspired by three German psychologists, Wertheimer, Koffka and Kohler, in the late
+1920’s.
+There are over 114 laws of Gestalt; but artists and designers have focused on a handful
+of perceptual laws to improve their two dimensional (2D) works. Some of the most
+visually important of these gestalt visual laws are figure/ground, proximity, closure,
+similarity, continuation and uniform connectedness
+Designers are interested in the gestalt because they provided scientific method on
+human perception and our tendency to “group” things. To date, the use of this principle
+becomes the key element in the interactive media design.
+
+--- Page 4 ---
+PERCEPTION – GESTALT THEORY
+PROXIMITY
+Items that are located close together are usually perceived as a single group. The items in that
+group are considered to be distinct and different from items located further away.
+For example, in the following image, we seem to perceive three separate groups:
+o o o o o
+o o o o o o o o o o
+o o o o o o o o o o
+o o o o o o o
+For example, in the following image, we seem to perceive three separate groups:
+o o o o o o o o o o o o o
+o o o o o
+o o o o o o o o o o o o o
+o o o o o
+o o o o o o o o o o o o o
+The distance between the dots making up each row or column is less than the distance between a dot in one row or
+column and the nearest dot in the next row or column.
+
+--- Page 5 ---
+PERCEPTION – GESTALT THEORY
+PROXIMITY IN SITE NAVIGATION
+PROXIMITY IN GROUPING IMAGE
+
+--- Page 6 ---
+PERCEPTION – GESTALT THEORY
+PROXIMITY IN FORMS
+PROXIMITY IN ICONS
+
+--- Page 7 ---
+PERCEPTION – GESTALT THEORY
+SIMILARITY
+Visual items that share some property or attribute are perceived as belonging together,
+whereas items with differing properties or attributes are perceived as belonging to different
+groups.
+For example, in the following image, you can probably detect three groups, even though the items in
+those groups aren’t in proximity to each other:
+This is the law of similarity at work with two attributes: shape and color. The red triangles
+are easily detectable because they share the same shape and color, and the red triangles are
+distinguishable from the green circles and the grey squares because those items differ in
+those two attributes.
+
+--- Page 8 ---
+PERCEPTION – GESTALT THEORY
+SIMILARITY An example from UI design comes from file managers in operating systems: Usually, all of
+the files of the same type (like MP3 files) are decorated with the same icon, to provide a visual indication
+that those files share something in common.
+
+--- Page 9 ---
+PERCEPTION – GESTALT THEORY
+FIGURE-GROUND
+Take, for example, Hope for African
+Take, for example, the old Visit Norway Children Initiative logo shown below.
+logo shown below.
+The designers made use of both the
+foreground and background, creating three
+irregularly shaped objects (ocean waves, a
+tree branch, and a lump in a bird’s stomach
+— okay, I won’t swear to that last one) that A child is looking up at a woman,
+combine to form the outline of a person presumably his mother.
+with his or her arms outstretched.
+
+--- Page 10 ---
+PERCEPTION – GESTALT THEORY
+FIGURE-GROUND
+
+--- Page 11 ---
+PERCEPTION – GESTALT THEORY
+SYMMETRY
+Finland’s CSE (the nation’s Center for Science and Technology) has a very simple logo
+that illustrates the idea of symmetry in design.
+Though the logo sports two separate elements pointing in different directions and
+having different colors, the logo is easily viewed as a single entity because of
+symmetry.
+
+--- Page 12 ---
+HUMAN BODY STRUCTURE – PERCEPTION – GESTALT LAWS
+SYMMETRY
+
+--- Page 13 ---
+PERCEPTION – GESTALT THEORY
+COMMON FATE
+Visual elements moving together in the same direction simultaneously tend to be perceived as a
+group.
+For example, in Microsoft Windows or Mac OS, if you select a number of icons and then drag-and-drop
+them, partially-transparent copies of all of the selected icons move together as a group:
+
+--- Page 14 ---
+PERCEPTION – GESTALT THEORY
+COMMON FATE
+IN DROPDOWN MENU Drop-down and sliding menus shown below — especially the ones that
+"slide" as opposed to just appearing in the blink of an eye — appeal to the "common fate" principle.
+This main menu item has a slide-out sub-menu, so do the others. therefore the two items are related in
+our minds.
+
+--- Page 15 ---
+PERCEPTION – GESTALT THEORY
+CLOSURE
+Lines (or visual elements that are repeated to form lines) are more likely to be perceived together
+as a common visual unit if they appear to form the outline or “closure” of a surface or shape,
+even if that outline is not complete. The mind fills in any gaps in incomplete shapes, to achieve
+closure in the form of a familiar shape.
+EXAMPLE : the old IBM logo.
+You recognise the letters as an I, B, and an M, no problem there.
+But they aren’t letters at all; the whole thing is a compilation of bright blue horizontal lines
+arranged to create the perception of a set of letters.
+Our minds fill in the missing gap
+
+--- Page 16 ---
+PERCEPTION – GESTALT THEORY
+CLOSURE - The Law of Closure has significant implications for UX design, as it plays a
+crucial role in how users perceive and interact with digital interfaces. By leveraging this
+principle, designers can create more intuitive, visually appealing interfaces that guide
+users through the desired actions, improving overall user satisfaction and engagement.
+EXAMPLE
+Slack: In Slack’s messaging
+interface, the Law of Closure is
+applied by visually grouping
+messages within conversation
+threads, allowing users to easily
+follow and participate in
+discussions, resulting in a more
+seamless communication
+experience.
+
+--- Page 17 ---
+PERCEPTION – GESTALT THEORY
+Law of common region (Palmer, 1992)
+Visual items situated together in demarcated (bordered) regions are perceived as belonging
+together.
+For example, in this Print dialog from Microsoft Word, controls are contained in frames; obviously all of the
+controls in the “Copies” frame belong together and relate to controlling the number of copies:
+
+--- Page 18 ---
+EXAMPLES
+
+--- Page 19 ---
+EXAMPLES
+
+--- Page 20 ---
+EXAMPLES
+
+--- Page 21 ---
+Using AI Tools to Support Research
+Creating and Researching with
+“Synthetic User”
+
+--- Page 22 ---
+Create Synthetic User(s) using AI Tools
+Example Prompt: You are a synthetic user with the following profile:
+Name: Ravi Kumar
+Age: 19
+Location: Tier-2 city in India
+Occupation: Undergraduate engineering student
+Tech habits: Heavy smartphone user, short attention span, uses Instagram and YouTube
+daily
+Pain points: Information overload, difficulty focusing on long content
+Goals: Wants quick learning and career growth
+Act like this user and respond to questions exactly how Ravi would think, feel, and
+decide.
+
+--- Page 23 ---
+Create Synthetic User(s) with Multiple Persona using AI Tools
+Example Prompt: Generate 20 synthetic users for a university learning
+platform:
+For each user provide:
+- Name
+- Age
+- City
+- Personality traits
+- Technology habits
+- Pain points
+- Goals
+- Typical daily digital behaviour
+
+--- Page 24 ---
+Create Synthetic User(s) with Multiple Persona using AI Tools
+Example Synthetic User
+Name: Ayesha Khan
+Age: 21
+City: Hyderabad
+Personality: Curious but easily distracted
+Digital habits: 6–7 hours/day on phone
+Apps: Instagram, YouTube Shorts, ChatGPT
+Pain point: Too much information, low focus
+Motivation: Wants quick career growth
+Behaviour: Prefers short videos instead of reading
+
+--- Page 25 ---
+Create Synthetic User(s) with Multiple Persona using AI Tools
+Best Structure for a Synthetic User
+Demographics
+Behavior
+• age
+• daily routine
+• location
+• tech habits
+• income
+• media consumption
+• education
+Decision Model
+Psychographics
+• triggers
+• personality traits
+• barriers
+• motivations
+• priorities
+• fears
+• attitudes
+
+--- Page 26 ---
+Create Synthetic User(s) with Multiple Persona using AI Tools
+Demo.
+
+--- Page 27 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-18
+
+--- Page 28 ---
+Wireframe and Storyboards…
+Structure and Flow of information for efficient
+interaction of user with a digital product
+
+--- Page 29 ---
+Wireframes
+In UI (User Interface) design, a wireframe is a visual representation or blueprint of a
+website, application, or digital product.
+• Wireframes serves as a skeletal framework that outlines the layout, structure, and
+functionality of the interface without including detailed design elements such as
+colours, typography, or imagery.
+• Wireframes focus on the arrangement of elements, navigation flow, and overall user
+experience, providing a clear and concise overview of the interface's functionality.
+• Wireframes are typically created in the early stages of the design process to
+communicate ideas, gather feedback, and iterate on concepts before moving on to
+high-fidelity mockups and prototypes.
+• They help designers and stakeholders visualise the layout and interaction flow of the
+interface, ensuring that key features and content are appropriately prioritised and
+organised.the use cases for accessing it.
+
+--- Page 30 ---
+Wireframes
+
+--- Page 31 ---
+Wireframes
+In Key components of a wireframe include:
+Layout: The arrangement of elements such as navigation bars, content sections, buttons, and
+forms within the interface. Wireframes define the overall structure and spatial relationships
+between these elements.
+Content Hierarchy: The organisation of content elements based on their importance and
+relevance to the user. Wireframes outline the hierarchy of information, highlighting primary
+content and distinguishing it from secondary or tertiary content.
+Navigation: The pathways and interactions that allow users to navigate through the interface.
+Wireframes illustrate the placement of navigation elements such as menus, buttons, links, and
+breadcrumbs, as well as the flow between different screens or pages.
+Functionality: The basic functionality and interactions of the interface, including user
+actions such as clicking, scrolling, typing, and submitting forms. Wireframes indicate how
+users can interact with the interface to accomplish specific tasks or goals.
+Annotations: Additional notes, labels, or descriptions that provide context and clarification
+for various elements within the wireframe. Annotations may explain the purpose of specific
+features, highlight user requirements, or outline design considerations.
+
+--- Page 32 ---
+Storyboard and UI Screens
+In UI (User Interface) design, a
+storyboard is a visual representation
+of the user's journey or experience
+through an interface, often
+presented in a sequence of frames or
+panels.
+It serves as a narrative tool that
+illustrates the flow of interactions,
+transitions, and states within a
+digital product or application.
+Storyboards provide a structured
+and holistic view of the user
+experience, highlighting key
+interactions, screens, and content
+elements.
+
+--- Page 33 ---
+Information Design & Data Visualisation
+Visualising Information and Data for UX & Usability
+
+--- Page 34 ---
+Information Design and Data Visualisation
+Information Design and Data Visualisation is the practice of presenting information
+and data in a way that fosters an efficient and effective understanding of the
+information. It involves specific area of graphic design to arrange and present
+information and data in a clear, concise and effective manner rather than just
+attractive and artistically. visually attractive manner. It includes both structure and
+visualisation/presentation of information for optimal viewing leading to making
+complex information and data accessible, usable and meaningful.
+It is a structured approach to:
+• define the information to communicate for the targeted audiences,
+• the use cases for accessing it, and
+• the delivery method(s) to ensure that audiences can access and comprehend it easily
+and acquire the information they need.
+
+--- Page 35 ---
+Designing Usable Information
+Designing usable information means planning the access, presentation, flow, and
+support of information for particular uses.
+As more and more information is available in electronic rather than print format,
+information design must account for :
+• visual user interfaces,
+• interactive and non-linear access to information,
+• strategic cross-linking, and
+• highly individualised or random patterns of information access and use.
+
+--- Page 36 ---
+Designing Usable Information
+Information design and data visualisation incorporates aspects of:
+• usability,
+• information architecture,
+• technical communication, and
+• visual design.
+Specific design techniques that improve information usability include:
+• Grouping of related information
+• Organising and labelling information for coherent non-linear access
+• Cross-linking to provide redundant access to topics
+• Matching order or flow of information to user task flow
+• Using familiar terminology
+• Providing immediate, transparent access to mission-critical or frequently needed
+information
+
+--- Page 37 ---
+Information Design Vs. Data Visualisation
+Information design is data used as a
+storytelling tool. It’s data with a
+purpose. Information visualisations
+are more about informing the viewer
+about a data set and it’s specific parts.
+Conclusions have already been made
+for that data, and it’s being presented
+in a snack-able (digestible and
+visually engaging content) design.
+Data visualisations are raw data
+visualised in a way that permits the
+viewer to make their own
+conclusions. Data visualizations can
+be ever-evolving visuals with new
+data and information being added
+regularly.
+
+--- Page 38 ---
+User Interface (UI) Design and UI Designer
+• User interface or UI is a communication touchpoint between a user and a computer
+device/application/website.
+• UI design is a process of building application interfaces that facilitate and encourage
+the user to use the application.
+• UI design in Digital/Software products is made up of building blocks called UI
+elements.
+• A UI designer is responsible to weave these elements together to build a visual
+language. This visual language becomes a medium for the user to interact with the
+technological system.
+
+--- Page 39 ---
+User Interface (UI) Design Elements
+A typical UI Design is made up of the following elements:
+• Input Controls
+• Navigation Components
+• Informational Components
+• Containers
+
+--- Page 40 ---
+User Interface Design Elements - Input Controls
+Input controls
+• They are interactive elements that
+accept data inputs from the users.
+• A Text field is an example of
+input control.
+
+--- Page 41 ---
+User Interface Design Elements - Input Controls
+Other input control elements include:
+• Checkbox
+• Radio Button
+• Dropdown
+• Multi-select button
+• Switch
+Multi-select Button
+• Date/Time Picker
+Checkbox, Radio Button
+• Segmented Control
+Segmented Control
+• Slider
+• Number field
+• Stepper
+• Toggle
+Stepper
+Slider
+
+--- Page 42 ---
+User Interface (UI) Design Elements - Navigational components
+Navigational components help users to navigate a software product or website.
+Accordion is an example of the navigational UI element.:
+
+--- Page 43 ---
+User Interface (UI) Design Elements - Navigational components
+Breadcrumbs
+• Breadcrumbs are a nifty little tool that helps users keep track of their location within
+a website or application. Breadcrumbs show the relationship between a page and its
+higher-level pages, making it easy for users to retrace their steps and navigate their
+history.
+• Breadcrumbs encourage users to explore the rest of the site without getting lost.
+
+--- Page 44 ---
+User Interface (UI) Design Elements - Navigational components
+There are 3 types of breadcrumbs:
+• Hierarchical breadcrumbs are navigational that make the UI design an experience for the
+user
+For example Home > Resources > Blog > Case study
+• Attributable breadcrumbs are commonly found on e-commerce sites
+For example: Home > Women > Tops > Sleeveless
+• Historical breadcrumbs show the previously visited pages
+For example: Home > User-centered Design > User Interface Design
+
+--- Page 45 ---
+User Interface (UI) Design Elements - Navigational components
+Tags
+• Tags are used to label, organise, or
+categorise information. Tags are typically
+small rectangular or circular shapes that
+contain a keyword term or phrase that
+describes the content they are associated
+with.
+• Tags are used to filter and sort content,
+indicate the status or priority of an item, or
+label different types of content.
+• For example, in a blog, authors use tags
+with keywords like "saas marketing",
+"product marketing", etc. to categorise the
+content.
+
+--- Page 46 ---
+User Interface (UI) Design Elements - Navigational components
+Icons:
+• Icons add depth to information by elevating it
+visually. They’re a powerful tool for designers
+to communicate functionality and enhance the
+user experience in digital interfaces.
+• By using relevant, recognisable symbols and
+imagery, UI icons can make navigation more
+intuitive and efficient.
+• Icons also contribute to the overall aesthetic
+of a design, adding personality and style to
+the interface. When designing with icons,
+ensure there’s consistency, clarity, and
+accessibility.
+
+--- Page 47 ---
+User Interface (UI) Design Elements - Navigational components
+Buttons:
+Buttons are the primary purpose of buttons is to invoke a specific action from the user.
+Buttons are mainly placed to trigger decisions.
+There are different types of buttons namely:
+1. Solid buttons - They are primary buttons
+whose purpose is to help the reader further in
+their discovery journey
+2. Ghost buttons guide the user to secondary
+information like “Know more”, “Learn more”
+etc.
+3. Floating action buttons are icon-only
+buttons. Sometimes these buttons come with a
+shadow effect to give a 3-dimensional feel.
+
+--- Page 48 ---
+User Interface (UI) Design Elements - Navigational components
+Tabs:
+• Tabs make it easy to switch between views or sections of categorised information.
+• In the summer of 1997, a 25-year-old Pasadena software developer named Adam
+Stiles created a navigational device called tab. Tabs are ubiquitous. They
+revolutionised the way we use browsers.
+
+--- Page 49 ---
+User Interface (UI) Design Elements - Navigational components
+Menus:
+• A menu is a GUI element representing a variety of options to navigate categorised
+information in a digital application or website.
+• A menu is a set of options presented to the user of a computer application to help
+them find information or execute a function.
+
+--- Page 50 ---
+User Interface (UI) Design Elements - Informational components
+Informational Components are designed to convey relevant information to the
+users clearly and understandably.
+Here are its various types:
+• Error messages inform users about what went
+wrong and include instructions to resolve the
+problem
+• Tooltips provide additional information about
+icons or buttons
+• Carousels and comment bars organise and
+prioritise information for the users
+• Progress bars show the status of a task or
+action
+
+--- Page 51 ---
+User Interface (UI) Design Elements - Informational components
+• Labels and captions describe the
+content or function of a UI element
+• Help documentation guides users
+through complex features or
+workflows
+• Onboarding screens provide
+information about a product's features
+and benefits
+• Notifications alert the users about
+important events, warnings, or
+updates
+
+--- Page 52 ---
+User Interface (UI) Design Elements - Informational components
+• Status indicators show the availability
+of a feature or system
+• Feedback tools such as surveys or
+ratings collect user opinions and
+insights.
+• Containers are savvy little design
+elements that help keep page elements
+organised and tidy. By setting a
+maximum width that adjusts to a user's
+screen size, containers create a more
+user-friendly experience and ensure that
+content is displayed in a visually
+pleasing and consistent pattern. They’re
+used to group and organise relevant
+content in a unified manner.
+
+--- Page 53 ---
+Prototype Example
+Conversational User Interfaces…
+
+--- Page 54 ---
+“HairSmith” Bot
+Your personal hair care, grooming and wellness
+Design of Human-Bot Conversational UI
+
+--- Page 55 ---
+“HairSmith” Bot
+Bot introduce itself as a bot so the user know that
+Hi, I am Eva, HairSmith Bot
+they are not talking to human. - Sets expectations!
+BBoott 12:15 pm
+I can help you find our locations
+Next, the bot introduces it capability, what does
+near you, learn about our services
+The bot Support.
+and schedule appointments.
+BBoott 12:15 pm
+Next, initiate interaction so that user can start
+Before we get started, what should
+Interaction with the software.
+I call you?
+BBoott at 12:15 pm
+Raman
+Great to meet you Raman Making the user feel good and comfortable.
+BBoott at 12:15 am
+Guiding the user, how to initiate their task related
+To get started choose one of the
+to their goal.
+option below
+Bot at 12:15 am
+RTyapmea ynour message
+
+--- Page 56 ---
+“HairSmith” Bot
+Great to meet you Raman Making the user feel good and comfortable.
+Bot at 12:15 am
+To get started choose one of the Guiding the user, how to initiate their task related
+option below to their goal.
+Bot at 12:15 am
+Say “Menu” at anytime to see the Informing the user how to navigate back to Menu
+Menu when needed. –Path Traceback and Affordance.
+BBoott at 12:15 am
+Making the user aware what all he can do from here.
+My
+Location Services Settings
+Account
+Informing the user that there are more selection
+>
+Schedul available
+About
+e
+BBoott at 12:16 am
+Menu
+User can speak to give audio command.
+Type your message..
+
+--- Page 57 ---
+“HairSmith” Bot
+Say ‘Menu” at anytime to see the Informing the user how to navigate back to Menu
+action when needed. –Path Traceback and Affordance.
+BBoott at 12:15 am
+Making the user aware what all he can do from here.
+My
+Location Services Settings
+Account
+Informing the user that there are more selection
+>
+Schedul available
+About
+e
+BBoott at 12:16 am
+Menu User can make an audio command.
+My
+Location Services Settings
+Account
+>
+Schedul
+About
+e
+Bot at 12:16 am
+Type your message..
+
+--- Page 58 ---
+“HairSmith” Bot
+My
+LLooccaattiioonn Services Settings
+Account
+>
+Schedul
+About
+e
+BBoott at 12:16 am
+User can click location button or give audio command.
+Location
+A way to keep engaging the user and assuring them
+We have got lot of great locations!
+Know they are moving closer to their goal.
+BBoott at 12:17 pm
+Let’s find a location close to you.
+BBoott at 12:17 pm
+Suggesting any of the pin code or location can be
+What is your Pin Code (500084) or
+given with examples of both
+City/Area (Hyderabad/Kondapur)?
+BBoott at 12:17 pm
+500032 User can either type or give audio command.
+5Ty0p0e 0yo3u2r message..
+
+--- Page 59 ---
+“HairSmith” Bot
+500032
+...
+Here is our location near 500032 Making the user feel good and comfortable.
+User is provided with locations of HairSmith centers
+INDIRA
+Nearby their location.
+GACHIBOWLI
+NAGAR
+Informing the user that there are more centers
+Shop No. 2, HCU Campus 102, Street 7, Indira Ngr
+>
+Open Today until 9 PM Open Today until 8 PM available nearby, which can be accesses using scroll.
+More User can select a location or can see more centers
+HCU Indira Nagar
+Locations
+with in Gachibowli area.
+BBoott at 12:18 pm
+Say “Location” at anytime to see the Informing the user how to navigate back to Location
+locations nearby your area when needed. –Path Traceback and Affordance.
+Bot at 12:18 pm
+Type your message..
+
+--- Page 60 ---
+“HairSmith” Bot
+User is provided with locations of HairSmith centers
+INDIRA
+Nearby their location.
+GACHDILBFOWLI KONDAPUR
+NAGAR Informing the user that there are more centers
+SNhOo.p.2 N, FoF., 2In, nHeCrU P Claazmapus 110022,4 S Btraeseetm 7e, nInt,d Sirtare Negt r7 User can manage to navigate within the carousel
+> >> available nearby, which can be accesses using scroll.
+OOppeenn TTooddaayy uunnttiill 97 PPMM OOppeenn TTooddaayy uunnttiill 89 PPMM
+User can select a location or can see more centers
+More
+HDDCLLUFF KInodnidraa pNuargar with in Gachibowli area.
+Locations
+BBoott at 12:18 pm
+DLF User can click location button or give audio command.
+Here is more information about DLF
+Providing some more details for better decision.
+Location.
+Bot at 12:18 pm
+HairSmith-DLF MAP
+Providing navigation tool to know other details like
+Open Today until 7 PM >
+DIRECTIONS staff and service
+SScchheedduullee…… Directions…
+Bot at 12:18 pm
+Type your message..
+
+--- Page 61 ---
+“HairSmith” Bot
+HairSmith-DLF MAP
+Providing navigation tool to know other details like
+Open Today until 7 PM > staff and service in form of overview cards.
+DIRECTIONS
+SScchheedduullee…… Directions…
+Bot at 12:18 pm
+DLF-Schedule User can click location button or give audio command.
+A way to keep engaging the user and assuring them
+Ok, I help you schedule at DLF.
+Know they are moving closer to their goal.
+Bot at 12:18 pm
+HAIR CUT SHAVE
+Starting @ Rs. 250 Starting @ Rs. 150 Providing navigation tool to know about other
+Out Stylist will the Beard, or Clean shave >
+services they offer
+perfect look for you… you will look great…
+SScchheedduullee…… Directions…
+Bot at 12:19 pm
+Type your message..
+
+--- Page 62 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-20
+
+--- Page 63 ---
+Validating Your Design
+Prototyping…
+
+--- Page 64 ---
+Why Prototype?
+• Engineering is expensive, and making changes to a final product is often not as
+straightforward as one anticipate. So, finding and fixing errors during the design
+process is critical.
+• A prototype is a simplified version of a product or system that demonstrates its core
+functionality and features. It can range from low-fidelity sketches or wireframes to
+high-fidelity interactive simulations that closely resemble the final product.
+• Prototypes are created to validate design decisions, gather feedback from stakeholders
+or end-users, and identify usability issues early in the design process. They help
+designers and developers understand how users interact with the product and refine
+the user interface (UI) and user experience (UX) accordingly.
+• A prototype is a simulation of a final product which are used for testing and
+validating the product user interaction with the target user group before passing the
+final designs to engineering teams for the development process.
+
+--- Page 65 ---
+Prototype Qualities?
+Prototypes have four main qualities:
+Representation — The prototype itself, i.e., paper and mobile, or HTML
+and desktop.
+Precision — The fidelity of the prototype, meaning its level of detail—
+low-fidelity or high-fidelity.
+Interactivity — The functionality available to the user during the testing
+phase, e.g., fully functional, partially functional, or view-only.
+Evolution — The lifecycle of the prototype. Some are built quickly, tested,
+thrown away, and then replaced with an improved version (known as “rapid
+prototyping”). Others may be created and improved upon, ultimately
+evolving into the final product.
+
+--- Page 66 ---
+Types of Prototypes
+Low-Fidelity Prototypes: These are basic representations of the product,
+often created using sketches, paper prototypes, or simple wireframes. They
+focus on layout and structure rather than visual details.
+Medium-Fidelity Prototypes: These prototypes add more detail and
+functionality than low-fidelity ones. They may include interactive elements,
+such as clickable buttons or navigation menus, but still lack the full visual
+polish of the final product.
+High-Fidelity Prototypes: These prototypes closely resemble the final
+product in terms of both visual design and functionality. They often include
+realistic content, animations, and interactive features to provide a more
+immersive user experience.
+
+--- Page 67 ---
+Low Fidelity Prototypes
+Paper Prototypes
+• A paper prototype is a prototype that is drawn on a paper or a digital
+whitebaord.
+• Paper Prototypes works best during early design stages where design
+teams collaborate to explore many concepts fast. Team members sketch
+ideas by hand using simple lines, shapes, and text. The emphasis is on lots
+of ideas and speed, not aesthetics.
+
+--- Page 68 ---
+Medium Fidelity Prototypes
+
+--- Page 69 ---
+High Fidelity Prototypes
+
+--- Page 70 ---
+Advantages of Prototypes
+Early Validation: Prototypes allow designers to test ideas and gather
+feedback before investing time and resources into development, reducing
+the risk of building a product that doesn't meet user needs.
+Iterative Design: By quickly iterating on prototypes based on user
+feedback, designers can refine the user experience and address usability
+issues in an agile manner.
+Cost-Efficiency: Catching design flaws early in the process through
+prototyping can save significant time and money that would otherwise be
+spent on fixing issues during development or after the product launch.
+
+--- Page 71 ---
+Prototyping Tools
+• Adobe XD
+• Figma
+• Sketch
+• Framer
+• Justinmind
+• UXPin
+• Axure RP
+• Mockplus
+• Marvel
+• Proto.io
+
+--- Page 72 ---
+Validating Your Design
+Usability Evaluation…
+
+--- Page 73 ---
+Usability Engineering - Usability Evaluation
+There are three methods to evaluate usability of a product/
+software:
+• A heuristic evaluation/review
+• Expert Review
+• Usability Testing
+
+--- Page 74 ---
+Heuristic Evaluation/Review…
+
+--- Page 75 ---
+Usability Evaluation - Heuristics Evaluation/Review
+What It Is?
+• A heuristic evaluation/review is defined as a review of the user
+interface, looking closely at usability and user experience aspects.
+• It helps to identify many kinds of user experience problems.
+• It is conducted against a set of design principles — also known as
+heuristics.
+
+--- Page 76 ---
+Usability Evaluation - Heuristics Evaluation/Review
+Undertaking a heuristic evaluation has many benefits:
+• They can be performed at any stage during the design process.
+However, conducting one at the very beginning means you get
+feedback early on.
+• You can conduct them before or alongside other usability testing
+methods, such as tree testing or card sorting.
+• They can be much easier and cheaper to conduct than other research
+methods e.g., large scale in-person user research or other field
+research.
+• Depending on what you’re evaluating, they can be quite fast to
+conduct and obtain results.
+
+--- Page 77 ---
+Usability Evaluation - Heuristics Evaluation/Review
+Undertaking a heuristic evaluation has many benefits:
+• They can be performed at any stage during the design process.
+However, conducting one at the very beginning means you get
+feedback early on.
+• You can conduct them before or alongside other usability testing
+methods, such as tree testing or card sorting.
+• They can be much easier and cheaper to conduct than other research
+methods e.g., large scale in-person user research or other field
+research.
+• Depending on what you’re evaluating, they can be quite fast to
+conduct and obtain results.
+
+--- Page 78 ---
+Usability Evaluation - Heuristics Evaluation/Review
+• While heuristic evaluations have their many benefits, one of their
+biggest disadvantages is the need for experienced evaluators to
+conduct the study.
+• In a research paper titled “Finding usability problems through heuristic
+evaluation”, Nielsen Norman Group Principal Jakob Nielsen stated
+that the method is effective when evaluators are usability experts.
+These professionals can be hard to come by and can affect your
+budget.
+
+--- Page 79 ---
+Usability Evaluation - Heuristics Evaluation/Review
+The challenge in Heuristic Evaluation:
+• While heuristic evaluations have their many benefits, one of their
+biggest disadvantages is the need for experienced evaluators to
+conduct the study.
+• In a research paper titled “Finding usability problems through heuristic
+evaluation”, Jakob Nielsen stated that the method is effective when
+evaluators are usability experts. These professionals can be hard to
+come by and can affect your budget.
+
+--- Page 80 ---
+Ten Heuristic Evaluation/Review…
+
+--- Page 81 ---
+Usability Engineering - Heuristics Evaluation/Review
+10 Design principles Heuristics) developed by Jakob Nielsen are
+great place to start evaluating usability:
+1. Visibility of system status.
+2. Match between system and the real world.
+3. User control and freedom.
+4. Consistency and standards.
+5. Error prevention.
+6. Recognition rather than recall.
+7. Flexibility and efficiency of use.
+8. Help users recognise, diagnose, and recover from errors.
+9. Aesthetic and minimalist design.
+10. Help and Documentation.
+
+--- Page 82 ---
+Usability Engineering - Heuristics Evaluation/Review
+1. Visibility of system status
+The user cannot always see directly inside the system,
+It is important for a user to know“how far through the sign up process am I?”, “How
+much of this file is loaded?” and “How long will I have to wait for the next stage?”
+The system should always keep users informed about current state and actions through
+appropriate visual cues and feedback within reasonable time.
+
+--- Page 83 ---
+Usability Engineering - Heuristics Evaluation/Review
+1. Visibility of system status
+Meta’s(Facebook’s) Photo
+Kickstarter’s Project Creation
+Process : Starting a project on upload Process : Uploading a single
+photo usually only takes a couple of
+Kickstarter is a complicated process so it’s
+seconds but, even so, Facebook shows
+important that they’ve made it as easy as
+the user a progress bar so they know it’s
+possible. The users can clearly see which
+working and they can see when it will be
+sections of the form they have completed
+complete.
+and which are still to be done.
+
+--- Page 84 ---
+Usability Engineering - Heuristics Evaluation/Review
+2. Match between system and the real world - Design systems
+based on familiar ideas and concepts
+This is about creating similarity between a virtual system (such as a website)
+and a real world system that humans are more familiar with.
+We do this a lot — we talk about folders, pages, files, windows and buttons. All of
+these are real world concepts translated into a digital system.
+It’s also important to use appropriate language for the sort of system you’re
+designing.
+For example, a website aimed at teenagers would use different language to one
+aimed at the elderly.
+Furthermore, a device for some specific group of people, such as an app for
+photographers, should use relevant jargon.
+
+--- Page 85 ---
+Usability Engineering - Heuristics Evaluation/Review
+2. Match between system and the real world.
+Using real life metaphor in computer
+iBooks iPad application using the
+application.
+metaphor of wooden book shelf.
+
+--- Page 86 ---
+Usability Engineering - Heuristics Evaluation/Review
+Spotify’s Language : Spotify uses words and concepts like “Queue”, “Playlist”,
+“History”, “Lists” etc. All of these are things we’re familiar with from the real word,
+and they are words used in music listening offline too.
+
+--- Page 87 ---
+Usability Engineering - Heuristics Evaluation/Review
+3. User Control and Freedom
+Put the user in charge and give them the ability to do things freely. Users should
+have the ability to “go back” and fix mistakes without hassle.
+Users often choose system functions by mistake and will need a clearly marked
+"emergency exit" to leave the unwanted state without having to go through an
+extended dialogue. Support undo and redo.
+
+--- Page 88 ---
+Usability Engineering - Heuristics Evaluation/Review
+3. User Control and Freedom
+Mozilla suggesting some security tips History in Photoshop helps user in
+and handling exception. recovering previous steps.
+
+--- Page 89 ---
+Usability Engineering - Heuristics Evaluation/Review
+4. Consistency and standards
+There are certain things that have become convention,
+it is rarely a good idea to break these conventions in
+your designs.
+For example, users are used to links being highlighted
+with a different colour or an underline (or both). Some
+language has also become standard — users are more
+likely to be scanning around the page for the phrase
+“About Us” than “Get to know the team”.
+It’s also important to keep consistency within
+your own system. If the menu is in the top left
+on one page, it should be there on every page!
+Visual Image for each should be consistent and
+not changing within the system.
+
+--- Page 90 ---
+Usability Engineering - Heuristics Evaluation/Review
+5. Error Prevention
+It’s often possible to stop an error from even occurring. There are a couple of ways to do
+this.
+One is to design things clearly so, for example, the “delete” button is clearly distinct
+from the “save” button.
+Another is to detect if the user may have committed an error and ask them to confirm
+their action. This one should be used with careful consideration. Sometimes it is annoying
+to be asked to repeat an instruction, you don’t want to leave the user feeling like you think
+them incompetent. If there are no important consequences of an action, or it is easy to
+undo it, then perhaps its not necessary to ask the user to confirm. However if you’re
+confident you’ve detected an error, then the user will thank you for pointing it out.
+Even better than good error messages is a careful design which prevents a problem from occurring in the first
+place. Either eliminate error-prone conditions or check for them and present users with a confirmation
+option before they commit to the action.
+
+--- Page 91 ---
+Usability Engineering - Heuristics Evaluation/Review
+5. Error Prevention
+G-Mail Attachment Reminder
+
+--- Page 92 ---
+Usability Engineering - Heuristics Evaluation/Review
+6. Recognition rather than Recall
+It’s a lot easier to recognise something when you see it, then it is to remember it cold. Users
+should be given options to choose from, instead of having to think up possible options
+themselves.
+Foursquare’s suggestions - Foursquare, User needs to know what they are into so they
+can give the user good recommendations — but they don’t just ask the user to come up
+with ideas. They suggest a bunch of popular things, so the user simply have to click on
+them.
+
+--- Page 93 ---
+Usability Engineering - Heuristics Evaluation/Review
+6. Recognition rather than Recall
+Window’s Advance Settings :
+The use of an “advanced settings” link
+is common. Here’s windows shows the
+user the simpler display settings and
+hides the more complicated options
+behind a quick link. They’re still
+accessible in a separate window to
+users that need them, but they won’t
+confuse or scare off the beginners.
+
+--- Page 94 ---
+Usability Engineering - Heuristics Evaluation/Review
+7. Flexibility and Efficiency of Use
+Make your design flexible, to deal with a variety of situations. Some users
+are experts, some are novices, so they won’t all have the same abilities or
+needs. Do all your users need to see all the possible options, or can you
+hide some away in most cases? If you know that certain users perform
+one task often, while different users usually do another task, perhaps you
+can tailor your system for each group.
+
+--- Page 95 ---
+Usability Engineering - Heuristics Evaluation/Review
+8. Help Users Recognise, Diagnose and Recover from Errors
+Sometimes errors are unavoidable. In those situations, you should design your system so
+that users can easily see what has happened, and find a solution.
+Language is one key thing here — an error message can be a jarring experience, but it’s
+also an opportunity to communicate with your user, so make sure you do it well. It’s also an
+opportunity to guide the user towards a solution, give them tips for solving the error, and
+send them on their way.
+Minimise the user's memory load by making objects, actions, and options visible. The
+user should not have to remember information from one part of the dialogue to another.
+Instructions for use of the system should be visible or easily retrievable whenever
+appropriate.
+
+--- Page 96 ---
+Usability Engineering - Heuristics Evaluation/Review
+8. Help Users Recognise, Diagnose and Recover from Errors
+iStockphoto -Cute 404 pages are kind of a
+“thing” now, here’s one from iStockphoto.
+They show a nice image and speak in language
+that humanises the site and doesn’t imply the
+problem was my fault. Then they
+also suggest some links that might help the
+user
+Mailchimp’s Log in Error If user is given the
+wrong password or if user have completely
+messed up and got the username wrong too.
+This means they don’t have to wonder about
+which bit of info is wrong, and they can reach a
+solution sooner.
+
+--- Page 97 ---
+Usability Engineering - Heuristics Evaluation/Review
+9. Aesthetic and minimalist design.
+Minimalist design is about making sure that everything presented to the user is necessary
+and useful.
+Important things can easily get lost if they are surrounded by clutter so it’s important to
+keep things simple. Aesthetic considerations are where visual design comes into play but
+function should always come ahead of form, don’t design pretty sites that are difficult to
+use.
+Dialogues should not contain information which is irrelevant or rarely needed. Every extra
+unit of information in a dialogue competes with the relevant units of information and
+diminishes their relative visibility.
+There’s a beautiful simplicity to Google’s search page. It provides everything the user needs
+(and only a little more). They show personality by changing the logo to celebrate various
+special days.
+
+--- Page 98 ---
+Usability Engineering - Heuristics Evaluation/Review
+10. Help and
+Documentation
+Ideally, all systems would run
+without the need for help but that’s
+not realistic. When help and
+instructions are needed, they should
+be accessible, understandable and
+accurate. Any such information
+should be easy to search, focused on
+the user's task, list concrete steps to
+be carried out, and not be too large.
+Contextual help is the best way to
+help! Also, telling users about the
+consequences of their actions is also
+very helpful.
+
+--- Page 99 ---
+Usability Engineering - Heuristics Evaluation/Review
+10. Help and Documentation
+Easy Help Page : This page is
+beautifully designed, with a large search
+box at the top (with a tip inside to help
+me out), then they provide links to some
+of the most commonly needed resources,
+in a few different ways. Firstly organised
+into categories, then with large icons.
+Then for more detailed help, they direct
+the user towards the FAQ, the forums
+and the site policies. Lastly the contact
+link is there if the user haven’t found the
+answer.
+
+--- Page 100 ---
+Usability Evaluation
+Expert Review…
+
+--- Page 101 ---
+Usability Evaluation - Expert Review
+• Expert Review is a usability evaluation method where a design team member (called
+“Expert” and generally the User Researcher in the team) run through the user interface
+using use cases which they want to test the UI Design for.
+• These expert reviewer look for potential usability and UI related problems and
+difficulties while interacting with the UI for each use cases keeping under consideration
+the User’s Point of View (PoV).
+• This expert reviewer must be an highly experienced user researcher who is able to
+perceive the design and interaction from the user’s point of view without getting
+influenced by the designer colleagues.
+
+--- Page 102 ---
+Usability Evaluation
+Usability Testing…
+
+--- Page 103 ---
+Usability Evaluation - Usability Testing
+• Usability testing is a method used in user experience (UX) design to evaluate a product or
+system by testing it with real users or representative user representing persona of the
+actual users.
+• The primary goal of usability testing is to identify usability issues and gather feedback
+from users to improve the overall user experience.
+
+--- Page 104 ---
+Usability Evaluation - Usability Testing
+• Usability testing is a method used in user experience (UX) design to evaluate a product or
+system by testing it with real users or representative user representing persona of the
+actual users.
+• The primary goal of usability testing is to identify usability issues and gather feedback
+from users to improve the overall user experience.
+• Usability testing involves following three phases:
+Planning Execution Analysis
+Phase Phase Phase
+Define Test Objectives Facilitate Test Session Compile Findings
+Recruit Participants Observe and Document Identify Usability Issues
+Select Testing Methodology Gather Feedback Recommend Improvements
+Prepare Test Scenarios
+
+--- Page 105 ---
+Usability Evaluation - Usability Testing
+• Planning Phase:
+Define Test Objectives: The usability testing team, including designers, developers, and
+usability experts, defines clear objectives for the testing, such as evaluating the ease of
+account management, transaction processes, navigation, and overall user satisfaction.
+Recruit Participants: Participants are recruited based on criteria such as age, demographic
+profile, and level of familiarity with mobile banking apps to ensure a diverse and
+representative sample. Typically, around 5-10 participants are recruited for each testing
+session.
+Select Testing Methodology: The team decides on the appropriate testing methodology,
+such as moderated or unmoderated testing, remote or in-person testing, and thinking aloud
+protocols. Given the sensitive nature of banking data, in-person moderated testing with a
+think-aloud protocol may be chosen for this case study.
+Prepare Test Scenarios: Test scenarios are developed to simulate real-life tasks that users
+would perform with the app, such as logging in, checking account balances, transferring
+funds, and paying bills. These scenarios are designed to cover a range of key functionalities
+and user interactions.
+
+--- Page 106 ---
+Usability Evaluation - Usability Testing
+• Conducting Phase:
+Facilitate Testing Sessions: Each participant is invited to the usability testing facility,
+where they are provided with the mobile banking app installed on a test device. A
+moderator guides participants through the test scenarios, encouraging them to think
+aloud as they navigate the app and complete tasks.
+Observe and Document: The usability testing team observes participants' interactions
+with the app, taking notes on any usability issues, confusion points, errors, or areas
+where participants express frustration or satisfaction. Screen recordings may also be
+used to capture participants' interactions for later analysis.
+Gather Feedback: After each testing session, participants are asked to provide
+feedback through surveys or interviews to gather insights into their overall experience,
+preferences, and suggestions for improvement.
+
+--- Page 107 ---
+Usability Evaluation - Usability Testing
+• Analysis Phase:
+Compile Findings: The usability testing team consolidates the observations, notes,
+and feedback collected from all testing sessions into a comprehensive report. They
+categorise findings based on severity and frequency to prioritise issues for resolution.
+Identify Usability Issues: Usability issues are identified, such as confusing navigation,
+unclear instructions, technical glitches, or design inconsistencies. The team considers
+the root causes of these issues and brainstorm potential solutions.
+Recommend Improvements: Based on the findings, the team makes
+recommendations for improving the mobile banking app's usability, including changes
+to the user interface, navigation flow, error handling, and feature enhancements.
+
+--- Page 108 ---
+Usability Evaluation - Usability Testing
+• Usability Matrix:
+• A usability matrix, also known as a usability evaluation matrix or usability scoring
+matrix, is a tool used during usability testing sessions to systematically evaluate and
+quantify the usability of a product or system.
+• It provides a structured framework for assessing various aspects of usability and
+identifying areas for improvement.
+• Designing the Matrix:
+Identify Usability Factors: The usability matrix typically includes a list of usability
+factors or criteria that are relevant to the product being tested. These factors may cover
+aspects such as learnability, efficiency, memorability, errors, and satisfaction.
+Define Rating Scale: A rating scale is established to quantify the usability of each
+factor. This scale may range from numerical ratings (e.g., 1 to 5) or descriptive labels
+(e.g., poor, fair, good, excellent).
+
+--- Page 109 ---
+Usability Evaluation - Usability Testing
+Here's an example of a simplified usability matrix for conducting a usability test.
+This matrix includes some common usability factors and a basic rating scale:
+
+================================================================================
+FILE: Class 7 (29 January).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-7
+
+--- Page 2 ---
+Human-Centered Software Design Workflow
+EMPATHIZE DEFINE
+DELIVER IDEATE
+TEST
+& PROTOTYPE
+REFINE
+Reference ULA
+
+--- Page 3 ---
+Human-Centered Software Design Workflow
+Goal Behavior Coding
+Data Usability Database
+Context GUI GUI
+Domain Design
+End User HCI-UX Designer S/W Engineer/Developer
+
+--- Page 4 ---
+Human-Centered Software Design Workflow
+Example: Designing a Phone Unlock User Experience
+• Fast to
+unlock
+• Low
+UX Designer
+Cognitive
+efforts to
+remember
+UX Designer S/W Engineer
+User Researcher User Researcher UX Designer
+End User Information Needs Design, Prototype Req. Spec. & Coding & testing
+Gathering Identification Evaluate UX Product Spec. implementation
+
+--- Page 5 ---
+Let’s look at the User Experience
+of an
+Autonomous Car !
+
+--- Page 6 ---
+Autonomous Car Experience!
+Ramesh and Anuradha has replaced there normal car with a high tech new car—
+“Nova”—with audio and visual sensors for identification of passengers, a
+personalised entertainment system, a reliable self-driving service, including taking
+complete driving control on highways, and advanced assistance in parking lots.
+
+--- Page 7 ---
+Autonomous Car Experience!
+The whole family including their children daughter Vidhya 10 years and Son Seshu,
+7 years, decided to travel to their relatives place in other city in the “Nova”.
+Anuradha , who is a good driver takes the wheel and the family decides to use the
+nearby highway, which is typically less busy to reach to their relatives town.
+Image reference: visualsstock.com
+
+--- Page 8 ---
+Autonomous Car Experience!
+As Anuradha enters the acceleration lane of the highway, the friendly automated
+voice asks whether she is willing to relinquish control to the “Nova’s” systems.
+“I have detected you’re about to
+merge onto a highway. Do you
+want the “Nova” to take over
+driving for you now?”
+
+--- Page 9 ---
+Autonomous Car Experience!
+Anxiety creeps up on Anuradha. When she sees their two children in the back of
+the car through their rear view mirror, she suddenly has a change of heart.
+Anuradha doesn’t want to subject their whole family to this first experiment with
+the new self-driving technology. She responds “no” and tells Ramesh she’d rather
+test the functionality by herself first.
+
+--- Page 10 ---
+Autonomous Car Experience!
+When Ramesh attempts to respond to Anuradha, their conversation is cut short by
+an unexpected explanation from the system, which states:
+“I recommend you allow Nova to drive on this highway. I
+have calculated a higher than normal danger rating and an
+increased risk of collisions by human-operated cars in these
+conditions. This is based on the amount of cars on the
+highway, the reduced visibility, and the time of day. The risk
+of collisions is significantly higher for this journey. Your car
+insurance will not cover the full amount of your Nova
+insurance in case of an accident when you control the car. Do
+you wish to reconsider the self-driving option now?”
+
+--- Page 11 ---
+Autonomous Car Experience!
+Anuradha’s anxiety increases further. Puzzled, Ramesh and Anuradha look at each other. Seshu
+nervously asks his parents what the voice is saying. Anuradha does not have an immediate
+response and tries to focus on driving on the highway.
+The friendly voice repeats the question whether it should take over the driving, but Anuradha just feels
+overwhelmed. The warning of an increased risk doesn’t mean anything to her, as she never
+previously witnessed a collision on this particular highway.
+But the whole fun of travelling to their relatives place in their new car is already disturbed and tensed…
+
+--- Page 12 ---
+COFFEE MACHINE EXPERIENCE
+> A frustrated customer/user
+> Negative User experience
+> Waste of Efforts and Resources
+
+--- Page 13 ---
+QUESTION?
+Why Combination of Caps and
+Small Alphabets is Used in a
+Paragraph?
+
+--- Page 14 ---
+HUMAN
+COMPUTER
+INTERACTION
+IS THE FIELD
+OF STUDY OF
+MUTUAL
+COMMUNICATION…
+
+--- Page 15 ---
+HUMAN
+COMPUTER
+INTERACTION
+IS THE FIELD
+OF STUDY OF
+MUTUAL
+COMMUNICATION
+
+--- Page 16 ---
+All these
+independent words
+appears just a
+rectangular blocks
+of different lengths!
+
+--- Page 17 ---
+Human
+Computer
+interaction
+is the field
+of study of
+mutual
+communication…
+
+--- Page 18 ---
+Human
+Computer
+interaction
+is the field
+of study of
+mutual
+communication…
+
+--- Page 19 ---
+All these
+independent words
+appears as unique
+visual patterns!
+
+--- Page 20 ---
+All Caps Combination
+
+================================================================================
+FILE: Class 8 (02 February).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-8
+
+--- Page 2 ---
+Software Development Model
+1. Waterfall Model
+The Waterfall Model is a traditional sequential approach to software
+development where each phase must be completed before moving to the
+next. It is often used in projects with well-defined requirements and
+minimal expected changes.
+2. Agile Model
+The Agile Model is an iterative and incremental approach that focuses on
+delivering software in small, functional increments while continuously
+incorporating customer feedback.
+
+--- Page 3 ---
+Software Development Model - Waterfall
+Stages of Waterfall Model
+Requirement Gathering – All project requirements are collected upfront.
+System Design – Architects and developers design the overall system
+structure.
+Implementation (Coding) – Developers write and integrate the software
+code.
+Testing – The system undergoes rigorous testing for defects and issues.
+Deployment – The final product is delivered to customers or stakeholders.
+Maintenance – Post-deployment support, bug fixes, and updates.
+
+--- Page 4 ---
+Software Development Model - Waterfall
+Advantages of Waterfall Model:
+Simple and easy to manage due to its structured approach.
+Works well for projects with fixed requirements and low uncertainty.
+Documentation is strong, ensuring clarity in development.
+Disadvantages of Waterfall Model:
+Changes are difficult to implement once development begins.
+Testing happens late in the cycle, making it costly to fix issues.
+Not suitable for projects where user feedback is needed during development.
+
+--- Page 5 ---
+Software Development Model- Agile
+Stages of Agile Model
+Concept & Planning – Define high-level goals and create a product backlog.
+Iteration Development (Sprints) – Work is divided into short cycles (2-4 weeks).
+Testing & Feedback – Continuous testing and user feedback are integrated.
+Deployment & Release – Working software is released in increments.
+Review & Improvement – After each sprint, the team reviews and adjusts.
+Key Agile Methodologies:
+• Scrum – Uses sprints, daily stand-ups, and product backlogs for development.
+• Kanban – Uses visual boards to track tasks and progress.
+• Extreme Programming (XP) – Focuses on customer collaboration and frequent
+releases.
+
+--- Page 6 ---
+Software Development Model- Agile
+Advantages of Agile Model:
+Flexibility – Can adapt to changing requirements.
+Faster Time-to-Market – Delivers working software frequently.
+Improved Collaboration – Encourages communication between developers, testers, and
+stakeholders.
+Early Bug Detection – Continuous testing reduces errors.
+Disadvantages of Agile Model:
+Requires constant communication and active customer involvement.
+Less emphasis on documentation, which may cause challenges in large projects.
+Frequent iterations can sometimes lead to scope creep.
+
+--- Page 7 ---
+Software Development Model- Waterfall Vs Agile
+
+--- Page 8 ---
+Human (User)-Centered Design of SW
+When building any product in a human-centered way, the most important decisions
+you’ll make are:
+• Who are your users?
+• What are their values?
+• Which problem should you solve for them?
+• How will you solve that problem?
+• How will you know when the experience is “done”?
+
+================================================================================
+FILE: Class 9 (10 February).pdf
+================================================================================
+
+--- Page 1 ---
+User Interaction and Usability of Digital Products
++
+Human-Computer Interaction
+CLASS-9
+
+--- Page 2 ---
+Use cases and User Stories …
+
+--- Page 3 ---
+Use Cases
+• A use case is a written description of how users will perform tasks on
+your system.
+• It describes functional requirements of a system from a user's point of
+view, creating a goal-focused sequence of events that is easy for users and
+developers to follow.
+• The use case is made up of a set of possible sequences of interactions
+between systems and users in a particular environment and related to a
+particular goal.
+
+--- Page 4 ---
+Use Cases
+Every use case contains three
+essential elements:
+• The actor. The system user -- this
+can be a single person or a group of
+people interacting with the process.
+• The goal. The final successful
+outcome that completes the
+process.
+• The system. The process and steps
+taken to reach the end goal,
+including the necessary functional
+requirements and their anticipated
+behaviours.
+
+--- Page 5 ---
+Lets try creating a use case…
+• The actor (Primary and Secondary):
+• The goal:
+• The system:
+
+--- Page 6 ---
+JBTD explained to Describe Use Case
+• Amit (End User- Actor 1)is already at home and hungry, don’t want to cook, don’t want to
+go out for eating as he wants to relax at home and maintained his diet (End User’s Goal).
+This also confirms that he has no housemaid or someone who can cook for him at home.
+• He need cooked food which is healthy (Chef-Actor 2, his goal - cook health food quickly)
+and delivered to his home quickly (Delivery Boy - Actor 3 - his goal- deliver cooked food
+quick).
+• He (Actor 1) needs (A system) to achieve his End Goal.
+• The system consist of an service provider (Actor 4- Food delivery service), some product,
+process, steps including the necessary functional requirements (food search and ordering,
+paying (End User -Actor 1), Notifying the Restaurant-Chef Actor 2), assigning a Delivery
+Person (Delivery Boy - Actor 3) and their anticipated behaviours.
+
+--- Page 7 ---
+User Story
+• A user story is a short, informal description of how a potential user might interact
+with a feature and it is usually told from the user’s point of view.
+• A user story is usually written in a non-technical language and describes the value the
+feature or the product add to the user in meeting their goals.
+• The user stories are critical in agile software development process as it allows to keep
+design and development of the feature focussed on user of the feature.
+• Example 1: As a database administrator, I want to automatically merge datasets from
+different sources so that I can more easily create reports for my internal customers.
+• Example 2: As a user of WhatsApp, I want what’s app to provide facility to translate
+the message I receive in German Script to English and also translate the message I
+write in English to German. It will allow me having better conversation with him.
+
+--- Page 8 ---
+User Story - Food Delivery
+Format of a User Story:
+"As a [user role], I want to [goal] so that [reason].”
+Example User Stories (Food Delivery App):
+1. Ordering Food:
+"As a customer, I want to browse restaurants so that I can find and order my favorite meals."
+2, Making Payment:
+"As a customer, I want to pay securely online so that I don’t have to use cash."
+3, Tracking Order:
+"As a customer, I want to track my order in real-time so that I know when to expect my food."
+4, Delivery Driver Notification:
+"As a delivery driver, I want to get notified when an order is ready so that I can pick it up on time."
+
+--- Page 9 ---
+User Stories Vs. Use Cases
+
+--- Page 10 ---
+User Journey Map
+
+--- Page 11 ---
+User Journey Map (UJM)
+A User Journey Map is a visualisation of the user's experience as they interact with a
+product, service, or system. It captures the user's emotions, thoughts, goals, and touch
+points at each stage of their journey to help identify pain points and opportunities for
+improvement. The main components of UJM include:
+• Persona: A representation of the target user, including their goals and motivations.
+• Stages: The steps the user goes through to achieve their goal (e.g., Awareness,
+Consideration, Purchase, Use, Retention).
+• Touch points: The specific interactions between the user and the product/service
+at each stage.
+• Emotions: How the user feels at each stage (e.g., frustrated, satisfied, excited).
+• Pain Points: Challenges or obstacles faced by the user.
+• Opportunities: Ideas to improve the user experience.
+
+--- Page 12 ---
+UJM
+
+--- Page 13 ---
+UJM
+
+--- Page 14 ---
+User Journey Map (UJM) - Food Delivery
+Stage Awareness Consideration Ordering Waiting for Delivery and Post Experience
+Delivery Receipt
+User Actions Thinks about Opens the app, browses Selects food, customises Tracks order in real- Receives food, Rates experience,
+healthy food options, order (e.g., less oil, no
+ordering food instead time, receives ETA checks packaging & shares feedback,
+checks restaurant spice), applies promo
+of cooking updates temperature might reorder
+ratings & delivery time code, proceeds to payment
+Thoughts & "I need something "I want something "I hope the food will "Hope my food "Looks good, but did "That was
+Feeling healthy and fast." nutritious and be fresh and arrive on arrives hot and on they follow my convenient! Should
+quick." time." time!" preferences?" I order again?"
+Touch Points Social media, word- Mobile app, restaurant Order customisation, Order tracking, Delivery handoff, App review prompt,
+filters, food
+of-mouth, ads, app checkout, payment push notifications, feedback option loyalty rewards,
+descriptions, customer
+notifications options, ETA estimate customer support referral codes
+reviews
+Pain or Gains Too many options, "That was Checkout friction, Delivery delays, Incorrect items, No follow-up
+unsure about healthy convenient! Should missing payment poor tracking packaging issues engagement, lack of
+choices I order again?" options updates incentives
+
+--- Page 15 ---
+Feature List
+Describing the Usefulness
+
+--- Page 16 ---
+Feature List - That Facilitate JTBD (Usefulness)
+A Feature List that facilitates a Job To Be Done (JTBD) outlines the functionalities or
+characteristics of a product/service designed to help users achieve their desired outcomes
+effectively. These features are intentionally crafted to address the user's goals, alleviate pain
+points, and deliver expected gains, ensuring the product's usefulness and relevance.
+How Features Facilitate JTBD:
+• Alignment with Functional Goals: Features provide the tools or processes to
+complete the task effectively.
+• Addressing Pain Points: Features reduce or eliminate friction and challenges users
+face.
+• Enhancing Gains: Features amplify the positive outcomes users expect from
+accomplishing their JTBD.
+• Ease of Use: Features simplify complex processes, making the user experience
+seamless and intuitive.
+
+--- Page 17 ---
+Feature List - That Facilitate JTBD (Usefulness)
+Example: Meal Delivery Service
+JTBD:
+"When I’m hungry and have no time to cook, I want a quick and reliable way
+to get a delicious and healthy meal so I can focus on my work without stress.”
+Feature List:
+
+--- Page 18 ---
+Feature List - That Facilitate JTBD (Usefulness)
+Continue…..Example: Meal Delivery Service
+
+--- Page 19 ---
+Benefits of a Feature List Aligned with JTBD:
+• Higher Usability: Users find the product intuitive and aligned with their
+needs.
+• Greater Adoption: By addressing real user goals, the product becomes
+indispensable.
+• Enhanced Customer Satisfaction: Minimising pains and maximising
+gains creates a loyal customer base.
+• Improved ROI: Features aligned with JTBD reduce wasteful development
+of non-critical functions.
+
+--- Page 20 ---
+Visualising Your Product
+Example: Visualising a Meal Delivery App
+• Organising the Content: Information Architecture
+• Visualise Interaction: Visualise the Interaction between users and products
+• Sketch: A rough drawing of the app layout showing the home screen, meal
+options, and order summary.
+• Wireframe: A grayscale structure displaying the menu, search bar, and filters
+without images or branding.
+• Mockup: A fully designed screen with images of meals, color-coded categories
+(e.g., "Healthy," "Fast"), and branding elements.
+• Prototype: A clickable version of the app allowing users to browse meals, add
+to cart, and simulate placing an order.
+• Storyboard: Depicts a user deciding to order a healthy lunch, browsing options,
+placing an order, and receiving delivery, showcasing touch points.

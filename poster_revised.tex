@@ -1,0 +1,104 @@
+\documentclass[25pt, a1paper, portrait, margin=0mm, innermargin=15mm, blockverticalspace=15mm, colspace=15mm, subcolspace=8mm]{tikzposter}
+
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{microtype}
+
+% Custom colours matching your UIUDP theme (amber/indigo/slate)
+\definecolor{themeamber}{HTML}{D97706}
+\definecolor{themedark}{HTML}{0F172A}
+\definecolor{themeslate}{HTML}{334155}
+\definecolor{themelight}{HTML}{F8FAFC}
+
+\colorlet{backgroundcolor}{themelight}
+\colorlet{titlebgcolor}{themedark}
+\colorlet{titlefgcolor}{white}
+\colorlet{blocktitlebgcolor}{themedark}
+\colorlet{blocktitlefgcolor}{white}
+\colorlet{blockbodybgcolor}{white}
+\colorlet{blockbodyfgcolor}{themeslate}
+
+% Poster Title
+\title{CampusConnect: An Anonymous, Interest-Based Social Platform}
+\author{Varun Patil, Prakash Bhabad, Sahil}
+\institute{IIIT Hyderabad | Human-Computer Interaction \& UI/UX Design}
+
+\begin{document}
+
+\maketitle
+
+\begin{columns}
+
+% ==========================================
+% LEFT COLUMN
+% ==========================================
+\column{0.5}
+
+\block{1. Cognitive Models}{
+    \large
+    \textit{How we designed for human cognitive limits:}
+    \vspace{0.5cm}
+    \begin{itemize}[leftmargin=*]
+        \item \textbf{Bounded Rationality \& Satisficing (Simon, 1956):} To prevent cognitive overload during discovery, our algorithm presents only a \textit{single match card} at a time, forcing deep evaluation rather than shallow, infinite scrolling.
+        \item \textbf{Cognitive Offloading:} We mitigate ``First-Message Paralysis'' by generating contextual, AI-driven icebreakers. This shifts the cognitive burden of initiating conversation from the user's working memory to the system.
+        \item \textbf{Prospective Memory Support:} To prevent conversation decay, our Continuity Engine tracks interaction latency and fires system-initiated nudges after 24 hours of inactivity, eliminating the cognitive burden of remembering to reply.
+    \end{itemize}
+}
+
+\block{2. Navigation Models}{
+    \large
+    \textit{How users move through the system:}
+    \vspace{0.5cm}
+    \begin{itemize}[leftmargin=*]
+        \item \textbf{Hub-and-Spoke Architecture:} CampusConnect implements a fully connected, 7-layer Information Architecture.
+        \item \textbf{Persistent Orientation:} A state-persistent bottom navigation bar (Home | Chat | Discover | Profile) supports non-linear, adaptive social exploration while preventing navigational disorientation (getting ``lost'' in deep menus).
+        \item \textbf{State-Driven Flows:} Complex interactions (like identity revelation) occur in modal overlays rather than deep navigational pushes, preserving the user's primary navigational context.
+    \end{itemize}
+}
+
+\block{3. Behavioural Principles}{
+    \large
+    \textit{How we influence user action:}
+    \vspace{0.5cm}
+    \begin{itemize}[leftmargin=*]
+        \item \textbf{The ``Interaction Tax'' (Hogan, 2010):} We observed that users view identity exposure as a high-stakes tax. We applied \textit{Campus-Verified Anonymity} to lower this behavioral barrier, separating institutional trust from interpersonal privacy.
+        \item \textbf{Mere Exposure Effect (Zajonc, 1968):} The system algorithmically reintroduces users to previous matches with positive interaction histories, leveraging familiarity to build behavioral comfort over time.
+        \item \textbf{Norman's Human Action Cycle:} We bridged the \textit{Gulf of Execution} (intent to action) via one-tap conversational prompts, and the \textit{Gulf of Evaluation} (system state to perception) via verified badges.
+    \end{itemize}
+}
+
+% ==========================================
+% RIGHT COLUMN
+% ==========================================
+\column{0.5}
+
+\block{4. Usability Heuristics}{
+    \large
+    \textit{Formal UX compliance via Nielsen's 10 Heuristics:}
+    \vspace{0.5cm}
+    \begin{itemize}[leftmargin=*]
+        \item \textbf{H3 (User Control \& Freedom):} Implemented via a \textit{Progressive Disclosure} 5-toggle system, allowing users to mutually reveal identity elements (Name, Year, Dept) at their own pace with ``Not Yet'' escape hatches.
+        \item \textbf{H6 (Recognition over Recall):} Shared interest tags remain persistently visible on chat headers, so users never have to recall why they matched.
+        \item \textbf{H5 (Error Prevention):} Strict @iiit.ac.in domain validation prevents unauthorized access before any user data is entered.
+        \item \textbf{H1 (System Status):} Step indicators (1/3, 2/3) provide clear closure motivation during the onboarding flow.
+    \end{itemize}
+}
+
+\block{5. Design Principles}{
+    \large
+    \textit{Visual perception and task validation:}
+    \vspace{0.5cm}
+    \begin{itemize}[leftmargin=*]
+        \item \textbf{Gestalt Similarity:} By replacing profile photos with dominant shared-interest tags, the visual design leverages similarity to foster immediate psychological safety and connection.
+        \item \textbf{Human-Machine Task Distribution:} We deliberately divided responsibilities: humans handle the emotional nuance of conversation, while the machine handles the mechanical tasks of initiation and continuity tracking.
+        \item \textbf{ISO 9241-11 Validation:} These design choices were validated via task-based testing (N=8), yielding a 98.4\% Task Completion Rate (Effectiveness) and a SUS score of 76.5 (Satisfaction).
+    \end{itemize}
+}
+
+\end{columns}
+
+\end{document}

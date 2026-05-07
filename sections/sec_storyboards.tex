@@ -1,0 +1,148 @@
+% ============================================================
+%  SECTION 11: STORYBOARDS
+% ============================================================
+
+\section{Storyboards: Narrative User Journeys}
+
+Two narrative storyboards were designed to illustrate the complete user journey through CampusConnect, from problem recognition to meaningful outcome. Each storyboard follows a specific use case, mapping emotional states, system interventions, and design insights across sequential panels.
+
+\subsection{Storyboard Design Approach}
+
+\begin{insightbox}
+\textbf{Design Philosophy:} Each storyboard panel integrates three layers of information:
+\begin{enumerate}
+  \item \textbf{Visual Narrative:} Illustrated scenes showing the user's physical and digital context.
+  \item \textbf{Emotional Arc:} A progression bar tracking the user's emotional state from isolation to connection.
+  \item \textbf{Design Insight:} Each panel is annotated with the specific UX principle or research finding it embodies.
+\end{enumerate}
+\end{insightbox}
+
+\subsection{Use Case 1: First Connection}
+
+This 8-panel storyboard follows a first-year student from social isolation through to their first meaningful campus connection. The emotional arc progresses from Isolation $\rightarrow$ Anxiety $\rightarrow$ Curiosity $\rightarrow$ Trust $\rightarrow$ Delight $\rightarrow$ Comfort $\rightarrow$ Agency $\rightarrow$ Connection.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{storyboard_combined.png}
+\caption{Use Case 1: First Connection --- 8-Panel UX Storyboard. Follows a first-year student from social exclusion through anonymous matching to a meaningful first interaction.}
+\end{figure}
+
+\subsubsection{Panel-by-Panel Narrative}
+
+\begin{enumerate}
+  \item \textbf{Panel 1 --- Problem Context} (\textit{Insight: Social Exclusion})\\
+  The student sits alone in a crowded campus setting, observing pre-formed friend groups (``Group A,'' ``Group C''). Internal monologue: \textit{``Everyone already has their own group\ldots I don't fit in.''} This panel establishes the core emotional tension: desire for connection vs.\ perceived exclusion.
+
+  \item \textbf{Panel 2 --- Internal Struggle} (\textit{Insight: Initiation Anxiety})\\
+  The student contemplates reaching out but is paralyzed by fear: \textit{``What do I even say\ldots? They'll think I'm weird.''} This directly maps to the ``first-message paralysis'' identified in 10/12 interviews.
+
+  \item \textbf{Panel 3 --- Discovery} (\textit{Insight: Low-Pressure Entry})\\
+  The student discovers CampusConnect through a campus notification or peer recommendation. Key reaction: \textit{``Wait\ldots anonymous? No awkward profile pic? This feels different.''} The app's value proposition --- ``Connect anonymously with people who share your interests'' --- reduces entry barriers.
+
+  \item \textbf{Panel 4 --- Trust \& Entry} (\textit{Insight: Trust via Verification})\\
+  The student enters their campus email and completes OTP verification. Reaction: \textit{``Okay\ldots at least I know everyone here is actually from my campus. That's reassuring.''} The ``Verified Campus Student'' badge creates a trust foundation without identity exposure.
+
+  \item \textbf{Panel 5 --- First Interaction} (\textit{Insight: System-Assisted Prompts})\\
+  The student receives their first match (``StargazerX --- 87\% compatibility'') with shared interest tags (Football, UI Design, Guitar) and system-generated conversation starters. Reaction: \textit{``Oh wow\ldots we both like football AND design?! I can just tap one of these prompts --- this is so easy!''} The one-tap prompt eliminates composition anxiety.
+
+  \item \textbf{Panel 6 --- Conversation Flow} (\textit{Insight: Anonymity Reduces Anxiety})\\
+  The conversation unfolds naturally within the anonymous chat interface. The student is relaxed: \textit{``This is actually fun\ldots no pressure, just vibes.''} The absence of identity cues (no photo, no name) enables authentic self-expression. System-suggested deepening prompts keep the conversation going.
+
+  \item \textbf{Panel 7 --- Trust Building} (\textit{Insight: Progressive Disclosure -- User Control})\\
+  After sustained positive interaction, the system prompts: ``Ready to Take the Next Step? Share your real name and photo.'' The student feels ready: \textit{``I feel comfortable enough now\ldots maybe it's time to share who I really am.''} The 5-toggle interface gives granular control.
+
+  \item \textbf{Panel 8 --- Outcome} (\textit{Insight: Meaningful Real-World Connection})\\
+  The two students meet in person, having transitioned from anonymous digital interaction to a genuine friendship. Final reaction: \textit{``Glad I reached out.''} The storyboard closes on an emotional high, demonstrating the platform's core value proposition fulfilled.
+\end{enumerate}
+
+\subsubsection{Key Design Insights --- Use Case 1}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{1.5cm} >{\bfseries}p{3cm} X@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Panel} & \textbf{\color{primary}Design Insight} & \textbf{\color{primary}System Response} \\
+\midrule[0.75pt]
+1--2 & Social Exclusion + Initiation Anxiety & Platform provides anonymous, low-stakes entry point \\
+3--4 & Low-Pressure Entry + Campus Verification & Trust foundation without identity exposure \\
+5--6 & System Prompts + Anonymity & One-tap conversation starters eliminate composition anxiety \\
+7--8 & Progressive Disclosure + Offline Bridge & User-controlled identity reveal and real-world transition \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Design insights mapped across Use Case 1 storyboard panels.}
+\end{table}
+
+\subsection{Use Case 2: Sustained Engagement}
+
+This 6-panel storyboard addresses the critical challenge of \textbf{conversation decay} --- when a promising connection goes quiet. The emotional arc progresses from Uncertainty $\rightarrow$ Support $\rightarrow$ Recovery $\rightarrow$ Curiosity $\rightarrow$ Confidence $\rightarrow$ Belonging.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{UC2_Storyboard_Combined.png}
+\caption{Use Case 2: Sustained Engagement --- 6-Panel UX Storyboard. Demonstrates system-initiated recovery from conversation decay through contextual nudges and community discovery.}
+\end{figure}
+
+\subsubsection{Panel-by-Panel Narrative}
+
+\begin{enumerate}
+  \item \textbf{Panel 1 --- Silence} (\textit{Emotional state: Uncertainty})\\
+  A conversation that was going well has gone quiet for 3 days. The student worries: \textit{``Did I say something wrong\ldots or did they just lose interest?''} This maps directly to the ``conversations that fade'' theme from 9/12 interviews.
+
+  \item \textbf{Panel 2 --- System Nudge} (\textit{Emotional state: Support})\\
+  The Continuity Engine detects inactivity and sends a contextual nudge: \textit{``It's been a while! Try this: `Did you catch the match last night?'''} The student reacts positively: \textit{``Oh --- they even gave me something to say. That's actually perfect.''} The nudge is interest-based (not generic), positive in tone, and includes a one-tap ``Use'' button.
+
+  \item \textbf{Panel 3 --- Recovery} (\textit{Emotional state: Recovery})\\
+  The conversation resumes with energy. Both users are engaged again. The student reflects: \textit{``Just like that, we're back. That nudge saved it.''} The system's intervention prevented a permanent loss of connection.
+
+  \item \textbf{Panel 4 --- Community Discovery} (\textit{Emotional state: Curiosity})\\
+  The student discovers Social Pods --- topic-based group chats beyond 1-on-1 matching. Reaction: \textit{``Wait\ldots there are whole communities here? Not just 1-on-1 chats?''} Communities like ``Football Fans'' (24 members) and ``Design Club'' (12 members) provide expanded social opportunity.
+
+  \item \textbf{Panel 5 --- Group Engagement} (\textit{Emotional state: Confidence})\\
+  The student joins a Football Fans group chat and actively participates. Reaction: \textit{``This is insane --- I went from zero friends to a whole group chat.''} The transition from individual connection to community belonging represents the platform's highest-value outcome.
+
+  \item \textbf{Panel 6 --- Belonging} (\textit{Emotional state: Belonging})\\
+  The student reflects on their journey: \textit{``I can't believe I almost didn't message back.''} A campus meetup notification appears (``Football Fans Meetup --- Happening Now!''). Final sentiment: \textit{``I found my people.''} This demonstrates the complete journey from digital stranger to real-world community member.
+\end{enumerate}
+
+\subsubsection{Key Design Insights --- Use Case 2}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{1.5cm} >{\bfseries}p{3cm} X@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Panel} & \textbf{\color{primary}Design Insight} & \textbf{\color{primary}System Response} \\
+\midrule[0.75pt]
+1 & Conversation Decay & System detects inactivity patterns \\
+2 & Contextual Re-engagement & Interest-based nudge with one-tap action \\
+3 & Recovery Without Guilt & Positive tone, no blame, no pressure \\
+4--5 & Community Discovery & Social Pods extend beyond dyadic interaction \\
+6 & Belonging & Online-to-offline transition for group activities \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Design insights mapped across Use Case 2 storyboard panels.}
+\end{table}
+
+\subsection{System Intervention Map}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3cm} p{2.5cm} X p{2.5cm}@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Trigger} & \textbf{\color{primary}System Action} & \textbf{\color{primary}User Perception} & \textbf{\color{primary}Design Principle} \\
+\midrule[0.75pt]
+Match found & Show shared context & ``We have things in common'' & Gestalt Similarity \\
+Conversation start & Suggest icebreaker & ``I know what to say'' & Cognitive Offloading \\
+24h inactivity & Contextual nudge & ``Good reminder'' & Gentle Re-engagement \\
+72h no response & Silent archive & No guilt felt & Minimal Disruption \\
+Deepening threshold & Suggest identity reveal & ``I'm ready'' & Progressive Disclosure \\
+Mutual reveal & Suggest offline meet & ``Let's do this'' & Trust Escalation \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{System intervention triggers, actions, and corresponding design principles.}
+\end{table}

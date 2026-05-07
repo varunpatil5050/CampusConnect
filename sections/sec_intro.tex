@@ -1,0 +1,107 @@
+% ============================================================
+%  SECTION 1: INTRODUCTION & PROBLEM STATEMENT
+% ============================================================
+
+\section{Introduction \& Problem Statement}
+
+\subsection{Project Overview}
+
+University students often face significant challenges in forming meaningful social connections despite being surrounded by peers. Traditional social media platforms prioritize identity presentation over interaction facilitation, leaving a critical gap in supporting authentic peer-to-peer connection. This project, \textbf{CampusConnect}, addresses this gap through a human-centered design process that spans from problem identification to a validated interactive prototype.
+
+This document provides a comprehensive account of the entire design process, including the theoretical grounding, user research, feature derivation, wireframing, information architecture, storyboarding, prototyping, and usability evaluation. Every design decision is traced back to research evidence and grounded in established HCI principles.
+
+
+
+\subsection{Problem Context}
+
+The problem of social isolation among university students is well-documented across psychological, sociological, and HCI literature. Key contextual factors include:
+
+\begin{itemize}
+  \item \textbf{Social Anxiety and Initiation Barriers:} Students frequently report difficulty initiating conversations with unfamiliar peers, particularly in unstructured social settings.
+  \item \textbf{Pre-Formed Social Circles:} Existing friend groups become structurally closed over time, making integration difficult for newcomers, lateral-entry students, and international students.
+  \item \textbf{Language and Cultural Barriers:} In diverse campuses like IIIT Hyderabad, language differences create implicit exclusion from social interactions.
+  \item \textbf{Inadequacy of Existing Platforms:} Platforms like Instagram, Snapchat, and even campus forums prioritize identity-based interaction, increasing social performance pressure rather than reducing it.
+  \item \textbf{Post-Pandemic Social Skills Gap:} Students who began their college journey during COVID-19 lockdowns report underdeveloped social interaction skills and heightened anxiety about face-to-face engagement.
+\end{itemize}
+
+\subsection{Project Scope \& Objectives}
+
+The project follows a structured, iterative human-centered design methodology:
+
+\begin{enumerate}
+  \item Conduct a comprehensive literature review to ground the design in existing research.
+  \item Identify and map all relevant stakeholders.
+  \item Develop a detailed user research plan with structured questionnaires.
+  \item Execute both synthetic (AI-driven) and real (survey + interview) user research.
+  \item Synthesize research findings into actionable design insights.
+  \item Define product features and use cases grounded in research evidence.
+  \item Create low-fidelity wireframes for core interaction flows.
+  \item Develop a non-linear information architecture.
+  \item Design narrative storyboards illustrating key user journeys.
+  \item Build a high-fidelity interactive prototype in Figma.
+  \item Conduct formal usability testing and heuristic evaluation.
+  \item Document recommendations for iterative design refinement.
+\end{enumerate}
+
+\subsection{Design Process Overview}
+
+The following diagram illustrates the end-to-end design process followed in this project:
+
+\begin{center}
+\begin{tikzpicture}[
+  node distance=0.6cm,
+  phase/.style={draw=primary, fill=soft, rounded corners=6pt, text width=3.2cm, minimum height=1cm, align=center, font=\small\bfseries, text=accent},
+  arr/.style={->, >=stealth, thick, color=primary}
+]
+\node[phase] (p1) {Problem\\Definition};
+\node[phase, right=of p1] (p2) {Literature\\Review};
+\node[phase, right=of p2] (p3) {Stakeholder\\Analysis};
+\node[phase, right=of p3] (p4) {User Research\\Plan};
+
+\node[phase, below=of p4] (p5) {Synthetic\\Research};
+\node[phase, left=of p5] (p6) {Real User\\Research};
+\node[phase, left=of p6] (p7) {Feature\\Definition};
+\node[phase, left=of p7] (p8) {Wireframes};
+
+\node[phase, below=of p8] (p9) {Information\\Architecture};
+\node[phase, right=of p9] (p10) {Storyboards};
+\node[phase, right=of p10] (p11) {Prototype};
+\node[phase, right=of p11] (p12) {Usability\\Testing};
+
+\draw[arr] (p1) -- (p2);
+\draw[arr] (p2) -- (p3);
+\draw[arr] (p3) -- (p4);
+\draw[arr] (p4) -- (p5);
+\draw[arr] (p5) -- (p6);
+\draw[arr] (p6) -- (p7);
+\draw[arr] (p7) -- (p8);
+\draw[arr] (p8) -- (p9);
+\draw[arr] (p9) -- (p10);
+\draw[arr] (p10) -- (p11);
+\draw[arr] (p11) -- (p12);
+\end{tikzpicture}
+\end{center}
+
+% ============================================================
+%  SECTION 2: HMW STATEMENT
+% ============================================================
+
+\section{How Might We (HMW) Statement}
+
+\begin{importantbox}[How Might We Statement]
+\textit{How might we create an anonymous, interest-based digital platform that enables college students to discover and connect with peers who share similar interests on campus, fostering genuine friendships without the pressure of identity exposure or social judgment?}
+\end{importantbox}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{concept_images/concept_a_vector.png}
+\end{figure}
+
+This ``How Might We'' (HMW) statement was formulated after initial problem scoping and serves as the guiding design challenge throughout the project. It encapsulates four core design tensions:
+
+\begin{enumerate}
+  \item \textbf{Anonymity vs.\ Trust:} Users need to feel safe without identity exposure, but also need to trust that interactions are authentic.
+  \item \textbf{Interest-Based Discovery vs.\ Organic Connection:} Algorithmic matching must feel natural, not forced or transactional.
+  \item \textbf{Digital Initiation vs.\ Real-World Friendship:} The platform must bridge online interaction to offline relationships.
+  \item \textbf{Structured Support vs.\ User Autonomy:} System-assisted prompts must help without being intrusive.
+\end{enumerate}

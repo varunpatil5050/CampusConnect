@@ -1,0 +1,76 @@
+% ============================================================
+%  SECTION 3: STAKEHOLDER ANALYSIS
+% ============================================================
+
+\section{Stakeholder Analysis}
+
+A comprehensive stakeholder analysis was conducted to identify all parties with an interest in or influence over the CampusConnect platform. Stakeholders were mapped onto a standard \textbf{Power--Interest Grid} (Mendelow, 1991) to determine appropriate engagement strategies for each group.
+
+\subsection{Stakeholder Identification}
+
+Nine distinct stakeholder groups were identified through contextual analysis of the campus social ecosystem:
+
+\begin{enumerate}
+  \item \textbf{Introverted / Socially Anxious Students} --- Primary users who struggle most with social initiation.
+  \item \textbf{Product Team (Designers / Developers)} --- Responsible for designing and building the platform.
+  \item \textbf{New / Lateral Entry Students} --- Students joining mid-program who face integration challenges.
+  \item \textbf{International / DASA Students} --- Students from different cultural and linguistic backgrounds.
+  \item \textbf{Students (General Users)} --- The broader student population who may use the platform.
+  \item \textbf{Clubs \& Campus Communities} --- Existing social structures that may interact with or benefit from the platform.
+  \item \textbf{University Administration} --- Institutional oversight with policy and compliance requirements.
+  \item \textbf{IT Infrastructure / Authentication Systems} --- Technical infrastructure for campus email verification.
+  \item \textbf{General Student Population} --- Students who may not actively use the platform but are part of the social ecosystem.
+\end{enumerate}
+
+\subsection{Power--Interest Grid}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{stakeholder_grid.png}
+\caption{CampusConnect Stakeholder Map --- Power--Interest Grid showing all nine stakeholder groups positioned by their relative power and interest in the platform.}
+\end{figure}
+
+\subsection{Quadrant Analysis}
+
+\subsubsection{Manage Closely (High Power / High Interest)}
+
+\begin{featurebox}
+\begin{itemize}
+  \item \textbf{Product Team (Designers / Developers):} Direct control over platform design and implementation. Highest influence on feature decisions, architecture, and user experience. Engagement strategy: continuous involvement in all design and development phases.
+  \item \textbf{Introverted / Socially Anxious Students:} Primary beneficiaries and the most vulnerable user group. Their needs directly drive core design decisions (anonymity, guided prompts, progressive disclosure). Engagement strategy: direct user research, testing, and iterative feedback loops.
+\end{itemize}
+\end{featurebox}
+
+\subsubsection{Keep Satisfied (High Power / Low Interest)}
+
+\begin{featurebox}
+\begin{itemize}
+  \item \textbf{University Administration:} Has institutional authority over platform deployment (policy compliance, data privacy, student safety). May not actively use the platform but can enable or block its adoption. Engagement strategy: regular updates on privacy compliance and safety features.
+  \item \textbf{IT Infrastructure / Authentication Systems:} Controls the technical infrastructure required for campus email verification. Critical dependency but low ongoing interest. Engagement strategy: early technical coordination for authentication integration.
+\end{itemize}
+\end{featurebox}
+
+\subsubsection{Keep Informed (Low Power / High Interest)}
+
+\begin{featurebox}
+\begin{itemize}
+  \item \textbf{New / Lateral Entry Students:} High interest in social integration tools but limited influence over platform design. Benefit significantly from the ``Newcomer Mode'' feature. Engagement strategy: targeted research and feature testing.
+  \item \textbf{International / DASA Students:} High interest due to cultural and linguistic barriers. Benefit from language-aware matching and culturally sensitive prompts. Engagement strategy: inclusive research and localization efforts.
+  \item \textbf{Students (General Users):} Broad user base with high interest but individual low influence. Benefit from interest matching and community features. Engagement strategy: surveys, beta testing, and community feedback.
+  \item \textbf{Clubs \& Campus Communities:} Interested in the platform as a channel for group formation and visibility. May benefit from Social Pods integration. Engagement strategy: community partnerships and feature co-design.
+\end{itemize}
+\end{featurebox}
+
+\subsubsection{Monitor (Low Power / Low Interest)}
+
+\begin{featurebox}
+\begin{itemize}
+  \item \textbf{General Student Population:} Students who are socially integrated and may not perceive a need for the platform. Low power and low interest but may become users through organic discovery. Engagement strategy: passive awareness through campus visibility.
+\end{itemize}
+\end{featurebox}
+
+\subsection{Key Stakeholder Insights}
+
+\begin{insightbox}
+\textbf{Design Implication:} The stakeholder analysis reveals that the platform must simultaneously serve highly vulnerable users (socially anxious students) while satisfying institutional requirements (university administration, IT systems). This dual mandate shaped the core architectural decision: \textit{campus-verified anonymity} --- where institutional identity is confirmed at the system level, but user identity is protected at the interaction level.
+\end{insightbox}

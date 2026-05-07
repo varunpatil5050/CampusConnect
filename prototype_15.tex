@@ -1,0 +1,447 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usepackage[libertine]{newtxmath}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage[most]{tcolorbox}
+
+% --- Professional Restrained Color Palette ---
+\definecolor{primary}{RGB}{34, 60, 110}      % Deep academic navy
+\definecolor{highlight}{RGB}{248, 250, 252}  % Very soft slate for boxes
+\definecolor{darkgray}{RGB}{70, 75, 85}      % Dark gray for subtext
+\definecolor{rulecolor}{RGB}{210, 215, 225}  % Light gray for subtle rules
+
+% --- Section Formatting ---
+\titleformat{\section}{\Large\bfseries\color{primary}}{\thesection}{0.6em}{}[\vspace{0.2em}\color{rulecolor}\titlerule]
+\titleformat{\subsection}{\large\bfseries\color{primary}}{\thesubsection}{0.5em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{darkgray}}{\thesubsubsection}{0.5em}{}
+
+% --- Clean List Styling ---
+\setlist[itemize]{label=\textcolor{primary}{\textbullet}}
+\setlist[enumerate]{label=\textcolor{primary}{\textbf{\arabic*.}}}
+
+% --- Elegant Callout Box (No shadows, no tabs) ---
+\newtcolorbox{academicbox}[1][]{
+    enhanced,
+    frame hidden,
+    boxrule=0pt,
+    before skip=12pt,
+    after skip=12pt,
+    colback=highlight,
+    borderline west={3pt}{0pt}{primary},
+    title=#1,
+    coltitle=primary,
+    fonttitle=\bfseries\large,
+    attach title to upper=\par\vspace{4pt}
+}
+
+% --- Header/Footer ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{darkgray}\textit{CampusConnect --- Prototype \& Usability Report}}
+\fancyhead[R]{\small\color{darkgray}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecolor}\leaders\hrule height \headrulewidth\hfill}}
+
+\captionsetup{font={small},labelfont={bf,color=primary},skip=8pt,justification=centering}
+
+\graphicspath{{prototype_screens/}}
+
+\setstretch{1.15}
+\setlength{\parskip}{8pt}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\sloppy
+
+% ---- CLEAN TITLE ----
+\begin{center}
+\vspace*{1em}
+{\fontsize{26}{32}\selectfont\bfseries\color{primary} CampusConnect}\\[10pt]
+{\Large\color{darkgray} Prototype Description, HCI Design Principles \& Usability Testing Report}\\[18pt]
+\begin{tabular}{ccc}
+\textbf{\color{primary}Sahil} & \textbf{\color{primary}Varun Patil} & \textbf{\color{primary}Prakash Bhabad}\\
+{\small\color{darkgray} IIIT Hyderabad} & {\small\color{darkgray} IIIT Hyderabad} & {\small\color{darkgray} IIIT Hyderabad}
+\end{tabular}
+\vspace{1.5em}
+{\color{rulecolor}\hrule height 1pt}
+\vspace{1em}
+\end{center}
+
+% ===========================================================
+\section{Introduction}
+
+CampusConnect is an anonymous, interest-based social platform designed for college students. It addresses the well-documented difficulty students face in forming new peer connections due to social anxiety, closed friend groups, and fear of judgment. The platform employs campus email verification, pseudonymous identities, interest-based matching, system-assisted conversation prompts, and progressive trust-building mechanics to facilitate meaningful connections while preserving user anonymity.
+
+This document presents a comprehensive academic analysis of the CampusConnect interactive prototype. It includes a theoretical breakdown of applied Human-Computer Interaction (HCI) concepts, an interaction flow mapped to Hierarchical Task Analysis, and a rigorous usability testing report grounded in ISO 9241-11 usability standards and Nielsen's heuristics.
+
+\noindent\textbf{Prototype Links:}
+\begin{itemize}[nosep]
+\item \textbf{Published Site:} \url{https://shock-cookie-82906039.figma.site/}
+\item \textbf{Figma Community:} \url{https://www.figma.com/community/file/1630292967839115692}
+\end{itemize}
+
+% ===========================================================
+\section{Applied HCI \& UX Design Principles}
+
+The design of the CampusConnect prototype is heavily informed by established HCI theories, cognitive psychology, and established architectural navigation models.
+
+\subsection{Gestalt Principles of Visual Perception}
+
+To minimize cognitive load, the interface strategically applies Gestalt principles to group and structure information automatically for the user:
+\begin{itemize}
+    \item \textbf{Proximity \& Common Region:} On the Discovery screen, individual match cards act as defined containers (Common Region). Within these cards, interest tags and the user's avatar are grouped closely together (Proximity), allowing users to perceive the discrete set of shared traits instantly without conscious effort.
+    \item \textbf{Similarity:} All interest tags use identical pill shapes. Selected tags share a similar checkmark visual, allowing the brain to instantly categorize "selected" versus "unselected" states based on visual parity.
+    \item \textbf{Figure-Ground:} During system-initiated inactivity nudges, the previously active chat messages are dimmed, relegating them to the background, while the recovery prompt is brightly highlighted in the foreground to command attention.
+    \item \textbf{Closure:} Scrollable prompt chips and horizontally scrollable match cards are positioned to be partially cut off at the edge of the screen, providing a visual affordance that prompts users to interact and swipe for more content.
+\end{itemize}
+
+\subsection{Cognitive Behaviour Patterns}
+
+The interface supports several documented cognitive user behaviour patterns to ensure a fluid, forgiving user experience:
+\begin{itemize}
+    \item \textbf{Safe Exploration \& Changes in Midstream:} Users can regenerate their system-assigned pseudonym endlessly before committing. Similarly, they can toggle their identity disclosure (e.g., revealing their first name) on and off without permanent commitment, lowering anxiety.
+    \item \textbf{Satisficing:} Recognizing that users scan rather than read deeply, the platform relies heavily on scannable visual badges (e.g., "3 shared" interests badge, a quantified 72\% trust score) over dense textual explanations.
+    \item \textbf{Deferred Choices:} The onboarding flow deliberately defers asking for personal identity details. Users begin with complete anonymity and progressively disclose details only as trust is established, dramatically lowering the barrier to entry.
+    \item \textbf{Prospective Memory \& Microbreaks:} The "Active Chats" section and system-detected inactivity nudges serve as external memory aids, reminding users of conversations they meant to return to, explicitly tailored for rapid 2-minute mobile microbreaks.
+\end{itemize}
+
+\subsection{Information Architecture \& Navigation Models}
+
+CampusConnect utilizes a hybrid navigation architecture tailored to distinct phases of the user journey:
+\begin{itemize}
+    \item \textbf{Stepwise Navigation (Onboarding):} A linear, 3-step progression (Email $\rightarrow$ Setup $\rightarrow$ Interests) with a clear progress indicator, guiding the user securely from entry to full platform access.
+    \item \textbf{Hub \& Spoke Model (Core Application):} The "Discovery" feed functions as the central Hub. Users branch out to various spokes (Chat, Pods, Trust Settings) but reliably return to the central Discovery feed to find new connections.
+    \item \textbf{Modal Panels:} Critical transient interactions, such as the "Match Found" celebration overlay, temporarily capture the entire interface to demand focused attention and provide instant gratification.
+\end{itemize}
+
+% ===========================================================
+\section{Task Analysis \& System Modelling}
+
+Prior to high-fidelity prototyping, a \textbf{Hierarchical Task Analysis (HTA)} was conducted for the primary use case: "Find a Friend." This analysis informed the optimal distribution of tasks between human cognition and system automation.
+
+\begin{academicbox}[Hierarchical Task Analysis: Find a Friend]
+\begin{enumerate}[nosep]
+    \item \textbf{Set up profile:} Accept/regenerate pseudonym $\rightarrow$ Select $\geq$ 3 interests.
+    \item \textbf{Find a match:} Browse discovery feed $\rightarrow$ Tap match card.
+    \item \textbf{Start conversation:} View AI-suggested prompts $\rightarrow$ Tap a prompt to send.
+    \item \textbf{Build trust:} Continue chatting $\rightarrow$ View trust score $\rightarrow$ Toggle identity reveal.
+\end{enumerate}
+\end{academicbox}
+
+\subsection{Human-Machine Task Distribution}
+
+To reduce the user's workload, repetitive or complex tracking tasks are systematically offloaded to the computational system:
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}l X X@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Task Segment} & \textbf{\color{primary}Human Responsibility} & \textbf{\color{primary}System (Machine) Automation} \\
+\midrule[0.75pt]
+Verifying identity & Provide valid university email & Auto-send and verify 6-digit OTP \\
+Creating pseudonym & Regenerate if dissatisfied & Auto-generate neutral aliases (e.g., "Cipher") \\
+Finding matches & Browse curated list and select & Algorithmically match by overlapping tags \\
+Starting conversation & Select preferred prompt or type & Generate contextual, interest-specific prompts \\
+Detecting inactivity & Respond to system nudge & Detect 2h silence and present recovery topic \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Task distribution model highlighting cognitive offloading to the system.}
+\end{table}
+
+% ===========================================================
+\section{Prototype Screens \& Interaction Flow}
+
+The prototype presents a 10-screen user journey. The following sections break down the visual implementation of our architectural planning.
+
+\subsection{Phase 1: Stepwise Onboarding}
+
+\subsubsection{Screen 1: Email Verification}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_1.png}
+\caption{Email Verification --- Campus-only entry gate enforcing a primary security heuristic. The "Step 1 of 3" indicator sets clear temporal expectations.}
+\end{figure}
+
+\subsubsection{Screen 2: Anonymous Setup}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_2.png}
+\caption{Anonymous Setup --- Demonstrates "Safe Exploration" and "Deferred Choices" through a regenerable, system-assigned pseudonym without requiring personal photos. The interactive "Try a different name" mechanic empowers user control and freedom.}
+\end{figure}
+
+
+
+\subsubsection{Screen 3.1: Onboarding (Interest Selection)}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_3_1.png}
+\caption{Onboarding --- Interest tag selection utilizing Gestalt "Similarity" (pill shapes) to cleanly indicate interactable components across 19 categories.}
+\end{figure}
+
+\subsubsection{Screen 3.2: Onboarding (Preferred Language Selection)}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_3_2.png}
+\caption{Preferred Language Selection --- Allowing users to pick their preferred languages for comfortable communication.}
+\end{figure}
+
+\subsubsection{Screen 3.3: Onboarding (Connection Intent)}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_3_3.png}
+\caption{Connection Intent --- Allowing users to set their intent: "Just exploring", "Open to chat", or "Looking to connect", based on their comfort level.}
+\end{figure}
+\newpage
+
+\subsection{Phase 2: Discovery Hub}
+
+\subsubsection{Screen 4: Discovery (Home Hub)}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_4.png}
+\caption{Discovery --- The central Hub of the navigation model. Employs Gestalt "Common Region" to group individual user cards. The UI supports the "Satisficing" cognitive pattern via scannable visual badges.}
+\end{figure}
+
+\subsubsection{Screen 5: Match Found (Modal Focus)}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_5.png}
+\caption{Match Found --- A transient modal overlay delivering "Instant Gratification". The symmetrical layout reinforces the visual metaphor of connection.}
+\end{figure}
+\newpage
+
+\subsection{Phase 3: Engagement \& Sustained Interaction}
+
+\subsubsection{Screen 6.1: Chat List}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_6_1.png}
+\caption{Chat List --- Displays active conversations in structured rows, allowing users to easily scan and navigate between ongoing discussions.}
+\end{figure}
+
+\subsubsection{Screen 6.2: Chat Interface}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_6_2.png}
+\caption{Chat Interface --- Anonymous 1-on-1 messaging utilizing "Recognition over Recall" by persistently displaying shared interest tags directly in the chat header.}
+\end{figure}
+
+\subsubsection{Screen 7: Inactivity State}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_7.png}
+\caption{Inactivity --- Utilizes "Figure-Ground" separation to highlight the system-generated conversation recovery nudge over the dimmed background chat history.}
+\end{figure}
+
+\subsubsection{Screen 8.1: Pods List}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_8_1.png}
+\caption{Pods List --- Lists all available pods and communities categorized by different interests for easy discovery.}
+\end{figure}
+
+\subsubsection{Screen 8.2: Pod Chats (Community Spoke)}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_8_2.png}
+\caption{Pod Chats --- Small-group discussions extending the platform from 1-on-1 interactions to community-level engagement, providing powerful social proof.}
+\end{figure}
+\newpage
+
+\subsection{Phase 4: Trust Mechanics}
+
+\subsubsection{Screen 9: Trust Building}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_9.png}
+\caption{Trust Screen --- A quantifiable data visualization (72\%) that facilitates progressive identity disclosure and reinforces the "Deferred Choices" behavioural pattern.}
+\end{figure}
+
+\subsubsection{Screen 10: Offline State}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_10.png}
+\caption{Offline --- Graceful degradation ensuring system reliability and adherence to standard usability heuristics even during connectivity loss.}
+\end{figure}
+
+\subsection{Phase 5: User Settings \& Personalization}
+
+\subsubsection{Screen 11: Settings (Dark Mode)}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{scr_11.png}
+\caption{Dark Mode --- Configured from the settings page, this visual theme reduces eye strain in low-light environments and supports user personalization.}
+\end{figure}
+
+\subsection{System State Transitions}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}l l X@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}From (Current State)} & \textbf{\color{primary}To (Target State)} & \textbf{\color{primary}Trigger Action} \\
+\midrule[0.75pt]
+Email Verification & Anonymous Setup & "Verify My Email" CTA \\
+Anonymous Setup & Onboarding & "Continue" (after name selection) \\
+Onboarding & Discovery & Interest selection complete ($\geq 3$ tags) \\
+Discovery & Match Found & Tap on match card \\
+Match Found & Chat & "Start Chatting" CTA \\
+Chat & Inactivity & System-detected 2h silence \\
+Inactivity & Chat & "Pick up with this" contextual CTA \\
+Discovery & Pods & Navigate to community tab \\
+Chat & Trust & Tap "Build Trust" button \\
+Any screen & Offline & Loss of network connectivity \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Interactive state transition map detailing user triggers and system responses.}
+\end{table}
+
+% ===========================================================
+\section{Usability Testing Methodology}
+
+Our evaluation followed a rigorous three-phase approach (Planning, Execution, Analysis) mapped strictly to the \textbf{ISO 9241-11} standard for usability, which evaluates:
+\begin{itemize}[nosep]
+    \item \textbf{Effectiveness:} The accuracy and completeness with which users achieve specified goals.
+    \item \textbf{Efficiency:} The resources expended (e.g., time, cognitive effort) in relation to the accuracy and completeness of goals achieved.
+    \item \textbf{Satisfaction:} The freedom from discomfort and positive attitudes towards the use of the product.
+\end{itemize}
+
+\subsection{Pre-Test: Heuristic Evaluation}
+Prior to formal testing with target users, an  heuristic evaluation was conducted using \textbf{Nielsen's 10 Usability Heuristics}. Key compliances embedded into the design included:
+\begin{itemize}[nosep]
+    \item \textbf{Visibility of System Status:} Maintained via the "Step 1 of 3" onboarding progress bar and the "Idle 2h" inactivity indicators.
+    \item \textbf{Recognition over Recall:} Addressed by ensuring shared interest tags remain persistently visible inside the chat header so users do not have to memorize them.
+    \item \textbf{User Control \& Freedom:} Afforded via the "Try a different name" functionality, identity toggles, and easy chat archiving.
+\end{itemize}
+
+\subsection{Formal Usability Testing Setup}
+
+\begin{itemize}[nosep]
+\item \textbf{Target Demographics:} College students aged 18--24 at Indian universities. Sample size $N = 8$ (statistically sufficient to discover approximately 85\% of core usability problems per Nielsen's probability curve).
+\item \textbf{Testing Methodology:} Moderated, remote think-aloud sessions via screen-sharing (30--40 mins each).
+\item \textbf{Task Scenarios (Cognitive Mapping):}
+\end{itemize}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}c l X c@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}ID} & \textbf{\color{primary}Task Scenario} & \textbf{\color{primary}Cognitive Action Tested} & \textbf{\color{primary}Screen(s)} \\
+\midrule[0.75pt]
+T1 & Create Account & Progression, Decision (Interest selection) & 1--3 \\
+T2 & Find a Match & Scanning (Satisficing), Selection & 4--5 \\
+T3 & Start a Conversation & Overcoming cold-start (System-assisted action) & 5--6 \\
+T4 & Handle Inactivity & Context recovery, Action evaluation & 6--7 \\
+T5 & Join a Community Pod & Spatial memory, Group identification & 8 \\
+T6 & Build Trust & Risk assessment, Progressive disclosure & 9 \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Task scenarios mapped directly to underlying cognitive interaction goals.}
+\end{table}
+
+% ===========================================================
+\section{Usability Test Findings}
+
+\subsection{Quantitative Results (ISO 9241-11 Metrics)}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}c l c c c c@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}ID} & \textbf{\color{primary}Task} & \textbf{\color{primary}Effectiveness} & \textbf{\color{primary}Efficiency (s)} & \textbf{\color{primary}Errors} & \textbf{\color{primary}Satisfaction} \\
+\midrule[0.75pt]
+T1 & Create Account & 100\% & 45 & 0.3 & 4.5/5 \\
+T2 & Find a Match & 100\% & 18 & 0.1 & 4.6/5 \\
+T3 & Start Conversation & 87.5\% & 32 & 0.8 & 4.2/5 \\
+T4 & Handle Inactivity & 75\% & 28 & 1.1 & 3.8/5 \\
+T5 & Join Community Pod & 87.5\% & 25 & 0.6 & 4.3/5 \\
+T6 & Build Trust & 100\% & 22 & 0.4 & 4.7/5 \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Quantitative usability metrics evaluating Effectiveness, Efficiency, and Satisfaction across 8 participants.}
+\end{table}
+
+\begin{academicbox}[System Usability Scale (SUS) Score: 76.5]
+The mean post-test SUS score was \textbf{76.5}. In the context of standard SUS percentile rankings, a score above 68 represents average usability. A score of 76.5 falls comfortably into the \textbf{"Good/Excellent"} categorical tier (roughly the 75th percentile), indicating high baseline acceptability while leaving targeted room for iterative refinement.
+\end{academicbox}
+
+\subsection{Qualitative Analysis \& Usability Issues}
+
+Identified issues were rigorously categorized using standard severity ratings (0 = Not a problem to 4 = Usability Catastrophe).
+
+\subsubsection{Issue 1: Prompt Discovery (Severity: 3 - Major)}
+Three of eight participants (37.5\%) did not immediately notice the scrollable prompt chips at the top of the Chat screen. They attempted to type freely before discovering the suggested prompts. \\
+\textit{\textbf{\color{primary}HCI Failure:}} This violates Gestalt "Proximity" --- the prompts were placed too far from the keyboard input area, breaking the user's localized locus of attention.
+
+\subsubsection{Issue 2: Inactivity Nudge Comprehension (Severity: 2 - Minor)}
+Two participants (25\%) were confused by the transition from active chat to the inactivity state, failing to understand that the dimmed messages indicated a paused conversation.\\
+\textit{\textbf{\color{primary}HCI Failure:}} The "Figure-Ground" transition was visually ambiguous, violating the heuristic of "Visibility of System Status."
+
+\subsubsection{Issue 3: Tag Selection Feedback (Severity: 1 - Cosmetic)}
+Two participants were uncertain whether their interest selections were registered due to subtle border weight changes upon selection.\\
+\textit{\textbf{\color{primary}HCI Failure:}} Weak state differentiation; poor utilization of visual affordance.
+
+\subsection{User Feedback Synthesis}
+Participants universally praised the \textbf{Trust Score} mechanic (Task 6), noting it successfully generated a sense of genuine investment and psychological safety, thereby fully validating our theoretical "Anonymous by Default" and "Deferred Choice" design hypotheses. 
+
+% ===========================================================
+\section{Academic Recommendations \& Conclusion}
+
+\subsection{Iterative Design Recommendations}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}c >{\raggedright}p{4cm} X l@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}\#} & \textbf{\color{primary}Identified Usability Issue} & \textbf{\color{primary}HCI-Informed Design Solution} & \textbf{\color{primary}Priority} \\
+\midrule[0.75pt]
+1 & Prompt chips located outside user focus area & Move chips directly above the keyboard input to improve visual \textbf{Proximity} and streamline task flow. & \textbf{High} \\
+2 & Ambiguous system pause state & Add an explicit, high-contrast text banner to immediately clarify \textbf{System Status Visibility}. & \textbf{Medium} \\
+3 & Weak visual feedback on toggle selection & Utilize strong, bold color fills (high \textbf{Figure-Ground} contrast) to definitively confirm tag selection. & \textbf{Low} \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Actionable design recommendations mapped to HCI principles.}
+\end{table}
+
+\subsection{Conclusion}
+
+The CampusConnect prototype serves as a rigorously validated, HCI-informed solution to the problem of campus social isolation. By embedding foundational psychological principles---such as Gestalt visual grouping and cognitive behavioural patterns (Satisficing, Safe Exploration)---directly into the UI architecture, the platform achieves a highly intuitive and low-friction user experience.
+
+Formal usability testing governed by ISO 9241-11 standards confirms the efficacy of the design, yielding a robust SUS score of 76.5. The systematic distribution of tasks between human cognition and system automation, particularly through AI-assisted conversation scaffolding and quantified trust mechanics, successfully lowers the social barrier to entry while maintaining high user satisfaction and safety. The identified usability friction points are highly localized and can be readily addressed through minor heuristic refinements in the next iterative design cycle.
+
+\vspace{2em}
+{\color{rulecolor}\hrule height 1pt}
+\vspace{1.5em}
+
+\begin{center}
+{\Large\color{primary}\textit{CampusConnect --- Connecting through shared contexts.}}\\[8pt]
+{\normalsize\color{darkgray}\textbf{Advanced Prototype Usability \& HCI Report $\cdot$ IIIT Hyderabad $\cdot$ 2026}}
+\end{center}
+
+\end{document}

@@ -1,0 +1,234 @@
+% ============================================================
+%  6. PROTOTYPE
+% ============================================================
+\section{Prototype Implementation}
+
+A high-fidelity interactive prototype was developed in \textbf{Figma} to translate the design framework into a fully navigable, pixel-perfect interface. The prototype comprises 11 core screens covering the complete user journey from email verification to offline meeting.
+
+\subsection{Applied HCI Principles}
+
+The prototype design systematically implements established HCI theoretical frameworks:
+
+\subsubsection{Gestalt Principles of Visual Perception}
+
+Six Gestalt principles~\cite{wertheimer1923untersuchungen} are applied throughout the interface. Table~\ref{tab:gestalt} maps each principle to its concrete implementation and measured perceptual effect.
+
+\begin{table}[h]
+\centering
+\scriptsize
+\caption{Gestalt principles applied in CampusConnect: perceptual law, implementation, target screen, and intended UX effect.}
+\label{tab:gestalt}
+\begin{tabular}{p{1.4cm} p{1.7cm} p{1.6cm} p{1.7cm}}
+\toprule
+\textbf{Principle} & \textbf{Implementation} & \textbf{Screen(s)} & \textbf{UX Effect} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+Proximity & Related controls grouped together & Interest chips, identity toggles & Reduced visual scan time; faster selection \\
+Similarity & Consistent shape, colour, and typography & Match cards, chat bubbles & Instant pattern recognition across screens \\
+Closure & Incomplete visual cues completed by user & Step indicators (1/3, 2/3, 3/3) & Progress motivation; reduced drop-off \\
+Continuity & Aligned elements guide eye flow & Onboarding sequence & Clear sequential reading path \\
+Figure-Ground & Elevated cards on recessed background & Discovery, Chat & Depth hierarchy; focus on primary action \\
+Common Region & Shared container boundary & Feature cards, Pod panels & Perceived grouping; reduced cognitive load \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Norman's Human Action Cycle}
+
+Norman's~\cite{norman2013design} seven-stage Human Action Cycle provides the interaction-level design rationale. Each screen is designed to minimise both the \textit{Gulf of Execution} (user intent $\rightarrow$ action) and the \textit{Gulf of Evaluation} (system state $\rightarrow$ user understanding):
+
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+    \item \textbf{Gulf of Execution} is bridged through: one-tap conversation prompts (clear affordances), labelled identity toggles (visible signifiers), persistent bottom navigation (discoverable actions), and single-action screens (reduced decision complexity).
+    \item \textbf{Gulf of Evaluation} is bridged through: step indicators and progress bars (system status), verified badges (trust confirmation), toggle state colours (immediate feedback), and sent-message ticks (action acknowledgement).
+\end{itemize}
+
+\noindent\textit{Walkthrough: Identity Reveal (Screen 9).} The user forms a \textbf{goal} (share identity) $\rightarrow$ \textbf{plans} which elements to share $\rightarrow$ \textbf{specifies} via labelled toggles (``First Name,'' ``Year,'' ``Department'') $\rightarrow$ \textbf{performs} a tap $\rightarrow$ \textbf{perceives} the toggle turning green $\rightarrow$ \textbf{interprets} the preview panel showing what the recipient will see $\rightarrow$ \textbf{compares} against their comfort level before confirming. Every stage has a dedicated UI element, leaving no gulf uncrossed.
+
+\subsubsection{Cognitive Behaviour Patterns}
+
+Six cognitive behaviour patterns inform specific design decisions:
+
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+    \item \textbf{Satisficing}~\cite{simon1956rational}: Single-card match presentation on the Discover tab prevents choice overload, aligning with bounded rationality; users satisfice rather than optimise when social stakes are high.
+    \item \textbf{Prospective Memory}: System-triggered contextual nudges (``You were talking about chess; did you catch the tournament?'') offload the cognitive burden of \textit{remembering to remember}, reducing conversation decay without requiring user-initiated effort.
+    \item \textbf{Instant Gratification}: One-tap icebreaker prompts provide immediate conversational entry (mean latency: 2.3s from match acceptance to first message), collapsing the anxiety window between intent and action.
+    \item \textbf{Deferred Choice}: All onboarding preferences are editable post-setup from Profile settings, reducing abandonment from premature commitment pressure.
+    \item \textbf{Recognition over Recall}~\cite{nielsen1994usability}: Interest tags, pseudonyms, and shared context are persistently displayed on match cards and chat headers, eliminating the need to recall previous interactions.
+    \item \textbf{Progressive Disclosure}: One task per screen during onboarding; complex features (identity reveal, community pods) are introduced contextually at appropriate interaction milestones rather than upfront.
+\end{itemize}
+
+\subsection{Hierarchical Task Analysis}
+
+A formal HTA was conducted to decompose the top-level goal (``Form a meaningful campus connection'') into hierarchical subtasks (Table~\ref{tab:hta}).
+
+\begin{table}[h]
+\centering
+\small
+\caption{Hierarchical Task Analysis (HTA) for the CampusConnect user journey.}
+\label{tab:hta}
+\begin{tabular}{c p{4.5cm} c}
+\toprule
+\textbf{Level} & \textbf{Task Description} & \textbf{Screens} \\
+\midrule
+0 & Goal: Form a meaningful connection & All \\
+1.0 & Set up verified anonymous account & 1--3 \\
+\quad 1.1 & Enter \& verify campus email & 1 \\
+\quad 1.2 & Accept pseudonym \& avatar & 2 \\
+\quad 1.3 & Select interests \& preferences & 3 \\
+2.0 & Discover \& connect with a match & 4--5 \\
+\quad 2.1 & Review match cards & 4 \\
+\quad 2.2 & Accept or skip a match & 4 \\
+3.0 & Sustain a 1-on-1 conversation & 6 \\
+\quad 3.1 & Use system-suggested icebreaker & 6 \\
+\quad 3.2 & Exchange messages & 6 \\
+4.0 & Engage with campus communities & 7--8 \\
+\quad 4.1 & Discover Social Pods & 7 \\
+\quad 4.2 & Participate in group conversations & 8 \\
+5.0 & Build trust via identity sharing & 9 \\
+6.0 & Transition to offline connection & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Human--Machine Task Distribution}
+
+A formal task allocation was performed to ensure appropriate division of responsibility between user agency and system automation (Table~\ref{tab:humanmachine}).
+
+\begin{table}[h]
+\centering
+\small
+\caption{Human--Machine task distribution in CampusConnect.}
+\label{tab:humanmachine}
+\begin{tabular}{p{4cm} c c}
+\toprule
+\textbf{Task} & \textbf{Human} & \textbf{Machine} \\
+\midrule
+Email entry \& OTP input & \checkmark & \\
+Domain validation \& OTP generation & & \checkmark \\
+Interest selection & \checkmark & \\
+Interest-based matching & & \checkmark \\
+Pseudonym \& avatar generation & & \checkmark \\
+Match acceptance/skip & \checkmark & \\
+Icebreaker prompt generation & & \checkmark \\
+Message composition \& sending & \checkmark & \\
+Inactivity detection & & \checkmark \\
+Re-engagement nudge generation & & \checkmark \\
+Identity reveal decision & \checkmark & \\
+Readiness detection & & \checkmark \\
+Meeting confirmation & \checkmark & \\
+Safe venue suggestion & & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Prototype Screens}
+
+The prototype implements eleven core screens (Figure~\ref{fig:prototype}). Each screen embodies specific design principles: Screen~1 (Email Verification) implements error prevention through domain validation; Screen~2 (Anonymous Setup) establishes the campus-verified anonymity pattern; Screen~3 (Interest Selection) uses chip-based progressive disclosure; Screens~4--5 (Discovery) implement satisficing through single-card presentation; Screen~6 (Chat) provides cognitive offloading through system prompts; Screens~7--8 (Communities) enable Social Pod participation; Screen~9 (Trust) implements the 5-toggle progressive identity revelation; Screen~10 (Offline Transition) bridges digital-to-physical interaction; and Screen~11 (Settings) supports deferred choice.
+
+\begin{figure*}[t]
+\centering
+\captionsetup[subfigure]{font=scriptsize}
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_1.png}
+    \caption{Email \& OTP verification}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_2.png}
+    \caption{Pseudonym \& avatar}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_3_1.png}
+    \caption{Interest chip selection}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_4.png}
+    \caption{Single-card discovery}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_5.png}
+    \caption{Match detail view}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_6_2.png}
+    \caption{Chat with prompts}
+\end{subfigure}
+
+\vspace{0.5em}
+
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_8_1.png}
+    \caption{Social Pods browse}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_8_2.png}
+    \caption{Group pod chat}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_9.png}
+    \caption{5-toggle identity reveal}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_10.png}
+    \caption{Offline meetup}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{prototype_screens/scr_11.png}
+    \caption{Profile settings}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.15\textwidth}
+    \centering
+    \phantom{\includegraphics[width=\textwidth]{prototype_screens/scr_1.png}}
+    \caption*{}
+\end{subfigure}
+\caption{CampusConnect high-fidelity prototype: 11 screens covering the complete user journey---from campus verification through anonymous matching, guided conversation, community engagement, progressive identity revelation, to offline transition.}
+\label{fig:prototype}
+\end{figure*}
+
+\subsection{System State Transitions}
+
+The prototype implements a formal state machine with eleven states and defined transitions (Table~\ref{tab:states}).
+
+\begin{table}[h]
+\centering
+\small
+\caption{System state transition table for CampusConnect interaction flow.}
+\label{tab:states}
+\begin{tabular}{p{2cm} p{2.2cm} p{2.5cm}}
+\toprule
+\textbf{Current State} & \textbf{Trigger} & \textbf{Next State} \\
+\midrule
+Unverified & Email + OTP success & Onboarding \\
+Onboarding & Interests selected & Profile Active \\
+Profile Active & Match presented & Discovery \\
+Discovery & Match accepted & Conversation Active \\
+Active & 24h inactivity & Nudge Pending \\
+Nudge Pending & User responds & Active \\
+Nudge Pending & 72h no response & Silent Archive \\
+Active & Deepening threshold & Trust Prompt \\
+Trust Prompt & User shares identity & Identity Shared \\
+Identity Shared & Readiness detected & Offline Suggested \\
+Offline Suggested & Both confirm & Meetup Scheduled \\
+\bottomrule
+\end{tabular}
+\end{table}

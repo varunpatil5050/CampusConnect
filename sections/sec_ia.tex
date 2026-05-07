@@ -1,0 +1,94 @@
+% ============================================================
+%  SECTION 10: INFORMATION ARCHITECTURE
+% ============================================================
+
+\section{Comprehensive App Flow \& Information Architecture}
+
+A non-linear, adaptive information architecture (IA) was designed to support the CampusConnect platform's core interaction patterns. Unlike traditional linear flows, the IA employs a \textbf{hub-and-spoke model} with feedback loops, cross-layer transitions, and multiple valid pathways through the system --- reflecting the reality that social interaction is inherently non-linear.
+
+\subsection{IA Design Philosophy}
+
+\begin{insightbox}
+\textbf{Key Principle:} The IA was designed around the concept of \textit{adaptive non-linearity} --- users can enter the system through a structured onboarding flow, but once within the core interaction space, they have freedom to navigate between discovery, conversation, trust-building, and community features in any order. The system adapts its behaviour based on the user's current interaction state rather than enforcing a rigid sequence.
+\end{insightbox}
+
+\subsection{Comprehensive App Flow: Seven-Layer Architecture}
+
+The IA comprises seven interconnected layers, each corresponding to a distinct phase of the user journey:
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{IA.png}
+\caption{CampusConnect Non-Linear Information Architecture --- Human-Centered Adaptive Interaction Flow Diagram showing all seven layers, decision points, system action nodes, and cross-layer feedback loops.}
+\end{figure}
+
+\subsubsection{Layer 1: Entry \& Verification}
+
+\begin{itemize}
+  \item \textbf{Email Input:} IIT domain validation (@*.iiit.ac.in required). Prevents non-campus access.
+  \item \textbf{OTP Verification:} 6-digit code sent to email. Auto-read on mobile. Familiar SMS-code pattern reduces friction.
+  \item \textbf{Error Recovery:} Retry/Resend OTP with max 3 attempts. Familiar SMS-code pattern reduces learning curve.
+\end{itemize}
+
+\subsubsection{Layer 2: Onboarding (Progressive Disclosure)}
+
+\begin{itemize}
+  \item \textbf{Interest Selection:} 3--8 chips from 4 categories + custom niche interests. Feeds matching algorithm.
+  \item \textbf{Language Preferences:} Multi-select chips. Feeds matching filter.
+  \item \textbf{Comfort Settings:} Match pace preference. Deferred choices: all preferences editable from Profile later.
+  \item Progressive disclosure via step indicator (1 task per screen).
+\end{itemize}
+
+\subsubsection{Layer 3: Anonymous Identity Setup}
+
+\begin{itemize}
+  \item \textbf{Pseudonym Generation:} System-assigned (e.g., ``NightOwl42'') + abstract avatar. No custom names allowed to prevent impersonation.
+  \item \textbf{Verified Student Badge:} Campus identity confirmed. Visible on all interactions.
+  \item Regenerate option available for pseudonym and avatar.
+\end{itemize}
+
+\subsubsection{Layer 4: Discovery Layer (Non-Linear Hub)}
+
+\begin{itemize}
+  \item \textbf{Navigation Hub:} Tab bar with Home | Chat | Discover | Profile. Persistent across all main screens.
+  \item \textbf{Home Dashboard:} Greeting + new match card + nudge card + stats feed.
+  \item \textbf{Discover Tab:} Single match card view with shared context + filters. One card at a time reduces choice overload and supports satisficing.
+  \item \textbf{Social Pods:} Topic groups (3--5 users) with weekly prompts.
+\end{itemize}
+
+\subsubsection{Layer 5: Interaction Layer (Core Engagement Loop)}
+
+\begin{itemize}
+  \item \textbf{Start Conversation:} System suggests icebreaker based on shared interest context bar. Reduces initiation friction.
+  \item \textbf{Active Chat Loop:} Message exchange with milestone 1-10 progress bar. No read receipts / typing indicator (privacy by design).
+  \item \textbf{[SYS] Activity Monitor:} System tracks message frequency, response time. Detects active vs.\ inactive conversations.
+  \item \textbf{[SYS] Deepening Prompt:} System provides deeper questions as conversation progresses (max 2 nudges/week, positive tone only).
+  \item \textbf{[SYS] Re-engagement:} If inactive $>$24h, system pushes contextual nudge + nudge card. If no response after 72h, Silent Archive (no guilt, no pressure).
+  \item \textbf{Rematch Pool:} System suggests new matches from shared interest overlap after inactive conversations.
+\end{itemize}
+
+\subsubsection{Layer 6: Trust \& Identity Disclosure Layer}
+
+\begin{itemize}
+  \item \textbf{Identity Reveal Modal:} Bottom-sheet overlay on chat. 5 toggles: first name, year, department, photo, social handle. Dynamic ``Share Selected (N)'' label.
+  \item \textbf{Reciprocal Prompt:} When user shares, partner receives notification with View \& Share | View Only | Not Now. No guilt, no forced reciprocity.
+  \item \textbf{Identity Vault:} Per-connection disclosure records in Profile tab.
+  \item ``Not Yet'' option keeps chatting at current anonymity level.
+\end{itemize}
+
+\subsubsection{Layer 7: Offline Transition Bridge}
+
+\begin{itemize}
+  \item \textbf{[SYS] Readiness Detection:} System analyzes interaction depth + shared identity elements.
+  \item \textbf{Ready to Meet?} Mutual confirmation required. One-sided = proceed only if both agree. Not yet = fallback to interaction loop (no penalty).
+  \item \textbf{Offline Meeting:} Safe campus venues suggested (e.g., ``Library Caf\'{e} --- 3pm''). Both parties confirm.
+  \item End state: \textbf{Meaningful Connection Formed.}
+\end{itemize}
+
+\subsection{Navigation Model}
+
+CampusConnect employs a \textbf{fully connected navigation model} facilitated by the persistent bottom navigation bar (Home | Chat | Discover | Profile). From any main screen, users can directly access any other main section, creating a hub-and-spoke architecture that supports non-linear exploration while maintaining orientation.
+
+\begin{insightbox}
+\textbf{IA Legend:} The diagram uses four node types (User Action, System Action [SYS], Decision Point, UX Annotation), three arrow types (Primary flow, Error/fallback, Cross-layer feedback), and seven layer colors to visually distinguish architectural layers.
+\end{insightbox}

@@ -1,0 +1,341 @@
+% ============================================================
+%  CampusConnect — Final Comprehensive Project Documentation
+%  IIIT Hyderabad · UI/UX Design Process · 2026
+% ============================================================
+\documentclass[11pt,a4paper]{article}
+
+% --- Geometry & Margins ---
+\usepackage[a4paper, margin=1in, top=0.9in, bottom=0.9in]{geometry}
+
+% --- Font (matching features_and_use_cases.tex) ---
+\usepackage{newtxtext,newtxmath}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+
+% --- Spacing ---
+\usepackage{setspace}
+\linespread{1.05}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+% --- Visual Packages ---
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{longtable}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows, arrows.meta, positioning, calc}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{hyperref}
+\usepackage{pdfpages}
+\usepackage{wrapfig}
+\usepackage{multicol}
+\usepackage{etoolbox}
+\usepackage{lastpage}          % For total page count reference
+
+% ============================================================
+%  COLOR PALETTE (Tech Textbook Modern)
+% ============================================================
+\definecolor{primary}{HTML}{003B73}      % Deep Navy Blue - primary headers
+\definecolor{accent}{HTML}{005B96}       % Classic Blue - secondary elements
+\definecolor{soft}{HTML}{F8FAFC}         % Ultra-light gray/blue background
+\definecolor{border}{HTML}{E2E8F0}       % Very subtle border
+\definecolor{darktext}{HTML}{1E293B}     % Crisp dark text
+\definecolor{midgray}{HTML}{64748B}      % Slate gray for secondary text
+\definecolor{teal}{HTML}{0D9488}         % Deep Teal for insights
+\definecolor{amber}{HTML}{D97706}        % Amber for warnings
+\definecolor{emerald}{HTML}{059669}      % Emerald for findings/success
+\definecolor{rose}{HTML}{E11D48}         % Rose for critical
+\definecolor{coverlight}{HTML}{FFFFFF}   % Clean white cover
+\definecolor{coveraccent}{HTML}{003B73}  % Navy cover accent
+\definecolor{rowalt}{HTML}{F1F5F9}       % Subtle alternating row tint
+\definecolor{partbg}{HTML}{003B73}       % Part divider background
+
+% ============================================================
+%  SECTION STYLING
+% ============================================================
+\newcommand{\sectionbreak}{\clearpage} % Force new page for every section
+\titleformat{\section}
+  {\color{primary}\bfseries\Large}
+  {\thesection.}{0.5em}{}
+  [\vspace{0.1em}{\color{border}\titlerule[0.8pt]}]
+
+\titleformat{\subsection}
+  {\color{accent}\bfseries\large}
+  {\thesubsection}{0.5em}{}
+
+\titleformat{\subsubsection}
+  {\color{accent}\bfseries\normalsize}
+  {\thesubsubsection}{0.5em}{}
+
+\titlespacing*{\section}{0pt}{1.6em}{0.8em}
+\titlespacing*{\subsection}{0pt}{1.2em}{0.4em}
+\titlespacing*{\subsubsection}{0pt}{0.8em}{0.3em}
+
+% ============================================================
+%  HEADER / FOOTER (matching features_and_use_cases.tex)
+% ============================================================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small \color{midgray} \textit{CampusConnect — Final Project Documentation}}
+\fancyhead[R]{\small \color{midgray} \thepage\ / \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{border}\leaders\hrule height \headrulewidth\hfill}}
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyhead[L]{\small \color{midgray} \textit{CampusConnect — Final Project Documentation}}
+  \fancyhead[R]{\small \color{midgray} \thepage\ / \pageref{LastPage}}
+  \renewcommand{\headrulewidth}{0.4pt}
+  \renewcommand{\headrule}{\hbox to\headwidth{\color{border}\leaders\hrule height \headrulewidth\hfill}}
+}
+
+% ============================================================
+%  CAPTION STYLING
+% ============================================================
+\captionsetup{
+  font={small},
+  labelfont={bf, color=primary},
+  skip=8pt,
+  justification=centering
+}
+
+% ============================================================
+%  PART DIVIDER COMMAND
+% ============================================================
+\newcommand{\partdivider}[2]{%
+  \newpage
+  \thispagestyle{plain}
+  \vspace*{4cm}
+  \begin{center}
+    \begin{tikzpicture}
+      \fill[primary!8, rounded corners=10pt] (-6,-1.5) rectangle (6,1.5);
+      \draw[primary, line width=1.5pt, rounded corners=10pt] (-6,-1.5) rectangle (6,1.5);
+      \node[font=\LARGE\bfseries, text=primary] at (0,0.4) {#1};
+      \node[font=\normalsize, text=midgray] at (0,-0.5) {#2};
+    \end{tikzpicture}
+  \end{center}
+  \newpage
+}
+
+% ============================================================
+%  CUSTOM BOX ENVIRONMENTS (Minimalist Left-Bar Style)
+% ============================================================
+% Feature box 
+\newtcolorbox{featurebox}[1][]{%
+  enhanced,
+  frame hidden,
+  colback=soft,
+  boxrule=0pt,
+  borderline west={4pt}{0pt}{primary},
+  arc=0pt, outer arc=0pt,
+  left=12pt, right=12pt, top=8pt, bottom=8pt,
+  before skip=12pt, after skip=12pt,
+  title=#1,
+  coltitle=primary,
+  fonttitle=\bfseries,
+  attach title to upper=\par\vspace{4pt},
+  breakable
+}
+
+% Key insight box
+\newtcolorbox{insightbox}{%
+  enhanced,
+  frame hidden,
+  colback=white,
+  boxrule=0pt,
+  borderline west={4pt}{0pt}{teal},
+  arc=0pt, outer arc=0pt,
+  left=12pt, right=12pt, top=8pt, bottom=8pt,
+  before skip=12pt, after skip=12pt,
+  breakable
+}
+
+% Important callout box
+\newtcolorbox{importantbox}[1][]{%
+  enhanced,
+  frame hidden,
+  colback=soft,
+  boxrule=0pt,
+  borderline west={4pt}{0pt}{accent},
+  arc=0pt, outer arc=0pt,
+  left=12pt, right=12pt, top=8pt, bottom=8pt,
+  before skip=12pt, after skip=12pt,
+  title=#1,
+  coltitle=accent,
+  fonttitle=\bfseries\large,
+  attach title to upper=\par\vspace{4pt},
+  breakable
+}
+
+% Research finding box
+\newtcolorbox{findingbox}[1][]{%
+  enhanced,
+  frame hidden,
+  colback=soft,
+  boxrule=0pt,
+  borderline west={4pt}{0pt}{emerald},
+  arc=0pt, outer arc=0pt,
+  left=12pt, right=12pt, top=8pt, bottom=8pt,
+  before skip=12pt, after skip=12pt,
+  breakable
+}
+
+% Warning / limitation box
+\newtcolorbox{warningbox}[1][]{%
+  enhanced,
+  frame hidden,
+  colback=soft,
+  boxrule=0pt,
+  borderline west={4pt}{0pt}{amber},
+  arc=0pt, outer arc=0pt,
+  left=12pt, right=12pt, top=8pt, bottom=8pt,
+  before skip=12pt, after skip=12pt,
+  breakable
+}
+
+% Questionnaire box
+\newtcolorbox{questionbox}[1][]{%
+  enhanced,
+  frame hidden,
+  colback=white,
+  boxrule=0pt,
+  borderline west={4pt}{0pt}{primary},
+  arc=0pt, outer arc=0pt,
+  left=12pt, right=12pt, top=8pt, bottom=8pt,
+  title=#1,
+  coltitle=primary,
+  fonttitle=\bfseries\small,
+  attach title to upper=\par\vspace{2pt},
+  before skip=8pt, after skip=8pt,
+  breakable
+}
+
+% ============================================================
+%  LIST STYLING
+% ============================================================
+\setlist[itemize]{itemsep=2pt, topsep=4pt, leftmargin=1.5em, label={\color{primary}\textbullet}}
+\setlist[enumerate]{itemsep=2pt, topsep=4pt, leftmargin=1.5em, label={\color{primary}\textbf{\arabic*.}}}
+
+% ============================================================
+%  IMAGE PATH
+% ============================================================
+\graphicspath{{./}{prototype_screens/}{wireframes/}{storyboard_panels/}{Survey_data_analysis/}}
+
+% ============================================================
+%  HYPERREF SETUP
+% ============================================================
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  urlcolor=primary,
+  citecolor=primary,
+  pdfauthor={Varun Patil, Prakash Bhabad, Sahil},
+  pdftitle={CampusConnect: Final Project Documentation},
+  pdfsubject={UI/UX Design Process}
+}
+
+% ============================================================
+%  TOC STYLING — Colored section numbers with dots
+% ============================================================
+\usepackage{tocloft}
+\renewcommand{\cftsecfont}{\bfseries\color{primary}}
+\renewcommand{\cftsecpagefont}{\bfseries\color{primary}}
+\renewcommand{\cftsubsecfont}{\color{accent}}
+\renewcommand{\cftsubsecpagefont}{\color{accent}}
+\renewcommand{\cftsecleader}{\color{border}\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\color{border!60}\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{6pt}
+\setlength{\cftbeforesubsecskip}{2pt}
+
+% ============================================================
+%  DOCUMENT BEGIN
+% ============================================================
+\begin{document}
+\sloppy
+
+% --- Cover Page ---
+\input{sections/sec_cover}
+
+% --- Executive Summary ---
+\newpage
+\input{sections/sec_executive_summary}
+
+% --- Document at a Glance ---
+\newpage
+\input{sections/sec_at_a_glance}
+
+% --- Glossary of Key Terms ---
+\newpage
+\input{sections/sec_glossary}
+
+% --- Table of Contents ---
+\newpage
+\tableofcontents
+\newpage
+\listoffigures
+\newpage
+\listoftables
+\newpage
+
+% ===========================================================
+%  PART I: RESEARCH FOUNDATION
+% ===========================================================
+\partdivider{Part I}{Research Foundation}
+
+\input{sections/sec_intro}
+\newpage
+\input{sections/sec_litreview}
+\newpage
+\input{sections/sec_stakeholder}
+\newpage
+\input{sections/sec_researchplan}
+\newpage
+\input{sections/sec_synthetic}
+\newpage
+\input{sections/sec_survey}
+\newpage
+\input{sections/sec_interviews}
+\newpage
+\input{sections/sec_synthesis}
+
+% ===========================================================
+%  PART II: DESIGN & PROTOTYPING
+% ===========================================================
+\partdivider{Part II}{Design \& Prototyping}
+
+\newpage
+\input{sections/sec_features}
+\newpage
+\input{sections/sec_wireframes}
+\newpage
+\input{sections/sec_ia}
+\newpage
+\input{sections/sec_storyboards}
+\newpage
+\input{sections/sec_prototype}
+
+% ===========================================================
+%  PART III: EVALUATION & REFLECTION
+% ===========================================================
+\partdivider{Part III}{Evaluation \& Reflection}
+
+\newpage
+\input{sections/sec_usability}
+\newpage
+\input{sections/sec_ethics}
+\newpage
+\input{sections/sec_conclusion}
+\newpage
+\input{sections/sec_references}
+
+\end{document}

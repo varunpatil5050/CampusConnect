@@ -1,0 +1,223 @@
+% ============================================================
+%  SECTION 12: PROTOTYPE
+% ============================================================
+
+\section{High-Fidelity Interactive Prototype}
+
+A high-fidelity interactive prototype was developed in \textbf{Figma} to translate the wireframes, information architecture, and design specifications into a fully navigable, pixel-perfect interface. The prototype consists of 11 core screens covering the complete user journey from email verification to offline meeting.
+
+\subsection{Applied HCI \& UX Design Principles}
+
+The prototype design is grounded in established HCI theoretical frameworks:
+
+\subsubsection{Gestalt Principles of Visual Perception}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\color{primary}}p{3cm} X >{\raggedright\arraybackslash}p{4cm}@{}}
+\toprule[1.5pt]
+Principle & Application & Screen Example \\
+\midrule[0.75pt]
+Proximity & Related controls grouped together & Interest chips, identity toggles \\
+Similarity & Consistent visual treatment for same-type elements & Match cards, chat bubbles \\
+Closure & Users complete partial visual patterns & Progress indicators, step counters \\
+Continuity & Visual flow guides eye movement & Onboarding step sequence \\
+Figure-Ground & Clear separation of interactive elements from background & Cards floating on light background \\
+Common Region & Grouped elements share a visual container & Feature sections in cards \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Application of Gestalt principles across the CampusConnect prototype.}
+\end{table}
+
+\subsubsection{Cognitive Behaviour Patterns}
+
+\begin{itemize}
+  \item \textbf{Satisficing (Simon, 1956):} Single-card match presentation (Discover tab) prevents choice overload. Users evaluate one option at a time rather than comparing multiple simultaneously.
+  \item \textbf{Deferred Choice:} All onboarding preferences are editable from Profile settings. Users can skip without commitment anxiety, reducing abandonment rate.
+  \item \textbf{Recognition over Recall (Nielsen):} Interest tags, pseudonyms, and shared context are visually persistent --- users never need to remember information; it is always displayed.
+  \item \textbf{Progressive Disclosure:} One task per screen during onboarding. Complex features (identity reveal, pods) are introduced only when contextually relevant.
+\end{itemize}
+
+\subsubsection{Information Architecture \& Navigation Models}
+
+The prototype implements a \textbf{fully connected navigation model} via a persistent 4-tab bottom navigation bar (Home / Chat / Discover / Profile). This creates a hub-and-spoke architecture where users can access any major section from any screen, supporting non-linear exploration.
+
+\subsection{Task Analysis: Hierarchical Task Analysis (HTA)}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}c X c@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Level} & \textbf{\color{primary}Task Description} & \textbf{\color{primary}Screens} \\
+\midrule[0.75pt]
+0 & Goal: Form a meaningful campus connection & All \\
+1.0 & Set up verified anonymous account & 1--3 \\
+\quad 1.1 & Enter \& verify campus email & 1 \\
+\quad 1.2 & Accept system-generated pseudonym \& avatar & 2 \\
+\quad 1.3 & Select interests (3--8 chips) \& preferences & 3 \\
+2.0 & Discover \& connect with a match & 4--5 \\
+\quad 2.1 & Review match cards on Discover tab & 4 \\
+\quad 2.2 & Accept or skip a match & 4 \\
+\quad 2.3 & Review full match details & 5 \\
+3.0 & Sustain a 1-on-1 conversation & 6 \\
+\quad 3.1 & Use or modify system-suggested icebreaker & 6 \\
+\quad 3.2 & Exchange messages \& respond to prompts & 6 \\
+4.0 & Engage with campus communities & 7--8 \\
+\quad 4.1 & Discover interest-based Social Pods & 7 \\
+\quad 4.2 & Participate in group pod conversations & 8 \\
+5.0 & Build trust through identity sharing & 9 \\
+\quad 5.1 & Select and share specific identity elements & 9 \\
+\quad 5.2 & View reciprocated identity reveal & 9 \\
+6.0 & Transition to offline connection & 10 \\
+\quad 6.1 & Accept system's offline meeting suggestion & 10 \\
+\quad 6.2 & Confirm safe venue \& time & 10 \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Hierarchical Task Analysis (HTA) for the CampusConnect user journey.}
+\end{table}
+
+\subsection{Human--Machine Task Distribution}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}X c c@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Task} & \textbf{\color{primary}Human} & \textbf{\color{primary}Machine} \\
+\midrule[0.75pt]
+Email entry \& OTP input & \checkmark & \\
+Domain validation \& OTP generation & & \checkmark \\
+Interest selection & \checkmark & \\
+Interest-based matching algorithm & & \checkmark \\
+Pseudonym \& avatar generation & & \checkmark \\
+Match acceptance/skip decision & \checkmark & \\
+Conversation initiation prompt generation & & \checkmark \\
+Message composition \& sending & \checkmark & \\
+Activity monitoring \& inactivity detection & & \checkmark \\
+Re-engagement nudge generation & & \checkmark \\
+Identity reveal decision & \checkmark & \\
+Readiness detection for offline transition & & \checkmark \\
+Meeting confirmation & \checkmark & \\
+Safe venue suggestion & & \checkmark \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Human--Machine task distribution showing the division of responsibility between user actions and system automation.}
+\end{table}
+
+\subsection{Prototype Screens}
+
+The following screens represent the complete interactive prototype:
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_1.png}
+\captionof{figure}{Screen 1: Email Verification --- Campus email input with OTP verification.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_2.png}
+\captionof{figure}{Screen 2: Anonymous Setup --- System-generated pseudonym and avatar setup.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_3_1.png}
+\captionof{figure}{Screen 3: Interest Selection --- Category-based interest chips (3--8 selection).}
+\end{minipage}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_4.png}
+\captionof{figure}{Screen 4: Discovery --- Match cards with shared interests and compatibility.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_5.png}
+\captionof{figure}{Screen 5: Match Detail --- Full match card with interest overlap and bio.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_6_2.png}
+\captionof{figure}{Screen 6: Private Chat --- Anonymous conversation with suggested prompts.}
+\end{minipage}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_8_1.png}
+\captionof{figure}{Screen 7: Community --- Discovery of interest-based Social Pods.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_8_2.png}
+\captionof{figure}{Screen 8: Group Chat --- Interactive pod conversation with multiple members.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_9.png}
+\captionof{figure}{Screen 9: Trust --- Progressive identity reveal with multi-toggle interface.}
+\end{minipage}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_10.png}
+\captionof{figure}{Screen 10: Offline --- Transitioning to safe, real-world campus meetups.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\includegraphics[width=\textwidth]{prototype_screens/scr_11.png}
+\captionof{figure}{Screen 11: Settings --- Profile management and preference customization.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.3\textwidth}
+\centering
+\phantom{\includegraphics[width=\textwidth]{prototype_screens/scr_1.png}}
+\end{minipage}
+\end{figure}
+
+\subsection{System State Transitions}
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{2.8cm} >{\raggedright}p{3cm} X@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Current State} & \textbf{\color{primary}Trigger} & \textbf{\color{primary}Next State} \\
+\midrule[0.75pt]
+Unverified & Email + OTP success & Verified (Onboarding) \\
+Onboarding & Interests selected & Profile Active \\
+Profile Active & Match presented & Discovery \\
+Discovery & Match accepted & Conversation Active \\
+Conversation Active & 24h inactivity & Nudge Pending \\
+Nudge Pending & User responds & Conversation Active \\
+Nudge Pending & 72h no response & Silent Archive \\
+Conversation Active & Deepening threshold & Trust Prompt Available \\
+Trust Prompt & User shares identity & Identity Shared \\
+Identity Shared & Readiness detected & Offline Suggested \\
+Offline Suggested & Both confirm & Meetup Scheduled \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{System state transition table showing the progression through CampusConnect interaction states.}
+\end{table}
+
+\subsection{Prototype Access}
+
+\begin{insightbox}
+\textbf{Interactive Prototype:} The complete interactive Figma prototype is accessible at:\\ \url{https://shock-cookie-82906039.figma.site/}
+
+The prototype supports full navigation between all 11 screens with interactive transitions, demonstrating the complete user journey from email verification to community engagement.
+\end{insightbox}

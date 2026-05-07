@@ -1,0 +1,157 @@
+% ============================================================
+%  5. DESIGN FRAMEWORK
+% ============================================================
+\section{Design Framework and Feature Derivation}
+
+This section details how triangulated research findings were systematically translated into a cohesive design framework comprising ten interconnected features, a seven-layer information architecture, and narrative storyboards.
+
+\subsection{From Findings to Features: Research-Grounded Design}
+
+Each design feature addresses a specific research insight with traceable evidence from at least two of our three research methods. Table~\ref{tab:feature-mapping} presents the complete mapping.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Systematic mapping from triangulated research insights to design features, with supporting evidence sources.}
+\label{tab:feature-mapping}
+\begin{tabular}{p{3.5cm} p{4cm} p{2cm} p{4.5cm}}
+\toprule
+\textbf{Research Insight} & \textbf{Design Feature} & \textbf{Evidence} & \textbf{Theoretical Grounding} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+First-message paralysis & Guided Conversation System & S1, T1 & Cognitive offloading~\cite{norman2013design} \\
+Identity as interaction tax & Anonymous-First Profiles & S2, T2 & Visual anonymity~\cite{joinson2001self} \\
+Shared interests as context & Interest-Based Matching & S3, T3 & Social matching~\cite{terveen2005social} \\
+Conversation decay & Continuity Engine & S4, T5 & Re-engagement~\cite{bickmore2005establishing} \\
+Group comfort & Social Pods & S5, Survey & Distributed social pressure \\
+Language barriers & Language-Aware Matching & T4 & Inclusive design~\cite{shneiderman2016designing} \\
+Closed social circles & Newcomer Mode & T3 & Structural inclusion \\
+Campus verification need & Verification Layer & T6 & Accountability~\cite{kang2016strangers} \\
+Trust building need & Progressive Identity Reveal & S2, T2 & Progressive disclosure~\cite{joinson2001self} \\
+Digital-to-real gap & Offline Transition Support & Survey, T5 & CMC bridge~\cite{caplan2007relations} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Feature Specifications}
+
+\subsubsection{F1: Interest-Based Anonymous Matching}
+The system algorithmically matches users based on shared interests, academic context, and language preferences, presenting matches through shared interest tags (e.g., ``Both interested in football and design'') rather than identity profiles. This shifts the interaction focus from evaluating people to engaging with shared context, directly implementing Terveen and McDonald's~\cite{terveen2005social} finding that explicit interest display is preferred over hidden algorithmic matching.
+
+\subsubsection{F2: Guided Conversation System}
+The system dynamically generates conversation prompts based on shared interests and interaction history. Prompts evolve from basic icebreakers (``What got you into football?'') to deeper, reflective questions as conversations mature. This externalizes the cognitive effort of initiating and sustaining conversations, directly addressing the first-message paralysis reported by 83\% of interviewees.
+
+\subsubsection{F3: Progressive Identity Revelation}
+Identity is disclosed through a 5-toggle interface (first name, year, department, photo, and social handle) where users control precisely what they share, when, and with whom. The system prompts disclosure at appropriate interaction milestones (``Ready to share more?'') but never forces it. When one user shares, the partner receives options: View \& Share, View Only, or Not Now, ensuring no forced reciprocity.
+
+\subsubsection{F4: Conversation Continuity Engine}
+The system monitors interaction patterns and detects conversational drop-off. After 24 hours of inactivity, it triggers contextual re-engagement (e.g., ``You were talking about chess; did you catch the tournament last night?''). Parameters: maximum two nudges per week, positive tone only. After 72 hours without response, conversations enter Silent Archive (no guilt, no pressure) and new matches are suggested.
+
+\subsubsection{F5: Repeat Interaction Mechanism}
+The system reintroduces users to previous matches with positive interaction history, leveraging Zajonc's~\cite{zajonc1968attitudinal} mere exposure effect: familiarity built through repeated interaction breeds comfort and deepens relationships.
+
+\subsubsection{F6: Language-Aware Matching}
+Language preference is incorporated as a matching parameter, ensuring users are paired with linguistically compatible peers. This directly addresses the hidden language barrier identified by 42\% of interviewees.
+
+\subsubsection{F7: Social Pods (Small Group Interaction)}
+Topic-based group environments of 3--5 users with weekly prompts facilitate interaction with reduced individual pressure. Pods are curated by shared interests and provide community-level belonging beyond dyadic matching.
+
+\subsubsection{F8: Campus Verification Layer}
+Users are verified through institutional email (@*.iiit.ac.in) while remaining anonymous within the interaction space. A visible ``Verified Campus Student'' badge confirms authenticity without revealing identity, implementing our novel campus-verified anonymity pattern.
+
+\subsubsection{F9: Online-to-Offline Transition Support}
+The system detects interaction readiness (conversation depth + shared identity elements + frequency) and suggests safe campus venues for in-person meetings, with mutual confirmation required.
+
+\subsubsection{F10: Newcomer / Lateral Entry Mode}
+A dedicated matching pool for new and laterally-admitted students, with a ``Newcomer Boost'' increasing match frequency during the first 30 days to accelerate social integration.
+
+\subsection{Wireframes: Low-Fidelity Design}
+
+Low-fidelity wireframes were developed to translate features and use cases into visual interaction flows. Four wireframe sets were created, each corresponding to a core user journey (Figures~\ref{fig:wf1}--\ref{fig:wf4}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{wireframes/flow1.png}
+\caption{Wireframe Flow 1: Onboarding---email verification, OTP, interest selection, language preferences, and pseudonym generation.}
+\label{fig:wf1}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{wireframes/flow2.jpeg}
+\caption{Wireframe Flow 2: Discovery---home dashboard, single match card with shared interests, accept/skip, and match acceptance.}
+\label{fig:wf2}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{wireframes/flow3.jpeg}
+\caption{Wireframe Flow 3: Conversation---system icebreaker, active chat with prompts, milestone progress, and re-engagement nudge.}
+\label{fig:wf3}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{wireframes/flow4.jpeg}
+\caption{Wireframe Flow 4: Trust---identity reveal with 5 toggles, reciprocal prompt, community pods, and offline meeting suggestion.}
+\label{fig:wf4}
+\end{figure}
+
+\subsection{Information Architecture}
+
+A seven-layer non-linear, adaptive information architecture was designed to support CampusConnect's interaction patterns (Figure~\ref{fig:ia}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\columnwidth]{IA.png}
+\caption{CampusConnect seven-layer information architecture showing non-linear user flows, system intervention points, decision nodes, and cross-layer feedback loops.}
+\label{fig:ia}
+\end{figure}
+
+The seven layers are: (1)~Entry \& Verification, (2)~Onboarding via Progressive Disclosure, (3)~Anonymous Identity Setup, (4)~Discovery Layer (non-linear hub), (5)~Interaction Layer (core engagement loop), (6)~Trust \& Identity Disclosure Layer, and (7)~Offline Transition Bridge. The architecture employs a \textit{fully connected navigation model} via a persistent 4-tab bottom navigation bar (Home / Chat / Discover / Profile), creating a hub-and-spoke structure supporting non-linear exploration.
+
+\subsection{Storyboard Narratives}
+
+Two storyboards were designed to illustrate complete user journeys through the system.
+
+\textbf{Use Case 1: First Connection} (Figure~\ref{fig:storyboard1}) follows a first-year student across eight panels, progressing through the emotional arc of Isolation $\rightarrow$ Anxiety $\rightarrow$ Curiosity $\rightarrow$ Trust $\rightarrow$ Delight $\rightarrow$ Comfort $\rightarrow$ Agency $\rightarrow$ Connection. Each panel is annotated with the specific UX principle it embodies.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{storyboard_combined.png}
+\caption{Use Case 1 storyboard: an 8-panel narrative following a first-year student from social exclusion through anonymous matching to meaningful connection.}
+\label{fig:storyboard1}
+\end{figure}
+
+\textbf{Use Case 2: Sustained Engagement} (Figure~\ref{fig:storyboard2}) addresses conversation decay across six panels, demonstrating system-initiated recovery through contextual nudges and community discovery. The emotional arc progresses from Uncertainty $\rightarrow$ Support $\rightarrow$ Recovery $\rightarrow$ Curiosity $\rightarrow$ Confidence $\rightarrow$ Belonging.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{UC2_Storyboard_Combined.png}
+\caption{Use Case 2 storyboard: a 6-panel narrative demonstrating system-initiated recovery from conversation decay and transition to community engagement.}
+\label{fig:storyboard2}
+\end{figure}
+
+\subsection{System Intervention Design}
+
+Table~\ref{tab:interventions} maps system intervention triggers to actions, user perceptions, and underlying design principles.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{System intervention triggers, actions, and design principles.}
+\label{tab:interventions}
+\begin{tabular}{p{3cm} p{3.5cm} p{4cm} p{3.5cm}}
+\toprule
+\textbf{Trigger} & \textbf{System Action} & \textbf{User Perception} & \textbf{Design Principle} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+Match found & Show shared context & ``We have things in common'' & Gestalt Similarity \\
+Conversation start & Suggest icebreaker & ``I know what to say'' & Cognitive Offloading \\
+24h inactivity & Contextual nudge & ``Good reminder'' & Gentle Re-engagement \\
+72h silence & Silent archive & No guilt felt & Minimal Disruption \\
+Deepening threshold & Suggest identity reveal & ``I'm ready'' & Progressive Disclosure \\
+Mutual reveal & Suggest offline meet & ``Let's do this'' & Trust Escalation \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,66 @@
+% ============================================================
+%  10. LIMITATIONS
+% ============================================================
+\section{Limitations}
+
+We acknowledge several limitations that scope the generalizability and validity of this work:
+
+\begin{enumerate}[leftmargin=*, itemsep=2pt]
+    \item \textbf{Sample size and statistical power:} Usability testing with N=8 participants is sufficient for identifying approximately 85\% of major usability issues~\cite{nielsen2000why}, but limits statistical generalizability. Larger-scale evaluation with diverse demographics is needed for robust quantitative claims.
+    \item \textbf{Prototype fidelity:} The Figma prototype simulates but does not implement backend functionality (matching algorithms, activity monitoring, nudge scheduling). Behavioural validation requires a functional deployment with real interaction data and live matching.
+    \item \textbf{Cross-sectional design:} All evaluation was conducted in single-session tests. Critical metrics (retention curves, conversation depth trajectories, relationship formation rates, and long-term trust development) require longitudinal study over weeks or months.
+    \item \textbf{Cultural and institutional context:} Research was conducted exclusively at IIIT Hyderabad, a technically-oriented institution in South India. Generalizability to liberal arts colleges, international universities, and multi-campus systems requires additional validation across institutional contexts.
+    \item \textbf{Synthetic research bias:} While validated against empirical data, synthetic AI-generated personas inherently reflect patterns in training data rather than ground-truth individual experiences. The three divergences we identified between synthetic and empirical findings (Section~8) underscore this limitation.
+    \item \textbf{Self-report bias:} Both survey and interview data rely on self-reported attitudes and behavioural intentions, which may diverge from actual usage patterns in a deployed system~\cite{hogan2010presentation}.
+\end{enumerate}
+
+% ============================================================
+%  11. FUTURE WORK
+% ============================================================
+\section{Future Work}
+
+We identify six directions for future research and development, ordered by research priority:
+
+\begin{enumerate}[leftmargin=*, itemsep=2pt]
+    \item \textbf{Functional implementation and field deployment:} Build a working application with real matching algorithms, conversation monitoring, nudge scheduling, and interaction analytics. Deploy to a controlled cohort of 100+ students for ecologically valid evaluation over one academic semester.
+    \item \textbf{Controlled A/B experimentation:} Conduct randomised experiments comparing prompt styles (system-generated vs.\ user-composed), matching granularity (broad vs.\ niche interests), nudge frequencies (1 vs.\ 2 per week), and identity disclosure timing to empirically optimise engagement parameters.
+    \item \textbf{Accessibility and inclusive design:} Conduct a full WCAG 2.1 Level AA audit and implement adjustments for screen readers, colour contrast ratios (minimum 4.5:1), and motor accessibility. Evaluate with users with disabilities to ensure the platform is genuinely inclusive.
+    \item \textbf{Multi-campus scalability:} Pilot the platform across multiple Indian university campuses, including liberal arts, medical, and multi-campus institutions, to test generalizability, cultural adaptation requirements, and technical scalability.
+    \item \textbf{Adaptive machine learning:} Implement ML-driven matching and prompt generation trained on real interaction patterns to improve match quality, prompt relevance, and nudge timing over time through reinforcement learning from user feedback signals.
+    \item \textbf{Safety, moderation, and governance:} Design and evaluate content moderation systems for anonymous interactions, including NLP-based abuse detection, graduated reporting mechanisms, community governance models, and intervention protocols balancing safety with anonymity preservation.
+\end{enumerate}
+
+% ============================================================
+%  12. CONCLUSION
+% ============================================================
+\section{Conclusion}
+
+This paper presents CampusConnect, a human-centered design framework for anonymous, interest-based social interaction among university students. Through a triangulated mixed-methods research approach~\cite{creswell2017research} combining synthetic AI-driven persona research, quantitative survey analysis, and qualitative interviews, we systematically identify and validate the barriers to campus social connection, with first-message paralysis, identity-based interaction taxation, and conversation decay emerging as the dominant challenges.
+
+Our design framework addresses these challenges through ten interconnected features, anchored by two novel contributions: (1)~\textit{campus-verified anonymity}, which reconciles institutional accountability with interaction-level privacy; and (2)~a \textit{progressive trust architecture}, which provides granular, user-controlled identity disclosure through a 5-toggle system. The framework is implemented as a high-fidelity interactive prototype achieving a SUS score of 76.5 (``Good''), a 98.4\% task completion rate, and a 1.6\% error rate.
+
+Our work demonstrates that combining anonymity with institutional verification, interest-based matching with explicit context display, system-assisted conversation scaffolding with user autonomy, and progressive identity revelation with interaction-appropriate timing can meaningfully reduce social friction in campus environments.
+
+\subsubsection*{Summary of Contributions}
+\begin{enumerate}[leftmargin=*, itemsep=1pt]
+    \item A \textbf{triangulated mixed-methods framework} cross-validating synthetic, quantitative, and qualitative data sources for HCI design research.
+    \item The \textbf{campus-verified anonymity} design pattern, reconciling institutional trust with interaction-level privacy through layered identity.
+    \item A \textbf{progressive trust architecture} with 5-toggle, per-connection, user-controlled identity disclosure.
+    \item A \textbf{conversation continuity engine} using contextual, interest-based re-engagement nudges with empirically-grounded parameters.
+    \item A \textbf{seven-layer non-linear information architecture} supporting adaptive, state-driven social interaction flows.
+    \item A \textbf{validated high-fidelity prototype} (SUS 76.5, 98.4\% task completion, 1.6\% error rate) with formal heuristic compliance across all 10 Nielsen heuristics.
+\end{enumerate}
+
+These design patterns (campus-verified anonymity, progressive trust architecture, and the conversation continuity engine) are generalizable beyond the campus context to any community seeking to facilitate authentic, low-pressure social connection among verified members.
+
+\begin{center}
+\textit{Your people are already here.}
+\end{center}
+
+\subsubsection*{Author Contributions}
+\textbf{Varun Patil}: Conceptualisation, research design, synthetic persona study, interview analysis, prototype development, usability evaluation, writing (original draft and revision).
+\textbf{Prakash Bhabad}: Survey design and distribution, quantitative data analysis, wireframe design, thematic coding, writing (review).
+\textbf{Sahil}: Literature review, storyboard design, stakeholder analysis, information architecture, writing (review and editing).
+
+\subsubsection*{Acknowledgements}
+The authors thank the 12 interview participants and 42 survey respondents from IIIT Hyderabad who generously shared their social experiences, and the course instructors for guidance on HCI methodology.

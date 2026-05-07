@@ -1,0 +1,47 @@
+% ============================================================
+%  8.5 ETHICAL CONSIDERATIONS
+% ============================================================
+\section{Ethical Considerations}
+
+Designing an anonymous social platform for university students raises significant ethical considerations that we address through deliberate design decisions and safeguards.
+
+\subsection{Research Ethics}
+
+All research activities were conducted in accordance with institutional ethical guidelines. Survey participation was voluntary and fully anonymous; no personally identifiable information was collected. Interview participants provided informed consent, were briefed on the study's purpose, and were informed of their right to withdraw at any time without consequence. Audio recordings were stored securely, transcribed with pseudonyms, and accessible only to the research team. Participants received no compensation, ensuring that responses reflected genuine attitudes rather than incentivized behaviour.
+
+\subsection{Anonymity and Misuse Prevention}
+
+While anonymity is central to CampusConnect's value proposition, it also creates potential for misuse. We address this through several layered safeguards:
+
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item \textbf{Campus verification:} All users must authenticate through institutional email (@*.iiit.ac.in), creating a system-level accountability layer. While users are anonymous to each other, the platform retains the ability to trace accounts in cases of reported abuse, a critical distinction from fully anonymous platforms like 4chan or Yik Yak~\cite{bernstein2011}.
+    \item \textbf{Interaction limits:} The single-card match presentation and curated Social Pods (3--5 users) constrain the scale of potential harm compared to open broadcast platforms.
+    \item \textbf{Reporting mechanisms:} The design includes in-chat reporting functionality, enabling users to flag inappropriate behaviour without revealing their identity to the reported party.
+    \item \textbf{Graduated intervention:} Reported users undergo a graduated response protocol (warning $\rightarrow$ temporary restriction $\rightarrow$ account suspension) rather than immediate punitive action, balancing due process with user safety.
+\end{itemize}
+
+\subsection{Privacy and Data Protection}
+
+CampusConnect's design embeds privacy as a first-class design principle:
+
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item \textbf{Data minimisation:} The platform collects only the minimum data necessary for operation: campus email (for verification), selected interests (for matching), and interaction metadata (for nudge timing). No browsing history, location data, or social graph information is collected.
+    \item \textbf{No read receipts or typing indicators:} These features, common in messaging platforms, create social pressure and anxiety. Their deliberate omission reflects a privacy-by-design philosophy.
+    \item \textbf{Silent archiving:} Inactive conversations are archived without notification, preventing guilt-driven re-engagement and respecting users' implicit decision to disengage.
+    \item \textbf{Identity vault transparency:} Users maintain a per-connection record of what identity elements they have shared and with whom, ensuring full awareness and control over their disclosure history.
+\end{itemize}
+
+\subsection{Psychological Safety}
+
+Given that CampusConnect targets socially anxious and isolated students, a psychologically vulnerable population, the design prioritises emotional safety:
+
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item \textbf{No forced reciprocity:} When one user shares identity elements, the recipient receives options (View \& Share, View Only, Not Now) with no social penalty for declining.
+    \item \textbf{Positive-tone-only nudges:} Re-engagement prompts use constructive, interest-based language (``You were talking about chess; did you catch the match?'') rather than guilt-inducing messages (``You haven't replied in 3 days'').
+    \item \textbf{No social metrics:} The platform deliberately excludes follower counts, likes, streaks, and other gamification elements that create social comparison and anxiety~\cite{ellison2007benefits}.
+    \item \textbf{Deferred choice architecture:} All preferences are editable and all interactions are skippable, ensuring users never feel trapped in a social obligation they did not intend.
+\end{itemize}
+
+\subsection{Inclusivity and Accessibility}
+
+Language-aware matching addresses linguistic exclusion in multilingual campuses. The Newcomer Mode provides structural support for lateral-entry and international students who face compounded social barriers. Future iterations will include a WCAG 2.1 Level AA accessibility audit to ensure the platform is usable by students with visual, motor, and cognitive disabilities.

@@ -1,0 +1,174 @@
+% ============================================================
+%  CampusConnect: Designing Anonymous Interest-Based Social
+%  Interaction for University Students
+%  ACM SIGCHI Extended Format — Research Paper
+%  IIIT Hyderabad · UI/UX Design Process · 2026
+% ============================================================
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[sigconf, nonacm, natbib=true]{acmart}
+
+% --- Essential Packages ---
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc, backgrounds, fit}
+\usepackage{multicol}
+\usepackage{balance}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{lettrine}          % Drop caps for section openers
+\usepackage[most]{tcolorbox}   % Professional callout boxes
+\usepackage{colortbl}          % Row shading in tables
+
+% --- Image Path ---
+\graphicspath{{./}{prototype_screens/}{wireframes/}{storyboard_panels/}{Survey_data_analysis/}{concept_images/}}
+
+% --- Custom Colors ---
+\definecolor{primary}{HTML}{003B73}
+\definecolor{accent}{HTML}{005B96}
+\definecolor{synth}{HTML}{E8F4FD}
+\definecolor{quant}{HTML}{FFF3E0}
+\definecolor{qual}{HTML}{E8F5E9}
+\definecolor{triang}{HTML}{F3E5F5}
+\definecolor{insightbg}{HTML}{EFF6FF}   % Soft blue for insight boxes
+\definecolor{insightbar}{HTML}{2563EB}  % Bold blue sidebar
+\definecolor{rowalt}{HTML}{F8FAFC}      % Subtle alternating row tint
+\definecolor{amber}{HTML}{D97706}       % Amber for survey badge
+
+% --- Key Insight callout box ---
+\newtcolorbox{keyinsight}[1][]{%
+  enhanced, breakable,
+  colback=insightbg,
+  colframe=insightbar,
+  coltitle=white,
+  fonttitle=\small\bfseries,
+  title={\raisebox{-0.1em}{\small$\triangleright$}~Key Insight},
+  left=4pt, right=4pt, top=3pt, bottom=3pt,
+  boxrule=0pt, leftrule=2.5pt,
+  arc=1pt,
+  #1
+}
+
+% --- Participant quote box (teal left bar) ---
+\newtcolorbox{pquote}{%
+  enhanced, breakable,
+  colback=white,
+  colframe=accent!40,
+  boxrule=0pt, leftrule=2pt,
+  left=6pt, right=4pt, top=2pt, bottom=2pt,
+  arc=0pt,
+  before skip=4pt, after skip=4pt
+}
+
+% --- Colored phase badges ---
+\newcommand{\synthbadge}{{\colorbox{synth}{\scriptsize\bfseries\color{accent}\,SYNTH\,}}}
+\newcommand{\surveybadge}{{\colorbox{quant}{\scriptsize\bfseries\color{amber}\,SURVEY\,}}}
+\newcommand{\interviewbadge}{{\colorbox{qual}{\scriptsize\bfseries\color{green!40!black}\,INTERVIEW\,}}}
+
+% --- Footnote marker for first SUS mention ---
+\newcommand{\susfootnote}{\footnote{SUS (System Usability Scale): A standardised 10-item questionnaire yielding a score from 0--100. Scores above 68 are considered above-average; above 80.3 is ``Excellent'' (Grade A)~\cite{brooke1996sus}.}}
+
+% --- Platform comparison colors ---
+\definecolor{ccgreen}{HTML}{059669}
+
+% --- Tighter global list spacing ---
+\setlist{topsep=2pt, partopsep=0pt, parsep=1pt, itemsep=2pt}
+
+% --- Compact URLs in bibliography ---
+\renewcommand{\UrlFont}{\small\ttfamily}
+
+% --- Remove ACM copyright block for course submission ---
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+% --- Running Headers ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textit{CampusConnect: Anonymous Interest-Based Social Interaction}}
+\fancyhead[R]{\small\textit{IIIT Hyderabad, 2026}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% --- Reduce caption and float spacing ---
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{0pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+
+% --- Tighter section heading spacing ---
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-1.2ex \@plus -0.5ex \@minus -0.2ex}%
+  {0.8ex \@plus 0.2ex}%
+  {\sffamily\Large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-0.9ex \@plus -0.3ex \@minus -0.1ex}%
+  {0.5ex \@plus 0.1ex}%
+  {\sffamily\large\bfseries}}
+\makeatother
+
+% --- Title ---
+\title{CampusConnect: A Human-Centered Design Framework for Anonymous, Interest-Based Social Interaction Among University Students}
+
+% --- Authors ---
+\author{Varun Patil}
+\affiliation{%
+  \institution{International Institute of Information Technology}
+  \city{Hyderabad}
+  \country{India}}
+\email{varun.patil@students.iiit.ac.in}
+
+\author{Prakash Bhabad}
+\affiliation{%
+  \institution{International Institute of Information Technology}
+  \city{Hyderabad}
+  \country{India}}
+\email{prakash.bhabad@students.iiit.ac.in}
+
+\author{Sahil}
+\affiliation{%
+  \institution{International Institute of Information Technology}
+  \city{Hyderabad}
+  \country{India}}
+\email{sahil.sahil@research.iiit.ac.in}
+
+% --- CCS Concepts ---
+% --- Keywords ---
+\keywords{Human-Computer Interaction, Anonymous Social Platforms, Interest-Based Matching, Campus Social Connection, User-Centered Design, Progressive Identity Disclosure, Usability Evaluation}
+
+% ============================================================
+\begin{document}
+\sloppy
+
+\input{rp_sections/sec_abstract}
+
+\maketitle
+
+\input{rp_sections/sec_introduction}
+\input{rp_sections/sec_relatedwork}
+\input{rp_sections/sec_methodology}
+\input{rp_sections/sec_findings}
+\input{rp_sections/sec_design}
+\input{rp_sections/sec_prototype}
+\input{rp_sections/sec_evaluation}
+\input{rp_sections/sec_discussion}
+\input{rp_sections/sec_ethics}
+\input{rp_sections/sec_conclusion}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{research-references}
+
+\balance
+\input{rp_sections/sec_appendix}
+
+\end{document}

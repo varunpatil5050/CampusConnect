@@ -1,0 +1,68 @@
+% ============================================================
+%  RESEARCH FINDINGS SYNTHESIS — Triangulation Summary
+% ============================================================
+
+\section{Research Findings Synthesis}
+
+This section synthesizes findings from all three research methods---synthetic persona research (Section~5), quantitative survey (Section~6), and qualitative interviews (Section~7)---to establish validated design insights through methodological triangulation.
+
+\subsection{Cross-Method Validation Matrix}
+
+Table~\ref{tab:triangulation} presents the triangulated validation of key findings across all three research methods, indicating where findings converge and where method-specific insights emerge.
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.35}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}p{3.8cm} c c c X@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Finding} & \textbf{\color{primary}Synth.} & \textbf{\color{primary}Survey} & \textbf{\color{primary}Interv.} & \textbf{\color{primary}Design Implication} \\
+\midrule[0.75pt]
+First-message paralysis & \checkmark & \checkmark & \checkmark & Guided conversation prompts (F2) \\
+Identity as ``interaction tax'' & \checkmark & -- & \checkmark & Anonymous-first profiles (F1) \\
+Shared interests reduce anxiety & \checkmark & \checkmark & \checkmark & Interest-based matching with explicit display (F1) \\
+Conversation decay is primary failure & -- & -- & \checkmark & Continuity engine with contextual nudges (F4) \\
+Language as hidden barrier & -- & \checkmark & \checkmark & Language-aware matching (F6) \\
+Campus verification builds trust & \checkmark & \checkmark & \checkmark & Verification layer with anonymity (F8) \\
+Preference for gradual identity reveal & \checkmark & \checkmark & \checkmark & 5-toggle progressive disclosure (F3) \\
+Closed social circles exclude newcomers & -- & \checkmark & \checkmark & Newcomer mode with boost (F10) \\
+Group interaction reduces pressure & \checkmark & \checkmark & \checkmark & Social Pods of 3--5 users (F7) \\
+System nudges preferred over silence & -- & -- & \checkmark & Re-engagement system (F4) \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Triangulated cross-method validation of research findings. \checkmark\ = confirmed by method; -- = not addressed by method.}
+\label{tab:triangulation}
+\end{table}
+
+\subsection{Convergences}
+
+Seven of ten key findings were validated by at least two independent methods, providing strong evidence for the following design directions:
+
+\begin{findingbox}
+\textbf{Universal convergences (all 3 methods):}
+\begin{itemize}
+  \item \textit{First-message paralysis} is the dominant social barrier across all personality types.
+  \item \textit{Campus verification} is the essential trust anchor---all 12 interviewees and 89\% of survey respondents confirmed this.
+  \item \textit{Progressive identity disclosure} is preferred over binary anonymous/identified models.
+  \item \textit{Interest-based matching} with explicit display (``You both like football \& design'') significantly increases interaction willingness.
+  \item \textit{Group interaction} (3--5 people) is perceived as less threatening than dyadic matching.
+\end{itemize}
+\end{findingbox}
+
+\subsection{Divergences}
+
+Three important divergences between methods were identified:
+
+\begin{warningbox}
+\begin{enumerate}
+  \item \textbf{Language barriers:} Synthetic research underestimated the severity of language barriers in the IIIT Hyderabad context. Real participants identified Hindi-English friction as a significant exclusion mechanism, leading to the addition of Language-Aware Matching (F6).
+  \item \textbf{Conversation decay vs.\ trolling:} Synthetic personas predicted trolling/harassment as the primary anonymous platform risk. Real data revealed \textit{conversation fading} (75\% of interviewees) as far more common than abuse, fundamentally reframing the design challenge from defence to sustaining positive momentum.
+  \item \textbf{``Interaction tax'' metaphor:} This powerful framing emerged exclusively from interviews and was absent from synthetic and survey data, demonstrating the irreplaceable value of qualitative research for capturing lived experience and emergent language.
+\end{enumerate}
+\end{warningbox}
+
+\subsection{Methodological Reflection}
+
+\begin{insightbox}
+\textbf{Key Insight:} The three-method approach proved essential---no single method captured the full design space. Synthetic research excelled at \textit{hypothesis generation} and instrument design; surveys provided \textit{statistical validation} across a broader sample; interviews yielded \textit{deep behavioural insights} and emergent metaphors. We recommend this triangulated approach as a replicable methodology for HCD projects where the design space is poorly understood.
+\end{insightbox}

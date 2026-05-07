@@ -1,0 +1,131 @@
+% ============================================================
+%  SECTION 2: LITERATURE REVIEW
+% ============================================================
+
+\section{Literature Review}
+
+A structured literature review was conducted to ground the design of CampusConnect in existing academic research. Five peer-reviewed research papers were selected based on their relevance to the core design challenge: enabling anonymous, interest-based social connection among university students. The review identified key themes, validated assumptions, and surfaced research gaps that directly informed the platform's design.
+
+\subsection{Paper 1: Anonymous Social Platforms and Self-Disclosure}
+
+\begin{findingbox}
+\textbf{Citation:} Kang, R., Dabbish, L., \& Sutton, K. (2016). \textit{Strangers on Your Phone: Why People Use Anonymous Communication Applications.} Proceedings of the ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW).
+
+\textbf{Focus:} Examines motivations behind usage of anonymous platforms (e.g., Whisper, Yik Yak) and their effects on self-disclosure behaviour.
+
+\textbf{Key Findings:}
+\begin{itemize}
+  \item Users report significantly higher willingness to share personal thoughts and feelings on anonymous platforms compared to identity-based platforms.
+  \item Anonymity reduces ``social performance pressure,'' allowing users to express authentic opinions without fear of social consequences.
+  \item Users prefer anonymity during early interaction stages but desire mechanisms for gradual identity reveal as trust develops.
+  \item Lack of accountability mechanisms is a major concern --- users worry about harassment and fake identities.
+\end{itemize}
+
+\textbf{Design Implication:} Supports the design of \textit{progressive identity revelation} --- users start anonymous and disclose identity in stages. Also validates the need for a \textit{campus verification layer} to ensure accountability.
+\end{findingbox}
+
+\subsection{Paper 2: Interest-Based Matching in Social Discovery}
+
+\begin{findingbox}
+\textbf{Citation:} Terveen, L., \& McDonald, D. W. (2005). \textit{Social Matching: A Framework and Research Agenda.} ACM Transactions on Computer-Human Interaction (TOCHI).
+
+\textbf{Focus:} Proposes frameworks for algorithmically matching individuals based on shared attributes (interests, location, social context) for social connection.
+
+\textbf{Key Findings:}
+\begin{itemize}
+  \item Interest overlap is the strongest predictor of successful social connection, outperforming demographic similarity.
+  \item Niche interests (e.g., ``lo-fi music production'' vs.\ ``music'') create stronger conversational engagement than broad categories.
+  \item Users report higher satisfaction when matched on 3+ shared interests compared to 1--2.
+  \item Explicit matching (showing shared interests) is preferred over implicit matching (hidden algorithms), as it provides conversational context.
+\end{itemize}
+
+\textbf{Design Implication:} Directly informs the \textit{interest-based matching algorithm} with explicit display of shared interests (e.g., ``You both like Football \& Design'') and support for niche interest tags.
+\end{findingbox}
+
+\subsection{Paper 3: Social Anxiety and Technology-Mediated Interaction}
+
+\begin{findingbox}
+\textbf{Citation:} Caplan, S. E. (2007). \textit{Relations Among Loneliness, Social Anxiety, and Problematic Internet Use.} CyberPsychology \& Behavior.
+
+\textbf{Focus:} Investigates the relationship between social anxiety, loneliness, and preferences for online social interaction among college students.
+
+\textbf{Key Findings:}
+\begin{itemize}
+  \item Socially anxious individuals demonstrate a strong preference for computer-mediated communication (CMC) over face-to-face interaction due to reduced social cues and increased control over self-presentation.
+  \item Text-based communication provides a ``safety buffer'' that reduces anxiety around real-time social evaluation.
+  \item However, exclusive reliance on digital interaction can reinforce social avoidance --- suggesting the need for systems that bridge digital and physical connection.
+  \item Structured interaction prompts reduce the cognitive load of ``what to say'' and lower initiation anxiety.
+\end{itemize}
+
+\textbf{Design Implication:} Validates the \textit{guided conversation system} with AI-suggested prompts and the \textit{online-to-offline transition support} that actively encourages real-world meetups.
+\end{findingbox}
+
+\subsection{Paper 4: Progressive Disclosure in Trust Building}
+
+\begin{findingbox}
+\textbf{Citation:} Joinson, A. N. (2001). \textit{Self-Disclosure in Computer-Mediated Communication: The Role of Self-Awareness and Visual Anonymity.} European Journal of Social Psychology.
+
+\textbf{Focus:} Examines how visual anonymity affects self-disclosure behaviour in computer-mediated communication environments.
+
+\textbf{Key Findings:}
+\begin{itemize}
+  \item Visual anonymity significantly increases both the breadth and depth of self-disclosure compared to face-to-face settings.
+  \item Users demonstrate ``hyperpersonal'' communication patterns --- sharing more intimate details faster when identity cues are absent.
+  \item However, sustained relationships require eventual identity disclosure --- purely anonymous interactions plateau in depth.
+  \item Gradual, user-controlled revelation of identity elements (name, photo, social handle) produces the highest relationship satisfaction.
+\end{itemize}
+
+\textbf{Design Implication:} Directly informs the \textit{progressive identity revelation} mechanism --- a 5-toggle system (first name, year, department, photo, social handle) where users control precisely what they share, when, and with whom.
+\end{findingbox}
+
+\subsection{Paper 5: Conversation Scaffolding and Interaction Continuity}
+
+\begin{findingbox}
+\textbf{Citation:} Bickmore, T. W., \& Picard, R. W. (2005). \textit{Establishing and Maintaining Long-Term Human-Computer Relationships.} ACM Transactions on Computer-Human Interaction (TOCHI).
+
+\textbf{Focus:} Explores techniques for maintaining long-term engagement in conversational systems, with implications for social platforms.
+
+\textbf{Key Findings:}
+\begin{itemize}
+  \item System-initiated ``check-in'' prompts significantly improve conversation continuity and reduce drop-off rates.
+  \item Contextual prompts (referencing previous conversation topics) are 3$\times$ more effective than generic prompts in re-engaging users.
+  \item Positive, non-guilt-inducing tone in re-engagement messages produces better outcomes than urgency-based notifications.
+  \item Repeated exposure through system-facilitated re-connection builds familiarity and deepens relationships.
+\end{itemize}
+
+\textbf{Design Implication:} Informs the \textit{conversation continuity engine} with contextual inactivity nudges (max 2 per week, positive tone only) and the \textit{repeat interaction mechanism} for re-introducing previous matches.
+\end{findingbox}
+
+\subsection{Thematic Synthesis}
+
+Across the five papers, four dominant themes emerged that directly shaped the CampusConnect design:
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.4}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{3.5cm} X >{\raggedright\arraybackslash}p{3.5cm}@{}}
+\toprule[1.5pt]
+\textbf{\color{primary}Theme} & \textbf{\color{primary}Key Insight} & \textbf{\color{primary}Design Response} \\
+\midrule[0.75pt]
+Anonymity \& Self-Disclosure & Users are more authentic when identity pressure is removed & Anonymous-by-default profiles with progressive reveal \\
+Interest-Based Connection & Shared interests predict connection quality better than demographics & Explicit interest-tag matching with niche support \\
+Social Anxiety Reduction & Structured prompts reduce initiation paralysis & AI-generated conversation starters and deepening prompts \\
+Conversation Sustainability & Contextual re-engagement prevents relationship decay & Inactivity detection with interest-based nudges \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Thematic synthesis across reviewed literature with corresponding design responses.}
+\end{table}
+
+\subsection{Research Gaps Identified}
+
+\begin{warningbox}
+The literature review identified several gaps that this project aims to address:
+\begin{enumerate}
+  \item \textbf{Campus-specific context:} Most studies examine general anonymous platforms. No study specifically designs for verified campus communities where all users share an institutional identity.
+  \item \textbf{Online-to-offline bridge:} Existing research documents digital interaction patterns but does not design mechanisms for transitioning digital connections into real-world friendships.
+  \item \textbf{Small-group interaction:} Literature focuses on dyadic (1-on-1) anonymous interaction. The role of small-group anonymous spaces (``Social Pods'') remains unexplored.
+  \item \textbf{Language-aware matching:} Cultural and linguistic factors in matching algorithms are underexplored in campus social platforms.
+  \item \textbf{Newcomer integration:} The specific needs of lateral-entry and international students in campus social environments lack dedicated design solutions.
+\end{enumerate}
+\end{warningbox}

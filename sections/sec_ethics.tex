@@ -1,0 +1,65 @@
+% ============================================================
+%  ETHICAL CONSIDERATIONS
+% ============================================================
+
+\section{Ethical Considerations}
+
+Given that CampusConnect involves anonymous interaction among university students, ethical design is not a secondary concern but a foundational requirement. This section documents the ethical framework applied throughout research, design, and evaluation.
+
+\subsection{Research Ethics}
+
+\begin{featurebox}[Informed Consent \& Data Protection]
+\begin{itemize}
+  \item All survey and interview participants provided informed consent before participation.
+  \item Participation was voluntary with the right to withdraw at any time without consequence.
+  \item No personally identifiable information (PII) was collected or stored beyond anonymous response data.
+  \item Interview recordings were transcribed, anonymised, and stored securely; original recordings were deleted after transcription.
+  \item Survey data was collected through anonymous Google Forms with no IP tracking or email collection.
+\end{itemize}
+\end{featurebox}
+
+\subsection{Anonymity \& Privacy by Design}
+
+The platform's core architecture embeds privacy protections at every layer:
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.35}
+\arrayrulecolor{primary}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\color{primary}}p{3.5cm} X@{}}
+\toprule[1.5pt]
+Design Decision & Ethical Rationale \\
+\midrule[0.75pt]
+System-generated pseudonyms & Prevents identity inference from usernames \\
+No profile photos by default & Eliminates appearance-based bias and judgment \\
+Per-connection identity vault & Users control exactly what each contact sees \\
+Irreversible reveal confirmation & Prevents accidental identity exposure \\
+Campus email verified, never displayed & Ensures authenticity without exposing institutional identity \\
+No public profiles or search & Prevents stalking and unwanted contact outside the platform \\
+Silent Archive (no guilt) & Respects autonomy; no shaming for disengagement \\
+\bottomrule[1.5pt]
+\end{tabularx}
+\caption{Privacy-by-design decisions embedded in the CampusConnect architecture.}
+\end{table}
+
+\subsection{Potential Risks \& Mitigations}
+
+\begin{warningbox}
+\begin{enumerate}
+  \item \textbf{Misuse of anonymity for harassment:} \textit{Mitigation:} Campus verification creates accountability; report mechanisms enable moderation; graduated sanctions (warning $\rightarrow$ temporary ban $\rightarrow$ permanent ban) deter abuse.
+  
+  \item \textbf{Emotional dependency on system prompts:} \textit{Mitigation:} Prompts decrease in frequency over time, encouraging organic conversation. Users are never forced to use prompts.
+  
+  \item \textbf{Unwanted identity exposure:} \textit{Mitigation:} All identity reveals require explicit confirmation with a preview of what the recipient will see. No mutual reveal is forced.
+  
+  \item \textbf{Exclusion of non-campus users:} \textit{Mitigation:} By design, CampusConnect is restricted to verified campus members. This is an intentional trade-off: safety and trust take priority over reach.
+  
+  \item \textbf{Algorithmic bias in matching:} \textit{Mitigation:} Matching is based on explicit user-selected interests, not behavioural inference. No hidden profiling or demographic weighting is used.
+\end{enumerate}
+\end{warningbox}
+
+\subsection{Inclusive Design Commitment}
+
+\begin{insightbox}
+CampusConnect is designed to serve the most vulnerable users in the campus social ecosystem---introverted students, laterally-admitted students, international students, and those with social anxiety. Every design decision is evaluated against the question: \textit{``Does this feature reduce or increase pressure on the most anxious user?''} Features that increase pressure (e.g., read receipts, online status, follower counts) were deliberately excluded from the design.
+\end{insightbox}

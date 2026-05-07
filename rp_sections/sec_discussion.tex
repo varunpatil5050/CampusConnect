@@ -1,0 +1,98 @@
+% ============================================================
+%  8. DISCUSSION
+% ============================================================
+\section{Discussion}
+
+This section reflects on our key contributions, their implications for HCI research and design practice, and the broader significance of our findings.
+
+\subsection{The Campus-Verified Anonymity Pattern}
+
+Our most significant design contribution is the \textit{campus-verified anonymity} pattern, which resolves the fundamental tension between anonymity and trust in social platforms. Prior work has treated anonymity and accountability as opposing forces~\cite{kang2016strangers, correa2015many}. Our design demonstrates that these can be reconciled through \textit{layered identity}: institutional identity is confirmed at the system level (email verification) while remaining invisible at the interaction level (anonymous profiles). This pattern is generalizable beyond campus contexts to any community with verifiable membership credentials, including professional organizations, residential communities, and healthcare support groups.
+
+The pattern's effectiveness is empirically supported: all twelve interviewees stated that campus verification would \textit{significantly} increase their comfort with anonymous interaction. This finding suggests that the critical variable for trust in anonymous systems is not identity \textit{exposure} but identity \textit{assurance}, that is, knowing \textit{that} someone is verified, even without knowing \textit{who} they are.
+
+
+\subsection{Progressive Trust as Interaction Design}
+
+Our 5-toggle progressive identity revelation system represents a departure from binary identity models (anonymous vs. identified). By providing granular, per-connection, user-controlled disclosure, we implement what Joinson~\cite{joinson2001self} theoretically predicted: that the highest relationship satisfaction comes from ``gradual, user-controlled revelation of identity elements.'' Our design operationalizes this principle through a concrete interface pattern.
+
+The progressive trust architecture also addresses a temporal dimension that existing platforms neglect. Identity disclosure is not a single event but an evolving process that unfolds differently with each connection. Our per-connection Identity Vault ensures that users maintain full awareness and control over what they have shared with each specific contact.
+
+\subsection{Conversation Decay as the Primary Failure Mode}
+
+A counterintuitive finding from our research is that \textit{conversation decay}, not harassment, trolling, or privacy violation, is the primary failure mode in campus social interaction. Nine of twelve interviewees described promising conversations that simply ``evaporated'' due to mutual uncertainty about how to continue. This finding reframes the design challenge: rather than primarily defending against bad actors (the dominant concern in anonymous platform literature~\cite{correa2015many}), designers should focus on sustaining positive interactions that would otherwise fail through inertia.
+
+
+Our Conversation Continuity Engine directly addresses this gap, implementing Bickmore and Picard's~\cite{bickmore2005establishing} finding that contextual re-engagement prompts are three times more effective than generic ones. The engine's parameters (maximum two nudges per week, positive tone, contextual interest-based content) balance engagement support with respect for user autonomy.
+
+\subsection{Synthetic Research as Methodology}
+
+Our use of AI-driven synthetic persona research as a preliminary research tool represents a methodological contribution to HCI practice. The approach proved valuable for hypothesis generation, questionnaire refinement, and rapid prototyping of the research design itself. However, the three critical divergences between synthetic and real data (language barriers, conversation fading vs.\ trolling, and the ``interaction tax'' metaphor) validate that synthetic research \textit{complements but cannot replace} real-world user engagement.
+
+We propose that synthetic research is most valuable when positioned as Phase 0, a preparatory step that accelerates subsequent real-world research by providing structured initial hypotheses and refined instruments, rather than as a standalone method.
+
+\subsection{Comparison with Existing Platforms}
+
+Table~\ref{tab:comparison} positions CampusConnect against existing platforms across the design dimensions identified in our research, highlighting the unique combination of features that our framework provides.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Feature comparison of CampusConnect against existing social platforms across key design dimensions derived from research findings.}
+\label{tab:comparison}
+\begin{tabular}{p{3cm} c c c c c}
+\toprule
+\textbf{Design Dimension} & \textbf{Instagram} & \textbf{Bumble BFF} & \textbf{Yik Yak} & \textbf{Discord} & \textbf{CampusConnect} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+Anonymity by default & \texttimes & \texttimes & \checkmark & Partial & \checkmark \\
+Institutional verification & \texttimes & \texttimes & \texttimes & \texttimes & \checkmark \\
+Interest-based matching & \texttimes & \checkmark & \texttimes & Partial & \checkmark \\
+Explicit shared interests & \texttimes & \texttimes & \texttimes & \texttimes & \checkmark \\
+Conversation prompts & \texttimes & \checkmark & \texttimes & \texttimes & \checkmark \\
+Progressive identity reveal & \texttimes & \texttimes & \texttimes & \texttimes & \checkmark \\
+Re-engagement nudges & \texttimes & \texttimes & \texttimes & \texttimes & \checkmark \\
+Small group pods & \texttimes & \texttimes & \texttimes & \checkmark & \checkmark \\
+No social metrics & \texttimes & \checkmark & \checkmark & \texttimes & \checkmark \\
+Campus-scoped community & \texttimes & \texttimes & \checkmark & Partial & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Implications for Design Practice}
+
+Our work yields several implications for practitioners designing campus social platforms:
+
+\begin{enumerate}[leftmargin=*, itemsep=2pt]
+    \item \textbf{Anonymity as facilitator, not obstacle:} When paired with institutional verification, anonymity \textit{enables} rather than \textit{inhibits} authentic social interaction.
+    \item \textbf{Cognitive offloading for social initiation:} System-generated conversation prompts are not perceived as artificial but as genuinely helpful; 85\% of participants praised the one-tap prompt feature.
+    \item \textbf{Design for conversation continuity:} Social platforms should invest as heavily in sustaining existing interactions as in generating new ones.
+    \item \textbf{Non-linear interaction architecture:} Social interaction is inherently non-linear; information architectures should support multiple valid pathways rather than enforcing rigid sequential flows.
+    \item \textbf{Language as a design variable:} In multilingual campus contexts, language preference should be a first-class matching parameter, not an afterthought.
+\end{enumerate}
+
+\subsection{Design Recommendations for Iteration}
+
+Based on our evaluation, we propose eight prioritized recommendations for iterative improvement (Table~\ref{tab:recommendations}).
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Prioritized design recommendations with evidence-based rationale linked to specific evaluation findings.}
+\label{tab:recommendations}
+\begin{tabular}{c p{2.8cm} c p{7.5cm}}
+\toprule
+\textbf{\#} & \textbf{Recommendation} & \textbf{Priority} & \textbf{Rationale \& Evidence} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+R1 & Community tab discoverability & High & 12.5\% task failure rate on ``Join a Social Pod''; add Home dashboard banner + tab icon tooltip \\
+R2 & Identity reveal confirmation & Medium & 3/8 testers hesitated before tapping ``Share''; add preview dialog showing exactly what recipient sees \\
+R3 & Nudge frequency settings & Medium & Respects Nielsen H3 (User Control \& Freedom); let users set nudge cadence from 1--4 per week \\
+R4 & Identity reveal preview & Low & Reduces anxiety about irreversibility; participants wanted to ``see before sending'' \\
+R5 & Dark mode implementation & Low & Requested by 5/8 testers; reduces eye strain for evening campus usage patterns \\
+R6 & Campus event integration & Future & Enhances offline transition bridge with real campus events for group meetups \\
+R7 & WCAG 2.1 accessibility audit & Future & Ensures platform meets AA standards for users with visual, motor, and cognitive disabilities \\
+R8 & Longitudinal engagement study & Future & Single-session testing cannot validate retention; 4--8 week study needed for conversation depth metrics \\
+\bottomrule
+\end{tabular}
+\end{table*}

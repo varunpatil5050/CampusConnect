@@ -1,0 +1,464 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.75in]{geometry}
+
+% FONT (beautiful research style)
+\usepackage{newtxtext,newtxmath}
+\usepackage{tcolorbox}
+% Better spacing
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{balance}
+\usepackage{stfloats}
+\usepackage{graphicx}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{setspace}
+\linespread{1.15}
+% Column spacing (IMPORTANT FIX)
+\setlength{\columnsep}{0.35in}
+\usepackage{float}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows, positioning}
+\usepackage{xcolor}
+\linespread{1.05}
+\definecolor{primary}{HTML}{2E86AB}  % deep blue
+\definecolor{accent}{HTML}{1F3A5F}    % lighter blue
+\definecolor{soft}{HTML}{F5F7FA} 
+\definecolor{border}{HTML}{D6E4F0}    % subtle border
+% light background
+% Paragraph formatting
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+% HEADER FIX (ALL pages)
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small \color{gray} Anonymous Interaction Design for Campus Social Connection}
+
+\rhead{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Make sure first page ALSO has header
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \lhead{\small \textit{Anonymous Interaction Design for Campus Social Connection}}
+  \rhead{\small \thepage}
+  \renewcommand{\headrulewidth}{0.4pt}
+}
+
+% Section styling (clean CHI style)
+\titleformat{\section}
+{\color{primary}\bfseries\large}
+{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+{\color{accent}\bfseries\normalsize}
+{\thesubsection}{0.5em}{}
+
+\titleformat{\subsubsection}
+{\bfseries\small}
+{\thesubsubsection}{0.5em}{}
+
+% Title spacing (VERY IMPORTANT)
+\usepackage{titling}
+\setlength{\droptitle}{-1.5cm}
+
+\title{\textbf{Designing an Anonymous, Interest-Based Platform for Facilitating Meaningful Social Connections Among University Students}}
+
+\author{
+\normalsize Varun Patil \\
+\small IIIT Hyderabad
+\and
+\normalsize Prakash Bhabad \\
+\small IIIT Hyderabad
+\and
+\normalsize Sahil \\
+\small IIIT Hyderabad
+}
+\vspace{-0pt}
+\date{}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{fancy}
+
+\hrule
+
+
+\section{Introduction}
+
+University students often face significant challenges in forming meaningful social connections despite being surrounded by peers. Findings from both synthetic and real user research indicate that while the intention to connect is high, users struggle with initiating interactions, sustaining conversations, and integrating into existing social groups.
+
+Additionally, structural barriers such as language differences, prior social isolation, and pre-formed social circles further limit participation. Traditional social media platforms do not effectively address these challenges, as they prioritize identity presentation over interaction facilitation.
+
+This work translates research findings into a set of product design features and interaction flows aimed at reducing social friction, enabling authentic communication, and supporting the formation of meaningful relationships.
+
+
+
+\section{Product Features: System-Level Design}
+
+The proposed system translates research insights into a set of interconnected features that collectively reduce social friction, enable meaningful interaction, and support relationship formation. Each feature is designed not in isolation, but as part of an interaction ecosystem that guides users from initial engagement to sustained connection.
+
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+
+\subsection{Interest-Based Anonymous Matching}
+
+\textbf{System Functionality:}  
+The system algorithmically matches users based on shared interests, academic context, and language preferences. Instead of exposing identity, the system foregrounds contextual overlap (e.g., “Both interested in football and design”).
+
+\textbf{User Interaction:}  
+Users are presented with matches through shared interest tags rather than profiles. This shifts the focus from evaluating people to engaging in context-driven interaction.
+
+\textbf{Research Grounding:}  
+Users rely heavily on contextual environments (e.g., classes, clubs) to initiate interaction. Lack of such context leads to hesitation and inaction.
+
+\textbf{Design Outcome:}  
+Reduces initiation friction by embedding users within a shared conversational context.
+
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+\subsection{Guided Conversation System}
+
+\textbf{System Functionality:}  
+The system dynamically generates conversation prompts based on shared interests and interaction history. Prompts evolve over time, moving from basic icebreakers to deeper, reflective questions.
+
+\textbf{User Interaction:}  
+Users receive suggested prompts at key moments, especially during initiation and when conversations stagnate.
+
+\textbf{Research Grounding:}  
+Users lack conversational entry strategies and often hesitate due to uncertainty about what to say.
+
+\textbf{Design Outcome:}  
+Externalizes the cognitive effort of initiating and sustaining conversations.
+
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+
+\subsection{Progressive Identity Revelation}
+
+\textbf{System Functionality:}  
+Identity is revealed in stages through system-mediated prompts. Users begin anonymously and progressively disclose identity elements based on interaction depth and mutual agreement.
+
+\textbf{User Interaction:}  
+Users receive prompts such as “Would you like to share your name?” after sufficient interaction, ensuring that identity disclosure is gradual and consensual.
+
+\textbf{Research Grounding:}  
+Users prefer gradual trust-building and are more expressive in low-identity environments, but still require mechanisms for trust validation.
+
+\textbf{Design Outcome:}  
+Balances anonymity and trust, enabling authentic interaction while ensuring safety.
+
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+
+\subsection{Conversation Continuity Engine}
+
+\textbf{System Functionality:}  
+The system monitors interaction patterns and detects conversational drop-off. It triggers re-engagement through prompts, reminders, and context-based suggestions.
+
+\textbf{User Interaction:}  
+Users receive nudges such as “You both like music—ask about favorite artists” or reminders to continue conversations.
+
+\textbf{Research Grounding:}  
+A major breakdown occurs after initial interaction, where conversations fail to progress due to lack of continuity.
+
+\textbf{Design Outcome:}  
+Maintains conversational momentum and supports progression toward deeper interaction.
+
+
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+\subsection{Repeat Interaction Mechanism}
+
+\textbf{System Functionality:}  
+The system reintroduces users to previous matches based on prior interaction quality, enabling repeated engagement over time.
+
+\textbf{User Interaction:}  
+Users encounter familiar connections again, allowing conversations to resume and deepen.
+
+\textbf{Research Grounding:}  
+Meaningful relationships are formed through repeated exposure rather than one-time interaction.
+
+\textbf{Design Outcome:}  
+Simulates real-world familiarity and strengthens relationship development.
+
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+
+\subsection{Language-Aware Matching}
+
+\textbf{System Functionality:}  
+The system incorporates language preference into matching algorithms and displays language indicators within interactions.
+
+\textbf{User Interaction:}  
+Users are matched with linguistically compatible peers and can confidently engage without language-related discomfort.
+
+\textbf{Research Grounding:}  
+Language barriers create implicit exclusion and reduce participation in conversations.
+
+\textbf{Design Outcome:}  
+Ensures inclusivity and equitable participation across diverse users.
+
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+
+\subsection{Small Group Interaction Spaces (Social Pods)}
+
+\textbf{System Functionality:}  
+The system creates small, topic-based group environments (3--5 users) to facilitate interaction.
+
+\textbf{User Interaction:}  
+Users engage in shared discussions within pods, reducing pressure compared to one-to-one interaction.
+
+\textbf{Research Grounding:}  
+Users are more comfortable interacting in structured group contexts rather than initiating direct conversations.
+
+\textbf{Design Outcome:}  
+Creates a low-pressure environment that supports natural interaction flow.
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+
+
+\subsection{Campus Verification Layer}
+
+\textbf{System Functionality:}  
+Users are verified through institutional credentials while remaining anonymous within the interaction space.
+
+\textbf{User Interaction:}  
+Users see indicators that others are verified members of the same institution.
+
+\textbf{Research Grounding:}  
+Users express concerns about safety, authenticity, and fake identities in anonymous systems.
+
+\textbf{Design Outcome:}  
+Balances trust and anonymity without compromising user comfort.
+
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+
+\subsection{Online-to-Offline Transition Support}
+
+\textbf{System Functionality:}  
+The system detects strong interaction signals and suggests transitioning to offline interaction through structured prompts.
+
+\textbf{User Interaction:}  
+Users receive suggestions such as “Would you like to meet?” along with safe location recommendations.
+
+\textbf{Research Grounding:}  
+Users struggle to convert online interaction into real-world relationships due to uncertainty about timing and intent.
+
+\textbf{Design Outcome:}  
+Bridges the gap between digital interaction and physical connection.
+
+\end{tcolorbox}
+\begin{tcolorbox}[colback=soft,colframe=primary,arc=8pt,boxrule=1pt,]
+
+\subsection{Newcomer / Lateral Entry Mode}
+
+\textbf{System Functionality:}  
+The system creates a dedicated matching pool for users who are new or entering late into the social ecosystem.
+
+\textbf{User Interaction:}  
+Users are matched with others in similar situations, enabling interaction without the pressure of existing group dynamics.
+
+\textbf{Research Grounding:}  
+Existing social groups become structurally closed over time, making it difficult for new entrants to integrate.
+
+\textbf{Design Outcome:}  
+Reduces structural exclusion and creates equal opportunity for social connection.
+
+
+\end{tcolorbox}
+
+\subsection{Mapping Research Insights to Features}
+
+The following mapping illustrates how key research insights directly informed the design of system features:
+
+\begin{itemize}
+\item \textbf{Hesitation in initiating conversations} → Guided Conversation System, Anonymous Matching  
+\item \textbf{Lack of conversational continuity} → Continuity Engine, Re-engagement Prompts  
+\item \textbf{Surface-level interactions} → Repeat Interaction Mechanism, Progressive Prompts  
+\item \textbf{Difficulty integrating into existing groups} → Newcomer Mode, Social Pods  
+\item \textbf{Language barriers} → Language-Aware Matching  
+\item \textbf{Trust and safety concerns} → Campus Verification, Progressive Identity Reveal  
+\item \textbf{Difficulty transitioning to real-world connection} → Offline Transition Support  
+\end{itemize}
+
+\section{Use Cases: Feature-Driven Interaction Flows}
+
+The following use cases illustrate how users interact with the proposed system. Each use case highlights not only the sequence of actions, but also the role of system features in shaping interaction, reducing friction, and supporting relationship development.
+\subsection{Use Case 1: Initiating Interaction (First-Year Student)}
+
+\textbf{User Goal:} Initiate a conversation without hesitation or awkwardness
+
+\textbf{Interaction Flow:}
+
+Onboarding (Interest Selection)  
+$\rightarrow$ User selects interests and preferences  
+
+Matching (Interest-Based Matching)  
+$\rightarrow$ System generates a match based on shared interests  
+
+Context Presentation  
+$\rightarrow$ User sees shared interests (e.g., “Both like football”)  
+
+Conversation Initiation (Guided Prompts)  
+$\rightarrow$ System provides starter prompt  
+$\rightarrow$ User sends first message using prompt  
+
+Early Interaction Support  
+$\rightarrow$ System suggests follow-up questions  
+
+\textbf{Expected Outcome:}  
+User successfully initiates interaction with reduced cognitive load and anxiety.
+
+
+
+\subsection{Use Case 2: Integrating into Social Environment (Lateral Entry Student)}
+
+\textbf{User Goal:} Become part of a social group despite entering late
+
+\textbf{Interaction Flow:}
+
+Onboarding (Newcomer Mode Enabled)  
+$\rightarrow$ User activates ``Newcomer / Lateral Entry Mode''  
+
+Matching (Contextual Matching)  
+$\rightarrow$ System matches user with similar users (new or socially seeking)  
+
+Group Formation (Social Pods)  
+$\rightarrow$ User is placed in a small group interaction space  
+
+Group Interaction  
+$\rightarrow$ Users engage through shared prompts and discussions  
+
+Repeat Interaction Mechanism  
+$\rightarrow$ System reconnects same group over time  
+
+\textbf{Expected Outcome:}  
+User experiences reduced structural exclusion and gradually integrates into a social network.
+
+
+
+\subsection{Use Case 3: Comfortable Interaction with Language Support}
+
+\textbf{User Goal:} Communicate without linguistic or social discomfort
+
+\textbf{Interaction Flow:}
+
+Onboarding (Language Preference Selection)  
+$\rightarrow$ User selects preferred language  
+
+Matching (Language-Aware Matching)  
+$\rightarrow$ System prioritizes linguistically compatible users  
+
+Anonymous Interaction  
+$\rightarrow$ User interacts without identity exposure  
+
+Guided Conversation Support  
+$\rightarrow$ System provides prompts to sustain interaction  
+
+Progressive Identity Reveal  
+$\rightarrow$ Identity is revealed gradually based on comfort  
+
+\textbf{Expected Outcome:}  
+User feels included and participates comfortably without language-related barriers.
+
+
+
+\subsection{Use Case 4: Building Deeper Connections (Socially Active User)}
+
+\textbf{User Goal:} Move beyond surface-level interactions
+
+\textbf{Interaction Flow:}
+
+Initial Matching  
+$\rightarrow$ User connects with a peer via shared interests  
+
+Sustained Interaction (Continuity Engine)  
+$\rightarrow$ System provides deeper prompts over time  
+
+Re-engagement Support  
+$\rightarrow$ System nudges users to continue interaction  
+
+Repeat Interaction  
+$\rightarrow$ Users interact across multiple sessions  
+
+Trust Building (Identity Reveal)  
+$\rightarrow$ Users gradually share identity  
+
+Offline Transition Support  
+$\rightarrow$ System suggests meeting when readiness is detected  
+
+\textbf{Expected Outcome:}  
+Interaction evolves into a meaningful and sustained relationship.
+
+
+
+\subsection{Use Case 5: Preventing Interaction Drop-Off}
+
+\textbf{User Goal:} Maintain continuity in conversation
+
+\textbf{Interaction Flow:}
+
+Active Conversation  
+$\rightarrow$ Users engage in initial interaction  
+
+Inactivity Detected  
+$\rightarrow$ System identifies drop-off  
+
+Re-engagement Trigger (Continuity Engine)  
+$\rightarrow$ System sends reminder or prompt  
+
+Conversation Revival  
+$\rightarrow$ User responds and resumes interaction  
+
+\textbf{Expected Outcome:}  
+Conversation continues and progresses beyond initial stages.
+\subsection{Failure Scenario: Interaction Breakdown}
+
+Not all interactions successfully lead to meaningful connections. The system accounts for breakdown scenarios such as lack of response, mismatched expectations, or disengagement.
+
+In such cases, the continuity engine attempts re-engagement. If unsuccessful, the system gracefully de-prioritizes the connection and introduces new matches, ensuring that user experience remains fluid and frustration is minimized.
+
+\section{Interaction Design and Usability Considerations}
+
+\begin{itemize}
+
+\item \textbf{Reduced Cognitive Load:}  
+Conversation prompts minimize effort required for initiation.
+
+\item \textbf{Progressive Disclosure:}  
+Identity is revealed gradually to align with user comfort.
+
+\item \textbf{Psychological Safety:}  
+Anonymous interaction reduces fear of judgment.
+
+\item \textbf{Contextual Interaction:}  
+Shared interests provide meaningful conversational grounding.
+
+\item \textbf{Feedback and Continuity:}  
+System nudges sustain engagement.
+
+\item \textbf{Inclusivity:}  
+Language-aware matching ensures accessibility across diverse users.
+\item \textbf{Progressive Engagement:}  
+The system gradually increases interaction depth, preventing user overwhelm.
+
+\item \textbf{Social Risk Reduction:}  
+By removing identity pressure and providing structured prompts, the system lowers perceived social risk in initiating interaction.
+\end{itemize}
+\balance
+\section{User Interaction Flow}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{interaction_flow.pdf}
+\caption{A system-level interaction model illustrating multi-stage engagement, feedback loops, and transition to offline connection.}
+\end{figure*}
+\end{document}

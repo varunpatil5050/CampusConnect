@@ -1,0 +1,109 @@
+% ============================================================
+%  DOCUMENT AT A GLANCE — Visual Infographic
+% ============================================================
+\thispagestyle{plain}
+
+\begin{center}
+{\color{primary}\Large\bfseries Document at a Glance}
+\end{center}
+
+\vspace{1em}
+
+\begin{center}
+\resizebox{0.95\textwidth}{!}{%
+\begin{tikzpicture}[
+  statbox/.style={rectangle, rounded corners=8pt, minimum width=2.8cm, minimum height=1.6cm, align=center, font=\small, line width=0.8pt},
+  label/.style={font=\tiny\bfseries, text=white},
+  value/.style={font=\Large\bfseries},
+  arr/.style={-{Stealth[length=2.5mm]}, thick, primary!40},
+]
+% Row 1: Research Stats
+\node[statbox, draw=primary, fill=primary!8] (r1) at (0,0) {};
+\node[value, text=primary] at (0,0.2) {5};
+\node[font=\tiny, text=midgray] at (0,-0.4) {Literature Reviews};
+
+\node[statbox, draw=accent, fill=accent!8] (r2) at (3.5,0) {};
+\node[value, text=accent] at (3.5,0.2) {9};
+\node[font=\tiny, text=midgray] at (3.5,-0.4) {Stakeholders};
+
+\node[statbox, draw=teal, fill=teal!6] (r3) at (7,0) {};
+\node[value, text=teal] at (7,0.2) {6};
+\node[font=\tiny, text=midgray] at (7,-0.4) {Synthetic Personas};
+
+\node[statbox, draw=amber, fill=amber!6] (r4) at (10.5,0) {};
+\node[value, text=amber] at (10.5,0.2) {42};
+\node[font=\tiny, text=midgray] at (10.5,-0.4) {Survey Responses};
+
+\node[statbox, draw=emerald, fill=emerald!6] (r5) at (14,0) {};
+\node[value, text=emerald] at (14,0.2) {12};
+\node[font=\tiny, text=midgray] at (14,-0.4) {Interviews};
+
+% Arrows between
+\draw[arr] (r1) -- (r2);
+\draw[arr] (r2) -- (r3);
+\draw[arr] (r3) -- (r4);
+\draw[arr] (r4) -- (r5);
+
+% Row 2: Design Stats
+\node[statbox, draw=primary, fill=primary!8] (d1) at (0,-3) {};
+\node[value, text=primary] at (0,-2.8) {10};
+\node[font=\tiny, text=midgray] at (0,-3.4) {Core Features};
+
+\node[statbox, draw=accent, fill=accent!8] (d2) at (3.5,-3) {};
+\node[value, text=accent] at (3.5,-2.8) {4};
+\node[font=\tiny, text=midgray] at (3.5,-3.4) {Wireframe Flows};
+
+\node[statbox, draw=teal, fill=teal!6] (d3) at (7,-3) {};
+\node[value, text=teal] at (7,-2.8) {7};
+\node[font=\tiny, text=midgray] at (7,-3.4) {IA Layers};
+
+\node[statbox, draw=amber, fill=amber!6] (d4) at (10.5,-3) {};
+\node[value, text=amber] at (10.5,-2.8) {2};
+\node[font=\tiny, text=midgray] at (10.5,-3.4) {Storyboards};
+
+\node[statbox, draw=emerald, fill=emerald!6] (d5) at (14,-3) {};
+\node[value, text=emerald] at (14,-2.8) {11};
+\node[font=\tiny, text=midgray] at (14,-3.4) {Prototype Screens};
+
+\draw[arr] (d1) -- (d2);
+\draw[arr] (d2) -- (d3);
+\draw[arr] (d3) -- (d4);
+\draw[arr] (d4) -- (d5);
+
+% Vertical connector
+\draw[arr, dashed] (r5.south) -- ++(0,-0.5) -| (d1.north);
+
+% Row 3: Evaluation Results (highlight boxes)
+\node[statbox, draw=emerald, fill=emerald!10, minimum width=3.5cm] (e1) at (2,-6) {};
+\node[value, text=emerald] at (2,-5.7) {76.5};
+\node[font=\tiny, text=midgray] at (2,-6.3) {SUS Score (``Good'')};
+
+\node[statbox, draw=primary, fill=primary!10, minimum width=3.5cm] (e2) at (7,-6) {};
+\node[value, text=primary] at (7,-5.7) {98.4\%};
+\node[font=\tiny, text=midgray] at (7,-6.3) {Task Completion};
+
+\node[statbox, draw=teal, fill=teal!10, minimum width=3.5cm] (e3) at (12,-6) {};
+\node[value, text=teal] at (12,-5.7) {1.6\%};
+\node[font=\tiny, text=midgray] at (12,-6.3) {Error Rate};
+
+\draw[arr, dashed] (d5.south) -- ++(0,-0.5) -| (e1.north);
+\draw[arr] (e1) -- (e2);
+\draw[arr] (e2) -- (e3);
+
+% Row labels
+\node[font=\footnotesize\bfseries\itshape, text=primary, anchor=east] at (-1.8, 0) {Research};
+\node[font=\footnotesize\bfseries\itshape, text=primary, anchor=east] at (-1.8, -3) {Design};
+\node[font=\footnotesize\bfseries\itshape, text=primary, anchor=east] at (-1.8, -6) {Evaluation};
+\end{tikzpicture}%
+}
+\end{center}
+
+\vspace{1.5em}
+
+\begin{center}
+\begin{tikzpicture}
+\node[rounded corners=6pt, draw=border, fill=soft, inner sep=10pt, text width=0.88\textwidth, align=center] {
+  {\small\color{midgray}\textbf{Process Flow:}\quad Problem Definition $\rightarrow$ Literature Review $\rightarrow$ Stakeholder Analysis $\rightarrow$ Research Plan $\rightarrow$ Synthetic Research $\rightarrow$ Survey $\rightarrow$ Interviews $\rightarrow$ Feature Definition $\rightarrow$ Wireframes $\rightarrow$ Information Architecture $\rightarrow$ Storyboards $\rightarrow$ Prototype $\rightarrow$ Usability Testing $\rightarrow$ Recommendations}
+};
+\end{tikzpicture}
+\end{center}

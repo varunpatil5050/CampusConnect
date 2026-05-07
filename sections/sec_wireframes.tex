@@ -1,0 +1,84 @@
+% ============================================================
+%  SECTION 9: WIREFRAMES
+% ============================================================
+
+\section{Wireframes: Low-Fidelity Design}
+
+Low-fidelity wireframes were developed to translate the product features and use cases into visual interaction flows. Four wireframe sets were created, each corresponding to a core user journey through the CampusConnect platform. These wireframes prioritize information hierarchy, interaction logic, and screen sequencing over visual polish.
+
+\subsection{Wireframe Design Principles}
+
+\begin{itemize}
+  \item \textbf{Progressive Disclosure:} Information is revealed gradually across screens to reduce cognitive overload.
+  \item \textbf{Single Primary Action per Screen:} Each screen has one clear call-to-action to minimize decision paralysis.
+  \item \textbf{Gestalt Proximity:} Related elements are grouped visually to communicate functional relationships.
+  \item \textbf{Consistent Navigation:} A persistent bottom navigation bar provides orientation across all screens.
+  \item \textbf{Deferred Choice:} Users can skip preference settings during onboarding and return later (supporting satisficing behaviour).
+\end{itemize}
+
+\subsection{Flow 1: Onboarding --- Entry \& Verification}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{wireframes/flow1.png}
+\caption{Wireframe Flow 1 --- Onboarding sequence: Email verification, OTP input, interest selection (3--8 chips from categories), language preference, comfort settings, and pseudonym generation with abstract avatar.}
+\end{figure}
+
+This flow covers the user's first interaction with the system:
+\begin{enumerate}
+  \item \textbf{Email Verification:} User enters their institutional email (e.g., @students.iiit.ac.in). Domain validation ensures campus-only access.
+  \item \textbf{OTP Verification:} A 6-digit code is sent to the verified email. The familiar SMS-code pattern reduces learning curve.
+  \item \textbf{Interest Selection:} User selects 3--8 interest chips from categorized options plus custom niche interests. This feeds the matching algorithm.
+  \item \textbf{Language \& Comfort Preferences:} User selects communication language and match pace preferences. All choices are editable from Profile later (deferred choice support).
+  \item \textbf{Anonymous Identity Setup:} System generates a unique pseudonym (e.g., ``NightOwl42'') and an abstract avatar. No custom names allowed to prevent impersonation.
+\end{enumerate}
+
+\subsection{Flow 2: Matching \& Discovery}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{wireframes/flow2.jpeg}
+\caption{Wireframe Flow 2 --- Discovery and matching: Home dashboard with match card, Discover tab showing single match card with shared interests, interest/skip interaction, and match acceptance flow.}
+\end{figure}
+
+This flow presents how users discover and connect with matches:
+\begin{enumerate}
+  \item \textbf{Home Dashboard:} Shows new match notifications, active chat previews, and community pod suggestions.
+  \item \textbf{Discover Tab:} Presents one match card at a time (reducing choice overload --- supports satisficing). Card displays shared context, number of shared interests, and interest tags.
+  \item \textbf{Single Card Interaction:} User can ``Interact'' (accept) or ``Skip'' (next). One card at a time reduces cognitive load.
+  \item \textbf{Social Pods Entry:} Banner card provides access to topic-based group spaces alongside individual matching.
+\end{enumerate}
+
+\subsection{Flow 3: Conversation \& Continuity}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{wireframes/flow3.jpeg}
+\caption{Wireframe Flow 3 --- Conversation flow: System-generated icebreaker, active chat with suggested prompts, milestone progress bar, inactivity detection, and system re-engagement nudge.}
+\end{figure}
+
+This flow covers the core interaction loop:
+\begin{enumerate}
+  \item \textbf{Conversation Start:} System generates a contextual icebreaker based on shared interests. User can use the system prompt or type their own message.
+  \item \textbf{Active Chat:} Messages exchanged with milestone progress bar (tracking interaction depth). No read receipts, no typing indicator --- privacy by design.
+  \item \textbf{Deepening Prompts:} As conversation progresses, system suggests deeper questions. Maximum 2 nudges per week with positive tone only.
+  \item \textbf{Inactivity Detection:} If conversation goes quiet for $>$24h, system sends a contextual re-engagement nudge (e.g., ``You were talking about chess\ldots'').
+  \item \textbf{Silent Archive:} If no response after 72h of inactivity, conversation silently archives --- no guilt, no pressure.
+\end{enumerate}
+
+\subsection{Flow 4: Identity Reveal, Pods \& Offline Transition}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{wireframes/flow4.jpeg}
+\caption{Wireframe Flow 4 --- Trust and transition: Identity reveal modal with 5 toggles, reciprocal prompt, identity vault, community pods discovery, group chat, and offline meeting suggestion with safe venue recommendation.}
+\end{figure}
+
+This flow handles the final stages of the user journey:
+\begin{enumerate}
+  \item \textbf{Identity Reveal Modal:} Bottom-sheet overlay with 5 toggles: first name, year, department, photo, social handle. ``Share Selected'' button with a dynamic label (e.g., ``Share 2 items'').
+  \item \textbf{Reciprocal Prompt:} When one user shares identity, the other receives a notification with options: View \& Share, View Only, Not Now. No forced reciprocity.
+  \item \textbf{Identity Vault:} Per-connection disclosure records stored in the Profile tab for transparency.
+  \item \textbf{Social Pods:} Topic-based group chats (3--5 users) with weekly prompts. Curated by shared interests.
+  \item \textbf{Offline Transition:} System detects readiness (interaction depth + shared identity elements) and suggests safe campus venues. Requires mutual confirmation.
+\end{enumerate}

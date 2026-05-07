@@ -1,0 +1,56 @@
+% ============================================================
+%  2. RELATED WORK
+% ============================================================
+\section{Related Work}
+
+Our work draws upon and extends three interconnected bodies of research: anonymous social platforms and self-disclosure, interest-based social matching and discovery, and technology-mediated support for socially anxious populations. We also situate our contributions within established HCI theoretical frameworks.
+
+\subsection{Anonymous Social Platforms and Self-Disclosure}
+
+The relationship between anonymity and self-disclosure in computer-mediated communication (CMC) has been extensively studied. Kang et al.~\cite{kang2016strangers} examined motivations for using anonymous platforms such as Whisper and Yik Yak, finding that users report significantly higher willingness to share personal thoughts when identity pressure is removed. Critically, their work revealed that users prefer anonymity during \textit{early} interaction stages but desire mechanisms for \textit{gradual} identity reveal as trust develops, a finding that directly informs our progressive disclosure architecture. Suler~\cite{suler2004online} formalized this phenomenon as the ``online disinhibition effect,'' identifying six factors (including dissociative anonymity and invisibility) that lower psychological barriers to self-expression. Bernstein et al.~\cite{bernstein2011} further analysed anonymity dynamics in large-scale communities, finding that ephemeral, anonymous spaces produce qualitatively different interaction patterns than persistent, identified platforms.
+
+Joinson~\cite{joinson2001self} demonstrated that visual anonymity significantly increases both the breadth and depth of self-disclosure compared to face-to-face settings, with users exhibiting ``hyperpersonal'' communication patterns. However, Joinson also found that sustained relationships require eventual identity disclosure; purely anonymous interactions plateau in relational depth. This tension between anonymity's facilitative role and its long-term limitations motivates our 5-toggle progressive identity revelation system.
+
+Correa et al.~\cite{correa2015many} characterized the diverse content and behavioural patterns on anonymous social media, identifying both prosocial (emotional support, authentic expression) and antisocial (harassment, trolling) dynamics. Their work underscores the need for accountability mechanisms within anonymous systems, a gap we address through campus email verification.
+
+\subsection{Interest-Based Social Matching}
+
+Terveen and McDonald~\cite{terveen2005social} proposed foundational frameworks for algorithmically matching individuals based on shared attributes for social connection. Their key finding, that interest overlap is the strongest predictor of successful social connection (outperforming demographic similarity), provides theoretical grounding for our matching algorithm design. Notably, they found that \textit{explicit} matching (showing shared interests to users) is preferred over implicit matching (hidden algorithms), as it provides conversational context. We extend this principle through our design, which foregrounds shared interest tags on match cards. McKenna et al.~\cite{mckenna2002relationship} demonstrated that relationships initiated online through shared interests can be as stable and deep as those formed face-to-face, provided mechanisms exist for gradual escalation to real-world contact.
+
+Andalibi et al.~\cite{andalibi2016understanding} examined how shared experiences and interests facilitate sensitive self-disclosure on platforms like Instagram, finding that topical communities create psychologically safe spaces for authentic expression. This finding validates our Social Pods feature: small, topic-based group environments that leverage shared interests to create community-level psychological safety. Ellison et al.~\cite{ellison2007benefits} further established that online social capital translates to offline benefits among college students, though they noted that identity-based platforms can reinforce existing social hierarchies rather than bridging them.
+
+\subsection{Social Anxiety and Technology-Mediated Interaction}
+
+Caplan~\cite{caplan2007relations} investigated the relationship between social anxiety, loneliness, and preferences for online social interaction among college students. His work demonstrated that socially anxious individuals exhibit a strong preference for CMC over face-to-face interaction due to reduced social cues and increased control over self-presentation. However, Caplan also warned that exclusive reliance on digital interaction can reinforce social avoidance, a finding that motivates our online-to-offline transition bridge.
+
+Cacioppo and Hawkley~\cite{cacioppo2008loneliness} provided a comprehensive review of loneliness's consequences and mechanisms, establishing that social isolation is not merely an emotional experience but a physiological stressor with measurable health outcomes. Lim et al.~\cite{lim2021effects} extended this work to contemporary contexts, finding that university students are disproportionately affected by loneliness, particularly during transitional periods. Elmer et al.~\cite{elmer2020students} documented the acute impact of COVID-19 on student social networks, providing empirical evidence for the post-pandemic social skills gap that several of our interview participants described. Hogan~\cite{hogan2010presentation} distinguished between online ``performances'' (real-time interaction) and ``exhibitions'' (curated profiles), arguing that the pressure to maintain exhibitions on platforms like Instagram creates a barrier to authentic social initiation, a dynamic confirmed by our interview participants' ``interaction tax'' metaphor.
+
+\subsection{Conversation Scaffolding and Sustained Engagement}
+
+Bickmore and Picard~\cite{bickmore2005establishing} explored techniques for maintaining long-term engagement in conversational systems, finding that system-initiated ``check-in'' prompts significantly improve conversation continuity. Critically, they found that contextual prompts (those referencing previous conversation topics) are three times more effective than generic prompts in re-engaging users, and that positive, non-guilt-inducing tone produces better outcomes than urgency-based notifications. These findings directly inform our conversation continuity engine's design parameters: maximum two nudges per week, positive tone only, and contextual interest-based content.
+
+\subsection{Theoretical Foundations}
+
+Our design is grounded in several established HCI theoretical frameworks:
+
+\textbf{Gestalt Principles of Visual Perception}~\cite{wertheimer1923untersuchungen}: We apply principles of proximity (grouping related controls), similarity (consistent visual treatment), closure (progress indicators), and figure-ground (card-based interface separation) throughout the prototype design.
+
+\textbf{Norman's Design Principles}~\cite{norman2013design}: The concept of affordances, signifiers, and feedback loops guides our interaction design, particularly the one-tap conversation prompts that provide clear affordances for socially anxious users.
+
+\textbf{Nielsen's Usability Heuristics}~\cite{nielsen1994usability}: All ten heuristics are systematically applied and evaluated, from visibility of system status (step indicators, progress bars) to user control and freedom (``Skip,'' ``Not Yet,'' and ``Back'' options on all screens).
+
+\textbf{Cognitive Behaviour Patterns}: We draw upon Simon's~\cite{simon1956rational} satisficing theory (single-card match presentation to prevent choice overload), Zajonc's~\cite{zajonc1968attitudinal} mere exposure effect (repeat interaction mechanism), and progressive disclosure principles (one task per screen during onboarding).
+
+\textbf{ISO 9241-11}~\cite{iso9241}: Our usability evaluation framework follows the international standard's tripartite model of effectiveness, efficiency, and satisfaction.
+
+\subsection{Research Gaps}
+
+Our literature review identifies five gaps that this work addresses:
+
+\begin{enumerate}[leftmargin=*, itemsep=2pt]
+    \item \textbf{Campus-specific context:} Existing studies examine general anonymous platforms without designing for verified campus communities where all users share an institutional identity.
+    \item \textbf{Online-to-offline bridge:} Prior research documents digital interaction patterns but does not design explicit mechanisms for transitioning digital connections into real-world friendships.
+    \item \textbf{Small-group anonymous interaction:} Literature focuses on dyadic anonymous interaction; the role of small-group anonymous spaces remains underexplored.
+    \item \textbf{Language-aware matching:} Cultural and linguistic factors in campus social matching algorithms are insufficiently addressed.
+    \item \textbf{Newcomer integration:} The specific social needs of lateral-entry and international students lack dedicated design solutions in existing platforms.
+\end{enumerate}

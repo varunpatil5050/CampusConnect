@@ -1,0 +1,169 @@
+% ============================================================
+%  3. RESEARCH METHODOLOGY
+% ============================================================
+\section{Research Methodology}
+
+We adopted a triangulated mixed-methods research design~\cite{creswell2017research} comprising three complementary phases: synthetic AI-driven persona research, a quantitative campus-wide survey, and semi-structured qualitative interviews. This approach enables cross-validation of findings across independent data sources, strengthening confidence in design decisions. Figure~\ref{fig:methodology} illustrates the complete research pipeline.
+
+\begin{figure}[h]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[
+    node distance=0.6cm and 0.4cm,
+    output/.style={rectangle, rounded corners=2pt, draw=gray!50, fill=gray!5, text width=2cm, minimum height=0.6cm, align=center, font=\tiny, line width=0.5pt},
+    convergence/.style={diamond, draw=purple!60, fill=triang, text width=1.4cm, minimum height=1cm, align=center, font=\scriptsize\bfseries, line width=0.8pt, inner sep=1pt},
+    result/.style={rectangle, rounded corners=4pt, draw=primary!70, fill=primary!10, text width=2.4cm, minimum height=0.9cm, align=center, font=\scriptsize\bfseries, line width=0.8pt},
+    arr/.style={-{Stealth[length=2.5mm]}, thick, gray!70},
+    darr/.style={-{Stealth[length=2.5mm]}, thick, purple!50, dashed},
+]
+% Phase 1
+\node[rectangle, rounded corners=4pt, draw=blue!60, fill=synth, text width=2.2cm, minimum height=1.1cm, align=center, font=\scriptsize\bfseries, line width=0.8pt] (p1) {Phase 1\\Synthetic\\Research};
+\node[output, below=0.3cm of p1] (o1) {9 AI Personas\\5 Insights};
+
+% Phase 2a
+\node[rectangle, rounded corners=4pt, draw=orange!60, fill=quant, text width=2.2cm, minimum height=1.1cm, align=center, font=\scriptsize\bfseries, line width=0.8pt, right=1cm of p1] (p2a) {Phase 2a\\Quantitative\\Survey};
+\node[output, below=0.3cm of p2a] (o2a) {Campus-wide\\Data Analysis};
+
+% Phase 2b
+\node[rectangle, rounded corners=4pt, draw=green!50!black, fill=qual, text width=2.2cm, minimum height=1.1cm, align=center, font=\scriptsize\bfseries, line width=0.8pt, right=1cm of p2a] (p2b) {Phase 2b\\Qualitative\\Interviews};
+\node[output, below=0.3cm of p2b] (o2b) {N=12\\6 Themes};
+
+% Triangulation
+\node[convergence, below=1cm of o2a] (tri) {Triangu-\\lation};
+
+% Result
+\node[result, below=0.7cm of tri] (res) {Validated\\Design Insights};
+
+% Arrows
+\draw[arr] (p1) -- (o1);
+\draw[arr] (p2a) -- (o2a);
+\draw[arr] (p2b) -- (o2b);
+\draw[arr] (o1.south) -- ++(0,-0.3) -| (tri);
+\draw[arr] (o2a) -- (tri);
+\draw[arr] (o2b.south) -- ++(0,-0.3) -| (tri);
+\draw[arr] (tri) -- (res);
+
+% Feedback arrow
+\draw[darr] (o1.east) -- node[above, font=\tiny\itshape, text=purple!60] {validates} (o2a.west);
+\end{tikzpicture}%
+}
+\caption{Triangulated mixed-methods research pipeline: three independent data sources converge to produce validated design insights.}
+\label{fig:methodology}
+\end{figure}
+
+\subsection{Research Goal and Questions}
+
+Our overarching research goal was to understand the social connection challenges faced by university students and identify design opportunities for an anonymous, interest-based platform that facilitates meaningful peer connections without identity pressure. This goal was operationalized through a primary research question:
+
+\textit{RQ: What are the barriers, motivations, and behavioural patterns that shape how university students form and maintain social connections, and how can technology mediate these interactions to reduce friction and foster authentic relationships?}
+
+Five research objectives were derived from this question:
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+    \item \textbf{RO1:} Understand current social behaviours and challenges in forming campus connections.
+    \item \textbf{RO2:} Explore attitudes toward anonymity and identity disclosure in digital social interactions.
+    \item \textbf{RO3:} Investigate the role of shared interests in initiating and sustaining conversations.
+    \item \textbf{RO4:} Identify pain points in existing social platforms and unmet needs for campus-specific tools.
+    \item \textbf{RO5:} Understand comfort levels with system-assisted interaction (prompts, nudges, matching algorithms).
+\end{itemize}
+
+\subsection{Stakeholder Analysis}
+
+Prior to research execution, a comprehensive stakeholder analysis was conducted using Mendelow's~\cite{mendelow1991environmental} Power--Interest Grid. Nine stakeholder groups were identified and categorized (Table~\ref{tab:stakeholders}).
+
+\begin{table}[h]
+\centering
+\small
+\caption{Stakeholder classification using Mendelow's Power--Interest Grid.}
+\label{tab:stakeholders}
+\begin{tabular}{p{3.2cm} p{4.5cm}}
+\toprule
+\textbf{Quadrant} & \textbf{Stakeholder Groups} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+Manage Closely (High Power, High Interest) & Product Team; Introverted / Socially Anxious Students \\
+Keep Satisfied (High Power, Low Interest) & University Administration; IT Infrastructure \\
+Keep Informed (Low Power, High Interest) & New/Lateral Entry Students; International Students; General Users; Clubs \& Communities \\
+Monitor (Low Power, Low Interest) & General Student Population \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+This analysis revealed a critical dual mandate: the platform must simultaneously serve highly vulnerable users (socially anxious students) while satisfying institutional requirements (university administration, IT systems). This tension shaped our core architectural decision of \textit{campus-verified anonymity}. Figure~\ref{fig:stakeholder} presents the complete stakeholder map.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{stakeholder_grid.png}
+\caption{CampusConnect Stakeholder Map: Power--Interest Grid showing all nine stakeholder groups positioned by relative power and interest.}
+\label{fig:stakeholder}
+\end{figure}
+
+\subsection{Phase 1: Synthetic User Research}
+
+An innovative synthetic research approach was employed to rapidly generate preliminary insights before investing in real-world research. Five peer-reviewed papers from our literature review were provided as context to a large language model, which generated nine realistic user personas representing the diversity of the target population across personality type, year of study, cultural background, social comfort level, and campus integration status (Table~\ref{tab:personas}).
+
+\begin{table}[h]
+\centering
+\small
+\caption{Nine synthetic user personas spanning the target population's diversity dimensions.}
+\label{tab:personas}
+\begin{tabular}{c l l l}
+\toprule
+\textbf{ID} & \textbf{Profile} & \textbf{Year} & \textbf{Key Attribute} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+P1 & Introverted, Anxious & 1st & Initiation paralysis \\
+P2 & Outgoing, Disconnected & 2nd & Surface interactions \\
+P3 & Lateral Entry & 3rd & Structural exclusion \\
+P4 & International (DASA) & 1st & Language barriers \\
+P5 & Socially Active & 2nd & Depth-seeking \\
+P6 & Shy but Curious & 1st & Fear of judgment \\
+P7 & Tech-Savvy Introvert & 3rd & Online-comfortable \\
+P8 & Extrovert in Transition & 2nd & Group loss \\
+P9 & Post-COVID Newcomer & 1st & Social skill gap \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These personas were ``interviewed'' using the same questionnaires designed for real participants, producing simulated responses that were analyzed for preliminary patterns. This approach served as a rapid prototyping tool for research itself, refining questionnaires, identifying blind spots, and developing initial hypotheses. It does \textit{not} replace real research but accelerates the design cycle.
+
+\subsection{Phase 2a: Quantitative Survey}
+
+A real-world quantitative survey was designed and deployed to validate synthetic findings against actual student experiences:
+
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+    \item \textbf{Platform:} Custom-built survey application hosted on Vercel.
+    \item \textbf{Distribution:} Campus WhatsApp groups, batch-specific channels, and social media.
+    \item \textbf{Anonymity:} All responses were anonymous to encourage candid participation.
+    \item \textbf{Duration:} Approximately two weeks of data collection.
+    \item \textbf{Question format:} Mix of Likert-scale, multiple-choice, and open-ended questions covering all five research objectives.
+\end{itemize}
+
+\subsection{Phase 2b: Qualitative Interviews}
+
+Semi-structured qualitative interviews were conducted with 12 university students who volunteered through the survey to provide rich, contextual insights (Table~\ref{tab:interviews}).
+
+\begin{table}[h]
+\centering
+\small
+\caption{Qualitative interview methodology parameters.}
+\label{tab:interviews}
+\begin{tabular}{l l}
+\toprule
+\textbf{Parameter} & \textbf{Detail} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+Participants & 12 students (survey volunteers) \\
+Format & Semi-structured with follow-up probes \\
+Duration & 20--35 minutes per interview \\
+Setting & In-person (campus) and virtual (video call) \\
+Recording & Audio-recorded with consent; transcribed \\
+Analysis & Thematic analysis~\cite{braun2006thematic} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Participant demographics included: 4 first-year, 4 second-year, 3 third-year, 1 fourth-year students; 7 male, 4 female, 1 non-binary; 4 self-identified introverted, 5 ambivert, 3 extroverted; 8 regular entry, 2 lateral entry, 2 international/DASA students; and speakers of English, Hindi, Telugu, Tamil, Bengali, and Marathi.
+
+\subsection{Research Instruments}
+
+Structured questionnaires were designed to map directly to each research objective (RO1--RO5). Each questionnaire contained seven questions progressing from descriptive (``How would you describe your social life on campus?'') to evaluative (``What would make you trust a new campus-specific social platform?''). The same questionnaire set was used across all three research phases, enabling direct cross-validation of findings.

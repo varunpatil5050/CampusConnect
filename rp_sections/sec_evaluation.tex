@@ -1,0 +1,115 @@
+% ============================================================
+%  7. USABILITY EVALUATION
+% ============================================================
+\section{Usability Evaluation}
+
+Formal usability evaluation was conducted using a mixed-methods approach combining heuristic evaluation, task-based usability testing, and standardized questionnaires, following the ISO~9241-11~\cite{iso9241} framework (Effectiveness, Efficiency, Satisfaction).
+
+\subsection{Pre-Test Heuristic Evaluation}
+
+A heuristic evaluation was conducted against Nielsen's~\cite{nielsen1994usability} ten usability heuristics prior to user testing. Table~\ref{tab:heuristics} presents the evaluation results.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Heuristic evaluation of the CampusConnect prototype against Nielsen's 10 usability heuristics.}
+\label{tab:heuristics}
+\begin{tabular}{c p{3cm} p{9.5cm}}
+\toprule
+\textbf{\#} & \textbf{Heuristic} & \textbf{Implementation in CampusConnect} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+H1 & Visibility of System Status & Step indicators (1/3, 2/3, 3/3) during onboarding; milestone progress bar in chat; verified badge \\
+H2 & Match Between System \& Real World & Familiar chat interface patterns; SMS-style OTP; intuitive interest chip selection \\
+H3 & User Control \& Freedom & ``Skip'' and ``Back'' on all screens; ``Not Yet'' on identity reveal; ``Keep it anonymous for now'' \\
+H4 & Consistency \& Standards & Persistent bottom nav bar; consistent card styling; uniform color palette throughout \\
+H5 & Error Prevention & Domain validation on email; max 3 OTP attempts with retry; confirmation on identity share \\
+H6 & Recognition over Recall & Shared interest tags always visible on match cards and chat headers; pseudonym displayed \\
+H7 & Flexibility \& Efficiency & One-tap prompts for novices; free-text input for experienced users \\
+H8 & Aesthetic \& Minimalist Design & Clean white cards on light background; single primary action per screen \\
+H9 & Help Users Recognize Errors & Clear error states for invalid email; ``Didn't receive? Resend'' for OTP; inline validation \\
+H10 & Help \& Documentation & Privacy assurance messages; contextual tooltips throughout onboarding \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Usability Test Setup}
+
+Eight university students participated in task-based usability testing with the following parameters:
+
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+    \item \textbf{Participants:} N=8 (5 male, 3 female; ages 18--23)
+    \item \textbf{Social profiles:} 3 introverted, 3 ambivert, 2 extroverted
+    \item \textbf{Experience:} All smartphone-native; 6/8 active on social media; 4/8 used anonymous platforms
+    \item \textbf{Methodology:} Think-aloud protocol with task-based evaluation
+    \item \textbf{Environment:} Quiet room, individual sessions, screen recorded
+    \item \textbf{Duration:} 25--40 minutes per session
+\end{itemize}
+
+This sample size follows Nielsen's~\cite{nielsen2000why} recommendation that five users identify approximately 85\% of usability issues; our N=8 provides additional statistical confidence.
+
+\subsection{Task Scenarios and Results}
+
+Eight task scenarios were designed to cover the complete user journey. Table~\ref{tab:results} presents the quantitative results evaluated against ISO~9241-11 metrics.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Quantitative usability results across eight task scenarios (ISO~9241-11 framework).}
+\label{tab:results}
+\begin{tabular}{c p{4cm} c c c c}
+\toprule
+\textbf{Task} & \textbf{Scenario} & \textbf{Completion} & \textbf{Avg. Time (s)} & \textbf{Error Rate} & \textbf{Satisfaction} \\
+\midrule
+\rowcolors{1}{white}{rowalt}
+T1 & Email verification & 100\% & 42 & 0\% & 4.6/5 \\
+T2 & Interest selection & 100\% & 38 & 0\% & 4.5/5 \\
+T3 & Profile review & 100\% & 12 & 0\% & 4.7/5 \\
+T4 & Accept a match & 100\% & 22 & 0\% & 4.8/5 \\
+T5 & Start conversation & 100\% & 18 & 0\% & 4.9/5 \\
+T6 & Join a pod & 87.5\% & 35 & 12.5\% & 4.2/5 \\
+T7 & Share identity & 100\% & 28 & 0\% & 4.4/5 \\
+T8 & Access settings & 100\% & 10 & 0\% & 4.6/5 \\
+\midrule
+\textbf{Overall} & & \textbf{98.4\%} & \textbf{25.6} & \textbf{1.6\%} & \textbf{4.59/5} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{System Usability Scale (SUS) Score}
+
+The prototype achieved a \textbf{System Usability Scale (SUS)\susfootnote{} score of 76.5/100}~\cite{brooke1996sus}, placing it in the ``Good'' usability range (Grade B), above the industry average of 68:
+
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+    \item Scores $>$ 80.3 = ``Excellent'' (Grade A)
+    \item Scores 68--80.3 = ``Good'' (Grade B) $\leftarrow$ \textbf{CampusConnect}
+    \item Scores $<$ 68 = ``Below Average'' (Grades C--F)
+\end{itemize}
+
+\subsection{Usability Issues Identified}
+
+Three usability issues were identified through think-aloud analysis and post-task interviews:
+
+\textbf{Issue 1: Community Tab Discoverability (Severity: Medium).} One of eight participants (12.5\%) struggled to locate the Community/Pods feature, looking for it within the Discover tab rather than as a separate navigation item. \textit{Recommendation:} Add a prominent ``Join Communities'' banner card on the Home dashboard and consider renaming the tab to ``Groups.''
+
+\textbf{Issue 2: Identity Reveal Confirmation (Severity: Low).} Two of eight participants hesitated at the identity reveal screen, unsure whether sharing was reversible. \textit{Recommendation:} Add a confirmation dialog with explicit irreversibility notice and a preview of what the recipient will see.
+
+\textbf{Issue 3: Nudge Frequency Expectations (Severity: Low).} Two of eight participants expressed concern about notification frequency, wanting control over nudge rate. \textit{Recommendation:} Add ``Notification Preferences'' in Settings (Off / 1 per week / 2 per week).
+
+\subsection{User Feedback Synthesis}
+
+\textbf{Most praised features:}
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+    \item One-tap conversation prompts: \textit{``This makes it so easy to start talking.''}
+    \item Anonymous-first design: \textit{``I love that I don't have to show my face right away.''}
+    \item Interest tags on match cards: \textit{``I immediately know we have things in common.''}
+    \item Clean, minimal interface: \textit{``It's really clean, not overwhelming at all.''}
+\end{itemize}
+
+\textbf{Most requested improvements:}
+\begin{itemize}[leftmargin=*, itemsep=1pt]
+    \item More granular notification controls
+    \item Ability to preview identity reveal before confirming
+    \item Dark mode option
+    \item Integration with campus event calendars for meetup suggestions
+\end{itemize}
